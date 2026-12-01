@@ -1862,3 +1862,82 @@ a.tool-mini:focus-visible strong {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* ── Official store badges and platform glyphs ───────────────── */
+
+.actions {
+  align-items: center;
+}
+
+.store-badges {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.5rem;
+}
+
+.store-badge {
+  display: inline-flex;
+  align-items: center;
+  line-height: 0;
+  border-radius: 6px;
+}
+
+.store-badge img {
+  display: block;
+  width: auto;
+  height: 40px;
+}
+
+/* Official Play artwork includes ~16% padding on each side.
+   60px image height makes the inner badge match the 40px App Store badge. */
+.store-badge--google img {
+  height: 60px;
+}
+
+.store-badge:hover {
+  opacity: 0.9;
+}
+
+.store-badge:focus-visible {
+  outline: 2px solid var(--text-primary);
+  outline-offset: 3px;
+}
+
+.project-links {
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+}
+
+.product-card .store-badge {
+  margin-top: 0.65rem;
+}
+
+.eyebrow-platform,
+.project-status.platform {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.platform-glyph {
+  width: 0.95em;
+  height: 0.95em;
+  flex-shrink: 0;
+  fill: currentColor;
+  display: block;
+}
+
+.footer-legal {
+  width: min(calc(100% - 40px), var(--max-width));
+  margin: 0.85rem auto 0;
+  color: var(--text-tertiary);
+  font-size: 0.75rem;
+  line-height: 1.45;
+}
+
+@media (max-width: 600px) {
+  .footer-legal {
+    width: min(calc(100% - 28px), var(--max-width));
+  }
+}
