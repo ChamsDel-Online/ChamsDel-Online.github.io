@@ -100,7 +100,7 @@ vercel dev
 
 For issues or questions:
 - Email: chaminda@chamsdel.online
-- X: [@chamsdel](https://x.com/chamsdel)
+- X: [@chams_builds](https://x.com/chams_builds)
 
 ---
 

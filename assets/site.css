@@ -1744,6 +1744,22 @@ input:focus, select:focus, textarea:focus,
   .brand span:last-child:not(:only-child) { display: none; }
 }
 
+@media (max-width: 480px) {
+  .actions > a.button,
+  .actions > a.button-ghost,
+  .cta-actions > a.button,
+  .cta-actions > a.button-ghost {
+    flex: 1 1 100%;
+    width: 100%;
+    box-sizing: border-box;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  .cta-panel {
+    padding: 1.75rem 1.125rem;
+  }
+}
+
 /* ── Advisory, newsletter, builds helpers ────────────────────── */
 
 .hero-note {
