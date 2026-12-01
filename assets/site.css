@@ -859,6 +859,42 @@ section {
   padding: 0.25rem 0.8rem;
 }
 
+.product-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin: 1.25rem 0 0;
+}
+
+.stat-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
+  background: var(--accent-lavender);
+  color: var(--text-primary);
+}
+
+.stat-pill.is-live { background: var(--accent-green); }
+.stat-pill.is-shipping { background: var(--accent-yellow); }
+.stat-pill.is-paused { background: rgba(15, 20, 25, 0.08); color: var(--text-secondary); }
+.stat-pill.is-categories { background: var(--accent-lavender); }
+
+.stat-dot {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.45;
+  flex: 0 0 auto;
+}
+
 /* ── Build timeline (products page) ──────────────────────────── */
 
 .build-timeline {
@@ -1338,6 +1374,8 @@ input:focus, select:focus, textarea:focus,
   text-underline-offset: 3px;
 }
 .tool-link:hover { color: var(--accent-orange-hover); }
+.card .tool-link + .tool-link { margin-left: 1rem; }
+
 
 .tool-badge {
   display: inline-flex;
