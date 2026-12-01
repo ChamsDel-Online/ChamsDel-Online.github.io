@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-L6VPXH0LQK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag("js", new Date());
+    gtag("config", "G-L6VPXH0LQK");
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI policy exceptions: every one needs an end date | ChamsDel Online</title>
+  <meta name="description" content="How to run AI policy exceptions in a regulated company: exception vs risk acceptance, seven things to record, and a 15-minute monthly review that closes them.">
+  <meta name="author" content="Chaminda Delpagodage">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#F5EFE4">
+  <link rel="canonical" href="https://chamsdel.online/blog/every-ai-exception-needs-an-end-date/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ChamsDel Online">
+  <meta property="og:title" content="Every AI exception needs an end date">
+  <meta property="og:description" content="How to run AI policy exceptions in a regulated company: exception vs risk acceptance, seven things to record, and a 15-minute monthly review that closes them.">
+  <meta property="og:url" content="https://chamsdel.online/blog/every-ai-exception-needs-an-end-date/">
+  <meta property="og:image" content="https://chamsdel.online/og/blog.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Chaminda Delpagodage. Building software in public at 43.">
+  <meta property="og:locale" content="en_US">
+  <meta property="article:author" content="Chaminda Delpagodage">
+  <meta property="article:published_time" content="2026-12-01">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@chams_builds">
+  <meta name="twitter:creator" content="@chams_builds">
+  <meta name="twitter:title" content="Every AI exception needs an end date">
+  <meta name="twitter:description" content="How to run AI policy exceptions in a regulated company: exception vs risk acceptance, seven things to record, and a 15-minute monthly review that closes them.">
+  <meta name="twitter:image" content="https://chamsdel.online/og/blog.png">
+  <meta name="twitter:image:alt" content="Chaminda Delpagodage. Building software in public at 43.">
+
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Every AI exception needs an end date", "author": {"@type": "Person", "name": "Chaminda Delpagodage", "jobTitle": "CISO and AI leader in a regulated fintech", "url": "https://chamsdel.online"}, "url": "https://chamsdel.online/blog/every-ai-exception-needs-an-end-date/", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "description": "How to run AI policy exceptions in a regulated company: exception vs risk acceptance, seven things to record, and a 15-minute monthly review that closes them."}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/track.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/" aria-label="Chaminda Delpagodage home"><span>Chaminda Delpagodage</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="/products/">Builds</a>
+        <a href="/tools/">Tools</a>
+        <a href="/blog/">Blog</a>
+        <a href="/#story">Story</a>
+        <a href="/first-dollar/">Sprint</a>
+        <a href="/advisory/">AI Advisory</a>
+        <a class="button" href="https://x.com/chams_builds" target="_blank" rel="noopener noreferrer">Follow @chams_builds</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-shell page">
+    <article class="card article-body">
+      <div class="eyebrow pink">Advisory</div>
+      <h1 class="article-title">Every AI exception needs an end date.</h1>
+      <div class="article-meta"><span>By Chaminda Delpagodage</span><span>December 1, 2026</span><span>Advisory</span></div>
+
+      <p>Every AI policy gets exceptions. A team needs to test a tool on real data before the contract is signed. A pilot needs access the policy normally forbids. Saying yes to those requests is fine. Saying yes without an end date is how a two-month pilot turns into permanent access that nobody can explain a year later.</p>
+      <p>This post is a short, practical version of an issue I wrote for The Boring AI Runbook, <a class="text-link" href="https://airunbook.substack.com/p/the-pilot-ended-the-exception-didnt" target="_blank" rel="noopener noreferrer">The Pilot Ended. The Exception Didn't.</a> It covers what an AI policy exception is, how it differs from accepting a risk, the seven things every exception should record, and a fifteen-minute monthly review that closes the ones that should end.</p>
+
+      <h2>How a temporary yes becomes permanent</h2>
+      <p>Here is an illustrative example. The policy says no customer data in AI tools. Support asks to try an AI assistant on real tickets, because test tickets do not show the mistakes they need to catch. Security approves it for five named people, until March, with a gateway that masks customer names before anything reaches the model.</p>
+      <p>March comes and the pilot ends. Nobody closes the exception. A second team starts using the same access because it is already there. The person who owned the exception moves to another role. The gateway gets a config change that nobody connects to the old approval. What was approved for five people for three months is now open-ended access for a team nobody approved.</p>
+      <p>Nobody did anything wrong in that story. The yes was reasonable. The problem is that the yes outlived the decision behind it.</p>
+
+      <h2>An exception is not the same as risk acceptance</h2>
+      <p>The two get mixed up, and the difference changes how you track them.</p>
+      <ul class="tool-list">
+        <li><strong>A policy exception</strong> is permission, for a limited time and scope, to do something the policy normally forbids. It is supposed to end.</li>
+        <li><strong>Risk acceptance</strong> is a decision by the right approver to live with the risk that is left after your controls. Every exception includes one, because someone has to own the risk while it stands. But risk acceptance can be long-lived. An exception should not be.</li>
+      </ul>
+      <p>If a "temporary" exception keeps getting renewed with no change, it is not an exception anymore. Either change the policy so the use is allowed with the right controls, or stop the use. Both are honest. Endless renewal is not.</p>
+      <p>One more limit: an exception to your own policy does not override a law, a regulator's rule or a contract with a customer. If one of those forbids the use, there is nothing for your exception process to approve.</p>
+
+      <h2>The seven things every exception should record</h2>
+      <p>Keep every approved AI exception on one page, one row each. Seven columns are enough:</p>
+      <ol class="tool-list">
+        <li><strong>What is allowed.</strong> The rule being set aside, what is now permitted, and for whom. Be specific: "five named Support users may send customer names through the masking gateway, and no other customer data," not "Support can use the AI tool."</li>
+        <li><strong>Why.</strong> One sentence on why the normal rule cannot be followed for now.</li>
+        <li><strong>Compensating control.</strong> What reduces the risk while the exception stands, such as masking, logging, a separate account, or a weekly log review.</li>
+        <li><strong>Owner.</strong> One named person who is accountable for the exception and its control. A team name is not an owner.</li>
+        <li><strong>Review every.</strong> How often someone checks it. Monthly for higher risk, quarterly for lower.</li>
+        <li><strong>Ends when.</strong> A hard date, or an event with a backstop date: "when the pilot ends or March 31, whichever comes first." An event on its own is not an end date, because events slip.</li>
+        <li><strong>Last checked.</strong> The date someone confirmed it is still needed, still within scope, and the control still works.</li>
+      </ol>
+      <p>If a request arrives without an owner, a control or an end date, send it back. An incomplete row is not permission. The Runbook issue has a free copy of this register with filled-in examples if you want a starting point.</p>
+
+      <h2>Make the access easy to take back</h2>
+      <p>An end date only works if you can actually end it. That means the extra access has to be separate from everything else: its own group, its own account or its own key, so removing it does not break the team's normal work. I put the same rule this way for AI agents:</p>
+      <blockquote class="pullquote">if you can't revoke it without breaking everything else, it has too much.<br><a class="text-link" href="https://x.com/chams_builds/status/2126683536795087266" target="_blank" rel="noopener noreferrer">@chams_builds, Nov 28, 2026</a></blockquote>
+      <p>When you approve an exception, decide how it will be removed at the same time. If the honest answer is "we would have to rebuild the integration," the scope is too wide. Narrow it before you say yes.</p>
+
+      <h2>The fifteen-minute monthly review</h2>
+      <p>Once a month, the owners look only at the rows that are due, based on "Review every" and "Last checked." For each one, three questions:</p>
+      <ol class="tool-list">
+        <li>Is the exception still needed?</li>
+        <li>Is the use still inside the approved scope (same people, same data, same tool)?</li>
+        <li>Is the compensating control still working? Look at the evidence, not the memory.</li>
+      </ol>
+      <p>Then make one of three calls: <strong>renew, tighten or close.</strong> Renewing needs a fresh approval and a new end date; a coming review date is not an extension. Tightening means cutting scope to what is still used. Closing means the normal policy applies again.</p>
+      <p>Closing is the step that gets skipped. Updating the spreadsheet does not close an exception. Removing the access does. Take the extra permission away, tell the people affected, and note who confirmed it. Expiry alerts should go out before the end date, not wait for the monthly meeting.</p>
+
+      <h2>Where to find the exceptions you already have</h2>
+      <p>Most companies already have AI exceptions; they are just not written down as exceptions. Look in the places approvals happen:</p>
+      <ul class="tool-list">
+        <li>Ticket and email approvals that contain "exception," "waiver," "pilot," "temporary" or "trial."</li>
+        <li>Vendor reviews that were approved "for the pilot" before the contract or data terms were final.</li>
+        <li>Admin access, API keys and service accounts created for an AI pilot or a proof of concept.</li>
+        <li>Tools you found while looking for shadow AI and decided to allow "for now." If you have not done that search yet, <a class="text-link" href="/blog/how-to-find-shadow-ai-without-banning-chatgpt/">here is how to find shadow AI without banning ChatGPT</a>.</li>
+      </ul>
+      <p>None of this is unique to AI. A temporary firewall rule, extra admin rights or an unsupported system all need the same discipline. AI just produces a lot of new exceptions very quickly, which is why it is worth setting up the register now.</p>
+
+      <h2>One thing to do tomorrow</h2>
+      <p>Search your approval tickets and email for "pilot" and "exception" from the last six months. Put every AI-related approval you find into the seven columns. Any row without an owner or an end date gets one this week, or gets closed. Start with the ones whose pilot has already ended.</p>
+
+      <p class="copy">I am a CISO and AI leader in a regulated fintech, with 20 years of experience in systems engineering, automation, platform reliability, cybersecurity, AI and leadership. Ex-PayPal. Open exceptions with no owner or end date are the kind of gap the AI Readiness Review lists, next to a draft AI use policy and a 90-day plan. <a class="text-link" href="/advisory/">See how the advisory works</a>, or put the exceptions rule into a first draft of your policy with the free <a class="text-link" href="/tools/ai-use-policy-starter/">AI Use Policy Starter</a>.</p>
+
+      <div class="newsletter-panel article-newsletter" data-cta="newsletter">
+        <div class="newsletter-copy">
+          <span class="eyebrow green">Newsletter</span>
+          <h2 class="section-title">The Boring AI Runbook</h2>
+          <p class="section-copy">Not ready for a call? Plain-language runbooks on getting AI approved, adopted and measured in a regulated company. Free.</p>
+        </div>
+        <div class="newsletter-form">
+          <div class="newsletter-embed">
+            <iframe src="https://airunbook.substack.com/embed" title="Subscribe to The Boring AI Runbook" width="100%" height="320" style="border:0; background:white;" frameborder="0" scrolling="no" loading="lazy"></iframe>
+          </div>
+          <p class="newsletter-fallback"><a class="text-link" href="https://airunbook.substack.com" target="_blank" rel="noopener noreferrer">Or read it on Substack</a></p>
+        </div>
+      </div>
+
+      <p><strong>More from the advisory practice:</strong> <a class="text-link" href="/blog/how-to-find-shadow-ai-without-banning-chatgpt/">How to find shadow AI without banning ChatGPT</a> &middot; <a class="text-link" href="/blog/one-page-ai-acceptable-use-policy-for-regulated-companies/">The one-page AI acceptable use policy for regulated companies</a> &middot; <a class="text-link" href="/blog/the-fastest-ai-approval-starts-with-a-will-not-list/">The fastest AI approval starts with a will-not list</a></p>
+    </article>
+  
+</main>
+
+  <footer class="footer">
+    <div class="footer-row">
+      <div class="footer-copy">ChamsDel Online LLC. Built by Chaminda Delpagodage.</div>
+      <div class="footer-links">
+        <a class="text-link" href="/privacy.html">Privacy</a>
+        <a class="text-link" href="/terms.html">Terms</a>
+        <a class="text-link" href="https://x.com/chams_builds" target="_blank" rel="noopener noreferrer">X</a>
+        <a class="text-link" href="https://www.linkedin.com/in/chamindadelpagodage/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
