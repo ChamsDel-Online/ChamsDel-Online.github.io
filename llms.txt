@@ -1,6 +1,6 @@
 # ChamsDel Online
 
-> ChamsDel Online is the site of Chaminda Delpagodage, a CISO and AI leader in a regulated fintech with 20 years of experience in systems engineering, automation, platform reliability, cybersecurity, AI and leadership (ex-PayPal). He builds indie iPhone apps, a Chrome extension and free founder tools in public, and advises regulated companies on getting AI approved by security and used by their teams. Operated by ChamsDel Online LLC.
+> ChamsDel Online is the site of Chaminda Delpagodage, a CISO and AI leader in a regulated fintech with 20 years of experience in systems engineering, automation, platform reliability, cybersecurity, AI and leadership (ex-PayPal). He builds indie mobile apps, a Chrome extension and free founder tools in public, and advises regulated companies on getting AI approved by security and used by their teams. Operated by ChamsDel Online LLC.
 
 Contact: info@chamsdel.online. X: https://x.com/chams_builds. LinkedIn: https://www.linkedin.com/in/chamindadelpagodage. Newsletter: https://airunbook.substack.com
 
@@ -19,6 +19,7 @@ Contact: info@chamsdel.online. X: https://x.com/chams_builds. LinkedIn: https://
 
 ## Apps and products
 
+- [Mobile apps](https://chamsdel.online/apps/): Steady, Own Island, KeptCue and 30 Plants, each with a store link.
 - [All products](https://chamsdel.online/products/): Every build, with status.
 - [Steady](https://chamsdel.online/products/steady/): Intermittent fasting app for iPhone and Android that gets you through the hard hour. No account.
 - [KeptCue](https://chamsdel.online/products/keptcue/): Home maintenance tracker for first-year homeowners, on the App Store for iPhone.
