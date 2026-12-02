@@ -32,6 +32,7 @@
   <meta property="og:locale" content="en_US">
   <meta property="article:author" content="Chaminda Delpagodage">
   <meta property="article:published_time" content="2026-11-28">
+  <meta property="article:modified_time" content="2026-12-02">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@chams_builds">
@@ -41,8 +42,11 @@
   <meta name="twitter:image" content="https://chamsdel.online/og/blog.png">
   <meta name="twitter:image:alt" content="Chaminda Delpagodage. Building software in public at 43.">
 
+  <script type="application/ld+json" id="entity-jsonld">
+  {"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://chamsdel.online/#organization", "name": "ChamsDel Online", "legalName": "ChamsDel Online LLC", "url": "https://chamsdel.online", "logo": "https://chamsdel.online/apple-touch-icon.png", "email": "mailto:info@chamsdel.online", "founder": {"@id": "https://chamsdel.online/#person"}, "sameAs": ["https://x.com/chams_builds", "https://airunbook.substack.com"]}, {"@type": "Person", "@id": "https://chamsdel.online/#person", "name": "Chaminda Delpagodage", "url": "https://chamsdel.online", "description": "CISO and AI leader in a regulated fintech. 20 years of experience in systems engineering, automation, platform reliability, cybersecurity, AI and leadership. Ex-PayPal.", "email": "mailto:info@chamsdel.online", "sameAs": ["https://x.com/chams_builds", "https://www.linkedin.com/in/chamindadelpagodage", "https://airunbook.substack.com"], "knowsAbout": ["cybersecurity", "AI adoption", "AI governance", "fintech", "platform reliability", "software products", "build in public"], "worksFor": {"@id": "https://chamsdel.online/#organization"}}]}
+  </script>
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "BlogPosting", "headline": "The one-page AI acceptable use policy for regulated companies", "author": {"@type": "Person", "name": "Chaminda Delpagodage", "jobTitle": "Security leader at a regulated fintech", "url": "https://chamsdel.online"}, "url": "https://chamsdel.online/blog/one-page-ai-acceptable-use-policy-for-regulated-companies/", "datePublished": "2026-11-28", "dateModified": "2026-12-01", "description": "What goes on a one-page AI acceptable use policy for a regulated company: approved tools, data that never goes in, who to ask, exceptions and an owner."}
+  {"@context": "https://schema.org", "@type": "BlogPosting", "headline": "The one-page AI acceptable use policy for regulated companies", "author": {"@type": "Person", "@id": "https://chamsdel.online/#person", "name": "Chaminda Delpagodage", "url": "https://chamsdel.online"}, "url": "https://chamsdel.online/blog/one-page-ai-acceptable-use-policy-for-regulated-companies/", "datePublished": "2026-11-28", "dateModified": "2026-12-02", "description": "What goes on a one-page AI acceptable use policy for a regulated company: approved tools, data that never goes in, who to ask, exceptions and an owner.", "publisher": {"@type": "Organization", "@id": "https://chamsdel.online/#organization", "name": "ChamsDel Online", "url": "https://chamsdel.online"}, "inLanguage": "en-US", "isPartOf": {"@type": "Blog", "name": "ChamsDel Online Build Log", "url": "https://chamsdel.online/blog/"}, "@id": "https://chamsdel.online/blog/one-page-ai-acceptable-use-policy-for-regulated-companies/#article"}
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -50,6 +54,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/site.css">
   <script src="/assets/track.js" defer></script>
+  <script type="application/ld+json" id="faq-jsonld">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What goes on a one-page AI acceptable use policy?", "acceptedAnswer": {"@type": "Answer", "text": "Eight parts: approved tools, data that never goes in, what to ask first, who to ask, a line that you own the output, exceptions, how to report mistakes, and an owner with a review date."}}, {"@type": "Question", "name": "Why should an AI policy be one page?", "acceptedAnswer": {"@type": "Answer", "text": "Most AI policies fail for one reason. They are written before anyone knows how the tools get used, and they are too long to read. Start with one page and let the pilot write the rest."}}, {"@type": "Question", "name": "What should a regulated company add to the page?", "acceptedAnswer": {"@type": "Answer", "text": "If PCI DSS is in scope, card numbers and other cardholder data never go into an AI tool. If HIPAA is in scope, health information stays out unless a tool has been approved for it in writing. If SOC 2 is in scope, tool approvals, exceptions and reviews are recorded."}}, {"@type": "Question", "name": "How should people ask for a new AI tool?", "acceptedAnswer": {"@type": "Answer", "text": "With four plain answers: the job, the fields it needs, where the data will sit, and who can open it. Put those four questions in the policy as the way to ask."}}, {"@type": "Question", "name": "Is there a free way to draft the policy?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The AI Use Policy Starter builds a one-page draft in your browser and sends nothing anywhere."}}]}
+  </script>
 </head>
 <body>
   <header class="topbar">
@@ -71,7 +78,7 @@
     <article class="card article-body">
       <div class="eyebrow pink">Advisory</div>
       <h1 class="article-title">The one-page AI acceptable use policy for regulated companies.</h1>
-      <div class="article-meta"><span>By Chaminda Delpagodage</span><span>November 28, 2026</span><span>Advisory</span></div>
+      <div class="article-meta"><span>By <a class="text-link" href="/#story" rel="author">Chaminda Delpagodage</a></span><span>November 28, 2026</span><span>Advisory</span></div>
 
       <p>Most AI policies fail for one reason. They are written before anyone knows how the tools get used, and they are too long to read. I wrote about this on X:</p>
       <blockquote class="pullquote">stop starting your AI rollout with a 20-page policy. nobody reads it, and it's written before anyone knows how the tools get used. start with one page: approved tools, data that never goes in, who to ask. let the pilot write the rest.<br><a class="text-link" href="https://x.com/chams_builds/status/2124919014350520810" target="_blank" rel="noopener noreferrer">@chams_builds, Nov 23, 2026</a></blockquote>
@@ -126,6 +133,18 @@
 
       <p class="copy">This is not legal advice. Have your legal, security and compliance leads review any policy before you publish it.</p>
       <p class="copy">I am a security leader at a regulated fintech, and this is the kind of thing I help regulated companies get right. The AI Readiness Review starts with a count of the AI already in use and ends with a draft policy and a 90-day plan. <a class="text-link" href="/advisory/">See how the advisory works</a>, build a draft with the <a class="text-link" href="/tools/ai-use-policy-starter/">AI Use Policy Starter</a>, or read <a class="text-link" href="https://airunbook.substack.com" target="_blank" rel="noopener noreferrer">The Boring AI Runbook</a>.</p>
+      <h2 id="faq">One-page AI policy: common questions</h2>
+      <h3>What goes on a one-page AI acceptable use policy?</h3>
+      <p>Eight parts: approved tools, data that never goes in, what to ask first, who to ask, a line that you own the output, exceptions, how to report mistakes, and an owner with a review date.</p>
+      <h3>Why should an AI policy be one page?</h3>
+      <p>Most AI policies fail for one reason. They are written before anyone knows how the tools get used, and they are too long to read. Start with one page and let the pilot write the rest.</p>
+      <h3>What should a regulated company add to the page?</h3>
+      <p>If PCI DSS is in scope, card numbers and other cardholder data never go into an AI tool. If HIPAA is in scope, health information stays out unless a tool has been approved for it in writing. If SOC 2 is in scope, tool approvals, exceptions and reviews are recorded.</p>
+      <h3>How should people ask for a new AI tool?</h3>
+      <p>With four plain answers: the job, the fields it needs, where the data will sit, and who can open it. Put those four questions in the policy as the way to ask.</p>
+      <h3>Is there a free way to draft the policy?</h3>
+      <p>Yes. The <a class="text-link" href="/tools/ai-use-policy-starter/">AI Use Policy Starter</a> builds a one-page draft in your browser and sends nothing anywhere.</p>
+
       <p><strong>More from the advisory practice:</strong> <a class="text-link" href="/blog/every-ai-exception-needs-an-end-date/">Every AI exception needs an end date</a> &middot; <a class="text-link" href="/blog/how-to-find-shadow-ai-without-banning-chatgpt/">How to find shadow AI without banning ChatGPT</a> &middot; <a class="text-link" href="/blog/the-fastest-ai-approval-starts-with-a-will-not-list/">The fastest AI approval starts with a will-not list</a> &middot; <a class="text-link" href="/blog/ai-adoption-without-failing-the-audit/">Helping non-tech operators adopt AI without failing the audit</a> &middot; <a class="text-link" href="/blog/five-checks-before-you-trust-an-ai-number/">Five checks before you trust an AI number</a></p>
     </article>
   </main>

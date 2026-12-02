@@ -32,19 +32,39 @@
   <meta name="twitter:image" content="https://chamsdel.online/og/products.png">
   <meta name="twitter:image:alt" content="Builds by Chaminda Delpagodage.">
 
+  <script type="application/ld+json" id="entity-jsonld">
+  {"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://chamsdel.online/#organization", "name": "ChamsDel Online", "legalName": "ChamsDel Online LLC", "url": "https://chamsdel.online", "logo": "https://chamsdel.online/apple-touch-icon.png", "email": "mailto:info@chamsdel.online", "founder": {"@id": "https://chamsdel.online/#person"}, "sameAs": ["https://x.com/chams_builds", "https://airunbook.substack.com"]}, {"@type": "Person", "@id": "https://chamsdel.online/#person", "name": "Chaminda Delpagodage", "url": "https://chamsdel.online", "description": "CISO and AI leader in a regulated fintech. 20 years of experience in systems engineering, automation, platform reliability, cybersecurity, AI and leadership. Ex-PayPal.", "email": "mailto:info@chamsdel.online", "sameAs": ["https://x.com/chams_builds", "https://www.linkedin.com/in/chamindadelpagodage", "https://airunbook.substack.com"], "knowsAbout": ["cybersecurity", "AI adoption", "AI governance", "fintech", "platform reliability", "software products", "build in public"], "worksFor": {"@id": "https://chamsdel.online/#organization"}}]}
+  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
+    "@type": "MobileApplication",
     "name": "KeptCue",
     "alternateName": "Home Maintenance: KeptCue",
     "url": "https://www.keptcue.com",
     "downloadUrl": "https://apps.apple.com/app/id6831985120",
-    "author": { "@type": "Person", "name": "Chaminda Delpagodage" },
+    "author": {
+      "@type": "Person",
+      "@id": "https://chamsdel.online/#person",
+      "name": "Chaminda Delpagodage",
+      "url": "https://chamsdel.online"
+    },
     "description": "A home maintenance app for your first year in a new home: a plan dated from move-in day, plus rare jobs like the dryer vent. No account.",
     "applicationCategory": "LifestyleApplication",
     "operatingSystem": "iOS",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://chamsdel.online/#organization",
+      "name": "ChamsDel Online",
+      "url": "https://chamsdel.online"
+    },
+    "@id": "https://chamsdel.online/products/keptcue/#app",
+    "inLanguage": "en-US"
   }
   </script>
 
@@ -52,6 +72,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/site.css">
+  <script type="application/ld+json" id="faq-jsonld">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is KeptCue?", "acceptedAnswer": {"@type": "Answer", "text": "KeptCue is a home maintenance tracker for first-year homeowners. It gives you a First Year Plan from week one to the anniversary, plus the rare jobs that cost money when you forget them, like the dryer vent and furnace filter."}}, {"@type": "Question", "name": "Does KeptCue need an account?", "acceptedAnswer": {"@type": "Answer", "text": "No. There is no account, no ads and no tracking. Your jobs and dates stay on your phone."}}, {"@type": "Question", "name": "Is KeptCue free?", "acceptedAnswer": {"@type": "Answer", "text": "Tracking your jobs is free. KeptCue Pro, inside the app, adds reminders. Prices are shown in the app before you buy."}}, {"@type": "Question", "name": "Which home jobs can I track?", "acceptedAnswer": {"@type": "Answer", "text": "You can choose from 22 common home jobs with a tap, or make your own. KeptCue suggests how often to do each one and says why it matters."}}, {"@type": "Question", "name": "Where can I get KeptCue?", "acceptedAnswer": {"@type": "Answer", "text": "KeptCue is live on the App Store for iPhone as of November 16, 2026."}}]}
+  </script>
 </head>
 <body>
   <header class="topbar">
@@ -127,6 +150,35 @@
         <a class="button-ghost" href="https://www.keptcue.com" target="_blank" rel="noopener noreferrer">Visit keptcue.com</a>
         <a class="button-ghost" href="/products/keptcue/privacy/">Privacy</a>
         <a class="button-ghost" href="/products/keptcue/support/">Support</a>
+      </div>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-heading">
+      <div class="section-header">
+        <span class="eyebrow">Questions</span>
+        <h2 id="faq-heading" class="section-title">Quick answers about KeptCue</h2>
+      </div>
+      <div class="grid two">
+        <article class="card">
+          <h3>What is KeptCue?</h3>
+          <p>KeptCue is a home maintenance tracker for first-year homeowners. It gives you a First Year Plan from week one to the anniversary, plus the rare jobs that cost money when you forget them, like the dryer vent and furnace filter.</p>
+        </article>
+        <article class="card">
+          <h3>Does KeptCue need an account?</h3>
+          <p>No. There is no account, no ads and no tracking. Your jobs and dates stay on your phone.</p>
+        </article>
+        <article class="card">
+          <h3>Is KeptCue free?</h3>
+          <p>Tracking your jobs is free. KeptCue Pro, inside the app, adds reminders. Prices are shown in the app before you buy.</p>
+        </article>
+        <article class="card">
+          <h3>Which home jobs can I track?</h3>
+          <p>You can choose from 22 common home jobs with a tap, or make your own. KeptCue suggests how often to do each one and says why it matters.</p>
+        </article>
+        <article class="card">
+          <h3>Where can I get KeptCue?</h3>
+          <p>KeptCue is live on the App Store for iPhone as of November 16, 2026.</p>
+        </article>
       </div>
     </section>
   </main>

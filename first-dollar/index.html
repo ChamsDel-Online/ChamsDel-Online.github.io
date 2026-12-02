@@ -40,6 +40,9 @@
   <meta name="twitter:image" content="https://chamsdel.online/og/first-dollar.png">
   <meta name="twitter:image:alt" content="First Dollar Sprint. Ship it. Launch it. Your first internet dollar.">
 
+  <script type="application/ld+json" id="entity-jsonld">
+  {"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://chamsdel.online/#organization", "name": "ChamsDel Online", "legalName": "ChamsDel Online LLC", "url": "https://chamsdel.online", "logo": "https://chamsdel.online/apple-touch-icon.png", "email": "mailto:info@chamsdel.online", "founder": {"@id": "https://chamsdel.online/#person"}, "sameAs": ["https://x.com/chams_builds", "https://airunbook.substack.com"]}, {"@type": "Person", "@id": "https://chamsdel.online/#person", "name": "Chaminda Delpagodage", "url": "https://chamsdel.online", "description": "CISO and AI leader in a regulated fintech. 20 years of experience in systems engineering, automation, platform reliability, cybersecurity, AI and leadership. Ex-PayPal.", "email": "mailto:info@chamsdel.online", "sameAs": ["https://x.com/chams_builds", "https://www.linkedin.com/in/chamindadelpagodage", "https://airunbook.substack.com"], "knowsAbout": ["cybersecurity", "AI adoption", "AI governance", "fintech", "platform reliability", "software products", "build in public"], "worksFor": {"@id": "https://chamsdel.online/#organization"}}]}
+  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -56,14 +59,11 @@
     },
     "provider": {
       "@type": "Person",
+      "@id": "https://chamsdel.online/#person",
       "name": "Chaminda Delpagodage",
-      "email": "mailto:info@chamsdel.online",
-      "url": "https://chamsdel.online",
-      "sameAs": [
-        "https://x.com/chams_builds",
-        "https://www.linkedin.com/in/chamindadelpagodage/"
-      ]
-    }
+      "url": "https://chamsdel.online"
+    },
+    "@id": "https://chamsdel.online/first-dollar/#service"
   }
   </script>
 
@@ -73,6 +73,9 @@
   <link rel="stylesheet" href="/assets/site.css">
   <script src="/assets/booking.js" defer></script>
   <script src="/assets/track.js" defer></script>
+  <script type="application/ld+json" id="faq-jsonld">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the First Dollar Sprint?", "acceptedAnswer": {"@type": "Answer", "text": "It is a two-week sprint for busy parents with an idea and a domain. You get an hour on weekdays, a longer block at the weekend, a one hour call to start, then 15 minutes every other day, with Slack in between, until your web app is live and a stranger has paid for it."}}, {"@type": "Question", "name": "Who is the sprint for, and who is it not for?", "acceptedAnswer": {"@type": "Answer", "text": "It is for a family, an idea and one protected hour a day. It is not for you yet if you have no idea at all, want an iPhone app as your first product, want someone to build it for you, cannot protect the hours, or have an idea that is a marketplace, a community, something companies buy through procurement, or health or financial advice."}}, {"@type": "Question", "name": "How much does the sprint cost?", "acceptedAnswer": {"@type": "Answer", "text": "The founding price is $990 for the first three people: $490 to start and $500 on day 14. The second payment is waived if you shipped, told the world, and still have no first dollar. After the first three people, the price will be $1,990."}}, {"@type": "Question", "name": "What counts as a first dollar?", "acceptedAnswer": {"@type": "Answer", "text": "A payment from someone you did not already know. Friends and family are lovely and do not count."}}, {"@type": "Question", "name": "Do I build an iPhone app in the sprint?", "acceptedAnswer": {"@type": "Answer", "text": "No. You build a web app first. There is no review queue, no 30 percent cut and no developer fee, and it already works on every phone. An iPhone app can be your second product."}}]}
+  </script>
 </head>
 <body>
   <header class="topbar">
@@ -330,6 +333,35 @@
           <a class="button-ghost" href="https://x.com/chams_builds" target="_blank" rel="noopener noreferrer">DM @chams_builds</a>
           <a class="button-ghost" href="mailto:info@chamsdel.online?subject=First%20Dollar%20Sprint">Email info@chamsdel.online</a>
         </div>
+      </div>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-heading">
+      <div class="section-header">
+        <span class="eyebrow">Questions</span>
+        <h2 id="faq-heading" class="section-title">Questions about the First Dollar Sprint</h2>
+      </div>
+      <div class="grid two">
+        <article class="card">
+          <h3>What is the First Dollar Sprint?</h3>
+          <p>It is a two-week sprint for busy parents with an idea and a domain. You get an hour on weekdays, a longer block at the weekend, a one hour call to start, then 15 minutes every other day, with Slack in between, until your web app is live and a stranger has paid for it.</p>
+        </article>
+        <article class="card">
+          <h3>Who is the sprint for, and who is it not for?</h3>
+          <p>It is for a family, an idea and one protected hour a day. It is not for you yet if you have no idea at all, want an iPhone app as your first product, want someone to build it for you, cannot protect the hours, or have an idea that is a marketplace, a community, something companies buy through procurement, or health or financial advice.</p>
+        </article>
+        <article class="card">
+          <h3>How much does the sprint cost?</h3>
+          <p>The founding price is $990 for the first three people: $490 to start and $500 on day 14. The second payment is waived if you shipped, told the world, and still have no first dollar. After the first three people, the price will be $1,990.</p>
+        </article>
+        <article class="card">
+          <h3>What counts as a first dollar?</h3>
+          <p>A payment from someone you did not already know. Friends and family are lovely and do not count.</p>
+        </article>
+        <article class="card">
+          <h3>Do I build an iPhone app in the sprint?</h3>
+          <p>No. You build a web app first. There is no review queue, no 30 percent cut and no developer fee, and it already works on every phone. An iPhone app can be your second product.</p>
+        </article>
       </div>
     </section>
   </main>

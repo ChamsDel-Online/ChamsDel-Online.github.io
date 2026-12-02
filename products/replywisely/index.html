@@ -32,15 +32,33 @@
   <meta name="twitter:image" content="https://chamsdel.online/og/replywisely.png">
   <meta name="twitter:image:alt" content="ReplyWisely. Find customers on X.">
 
+  <script type="application/ld+json" id="entity-jsonld">
+  {"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://chamsdel.online/#organization", "name": "ChamsDel Online", "legalName": "ChamsDel Online LLC", "url": "https://chamsdel.online", "logo": "https://chamsdel.online/apple-touch-icon.png", "email": "mailto:info@chamsdel.online", "founder": {"@id": "https://chamsdel.online/#person"}, "sameAs": ["https://x.com/chams_builds", "https://airunbook.substack.com"]}, {"@type": "Person", "@id": "https://chamsdel.online/#person", "name": "Chaminda Delpagodage", "url": "https://chamsdel.online", "description": "CISO and AI leader in a regulated fintech. 20 years of experience in systems engineering, automation, platform reliability, cybersecurity, AI and leadership. Ex-PayPal.", "email": "mailto:info@chamsdel.online", "sameAs": ["https://x.com/chams_builds", "https://www.linkedin.com/in/chamindadelpagodage", "https://airunbook.substack.com"], "knowsAbout": ["cybersecurity", "AI adoption", "AI governance", "fintech", "platform reliability", "software products", "build in public"], "worksFor": {"@id": "https://chamsdel.online/#organization"}}]}
+  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "ReplyWisely",
     "url": "https://chamsdel.online/products/replywisely/",
-    "author": { "@type": "Person", "name": "Chaminda Delpagodage" },
+    "author": {
+      "@type": "Person",
+      "@id": "https://chamsdel.online/#person",
+      "name": "Chaminda Delpagodage",
+      "url": "https://chamsdel.online"
+    },
     "description": "A Chrome extension that finds people on X who have the problem your product solves and drafts a help-first reply you review before it posts.",
-    "applicationCategory": "BusinessApplication"
+    "applicationCategory": "BusinessApplication",
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://chamsdel.online/#organization",
+      "name": "ChamsDel Online",
+      "url": "https://chamsdel.online"
+    },
+    "@id": "https://chamsdel.online/products/replywisely/#app",
+    "inLanguage": "en-US",
+    "operatingSystem": "Chrome",
+    "applicationSubCategory": "Chrome extension"
   }
   </script>
 
@@ -48,6 +66,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/site.css">
+  <script type="application/ld+json" id="faq-jsonld">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is ReplyWisely?", "acceptedAnswer": {"@type": "Answer", "text": "ReplyWisely is a Chrome extension that finds people on X who have the problem your product solves and drafts a help-first reply you review before it posts."}}, {"@type": "Question", "name": "Who is ReplyWisely for?", "acceptedAnswer": {"@type": "Answer", "text": "Founders with a product who want to reach the people on X already describing the problem it solves, without scrolling for hours or pitching strangers."}}, {"@type": "Question", "name": "How does ReplyWisely find the right people?", "acceptedAnswer": {"@type": "Answer", "text": "It builds the X search from your product page, has AI read every result, keeps only the people who have the problem, and drafts a reply in your voice that helps first."}}, {"@type": "Question", "name": "Does ReplyWisely post for me?", "acceptedAnswer": {"@type": "Answer", "text": "No. You add your product once, and nothing posts until you have read it. You review every reply before it posts."}}]}
+  </script>
 </head>
 <body>
   <header class="topbar">
@@ -129,6 +150,31 @@
           <a class="button" href="https://x.com/chams_builds" target="_blank" rel="noopener noreferrer">Follow @chams_builds</a>
           <a class="button-ghost" href="/products/">See all products</a>
         </div>
+      </div>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-heading">
+      <div class="section-header">
+        <span class="eyebrow">Questions</span>
+        <h2 id="faq-heading" class="section-title">Quick answers about ReplyWisely</h2>
+      </div>
+      <div class="grid two">
+        <article class="card">
+          <h3>What is ReplyWisely?</h3>
+          <p>ReplyWisely is a Chrome extension that finds people on X who have the problem your product solves and drafts a help-first reply you review before it posts.</p>
+        </article>
+        <article class="card">
+          <h3>Who is ReplyWisely for?</h3>
+          <p>Founders with a product who want to reach the people on X already describing the problem it solves, without scrolling for hours or pitching strangers.</p>
+        </article>
+        <article class="card">
+          <h3>How does ReplyWisely find the right people?</h3>
+          <p>It builds the X search from your product page, has AI read every result, keeps only the people who have the problem, and drafts a reply in your voice that helps first.</p>
+        </article>
+        <article class="card">
+          <h3>Does ReplyWisely post for me?</h3>
+          <p>No. You add your product once, and nothing posts until you have read it. You review every reply before it posts.</p>
+        </article>
       </div>
     </section>
   </main>

@@ -32,19 +32,39 @@
   <meta name="twitter:image" content="https://chamsdel.online/og/products.png">
   <meta name="twitter:image:alt" content="Builds by Chaminda Delpagodage.">
 
+  <script type="application/ld+json" id="entity-jsonld">
+  {"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://chamsdel.online/#organization", "name": "ChamsDel Online", "legalName": "ChamsDel Online LLC", "url": "https://chamsdel.online", "logo": "https://chamsdel.online/apple-touch-icon.png", "email": "mailto:info@chamsdel.online", "founder": {"@id": "https://chamsdel.online/#person"}, "sameAs": ["https://x.com/chams_builds", "https://airunbook.substack.com"]}, {"@type": "Person", "@id": "https://chamsdel.online/#person", "name": "Chaminda Delpagodage", "url": "https://chamsdel.online", "description": "CISO and AI leader in a regulated fintech. 20 years of experience in systems engineering, automation, platform reliability, cybersecurity, AI and leadership. Ex-PayPal.", "email": "mailto:info@chamsdel.online", "sameAs": ["https://x.com/chams_builds", "https://www.linkedin.com/in/chamindadelpagodage", "https://airunbook.substack.com"], "knowsAbout": ["cybersecurity", "AI adoption", "AI governance", "fintech", "platform reliability", "software products", "build in public"], "worksFor": {"@id": "https://chamsdel.online/#organization"}}]}
+  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
+    "@type": "MobileApplication",
     "name": "30 Plants",
     "alternateName": "Plant Fiber Tracker: 30 Plants",
     "url": "https://thirty-plants-app.vercel.app",
     "downloadUrl": "https://apps.apple.com/app/id6840420410",
-    "author": { "@type": "Person", "name": "Chaminda Delpagodage" },
+    "author": {
+      "@type": "Person",
+      "@id": "https://chamsdel.online/#person",
+      "name": "Chaminda Delpagodage",
+      "url": "https://chamsdel.online"
+    },
     "description": "30 Plants counts the different plants you eat each week. Logging is free. Plus adds shareable cards, recipes and weekly ideas.",
     "applicationCategory": "HealthApplication",
     "operatingSystem": "iOS",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://chamsdel.online/#organization",
+      "name": "ChamsDel Online",
+      "url": "https://chamsdel.online"
+    },
+    "@id": "https://chamsdel.online/products/30-plants/#app",
+    "inLanguage": "en-US"
   }
   </script>
 
@@ -52,6 +72,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/site.css">
+  <script type="application/ld+json" id="faq-jsonld">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is 30 Plants?", "acceptedAnswer": {"@type": "Answer", "text": "30 Plants is a weekly plant-variety tracker for iPhone. Every different fruit, vegetable, whole grain, legume, nut, seed, herb, spice and mushroom you eat this week counts once, and the app keeps the tally. Variety is the goal, not portions or calories."}}, {"@type": "Question", "name": "How does 30 Plants score a week?", "acceptedAnswer": {"@type": "Answer", "text": "Fruit, vegetables, grains, legumes, nuts, seeds and mushrooms count 1 point each. Herbs, spices, coffee and tea count a quarter point. Your week starts on Monday."}}, {"@type": "Question", "name": "Is 30 Plants free?", "acceptedAnswer": {"@type": "Answer", "text": "Logging, the weekly grid, plant cards and an optional Sunday reminder are free. 30 Plants Plus, inside the app, adds shareable weekly cards and carousels, 28 high-variety recipes, weekly ideas and an archive of earlier weeks."}}, {"@type": "Question", "name": "How many plants can I search?", "acceptedAnswer": {"@type": "Answer", "text": "You can search 405 plants with real photos, or add your own. Nutrition per serving from USDA FoodData Central is shown for 272 plants."}}, {"@type": "Question", "name": "Is 30 Plants nutrition advice?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is a food variety log for everyday eating, not medical or nutrition advice. 30 is a popular weekly goal, not a medical target."}}]}
+  </script>
 </head>
 <body>
   <header class="topbar">
@@ -125,6 +148,35 @@
           <a class="store-badge store-badge--apple" href="https://apps.apple.com/app/id6840420410" target="_blank" rel="noopener noreferrer"><img src="/assets/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="120" height="40"></a>
         </div>
         <a class="button-ghost" href="https://thirty-plants-app.vercel.app" target="_blank" rel="noopener noreferrer">Visit the site</a>
+      </div>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-heading">
+      <div class="section-header">
+        <span class="eyebrow">Questions</span>
+        <h2 id="faq-heading" class="section-title">Quick answers about 30 Plants</h2>
+      </div>
+      <div class="grid two">
+        <article class="card">
+          <h3>What is 30 Plants?</h3>
+          <p>30 Plants is a weekly plant-variety tracker for iPhone. Every different fruit, vegetable, whole grain, legume, nut, seed, herb, spice and mushroom you eat this week counts once, and the app keeps the tally. Variety is the goal, not portions or calories.</p>
+        </article>
+        <article class="card">
+          <h3>How does 30 Plants score a week?</h3>
+          <p>Fruit, vegetables, grains, legumes, nuts, seeds and mushrooms count 1 point each. Herbs, spices, coffee and tea count a quarter point. Your week starts on Monday.</p>
+        </article>
+        <article class="card">
+          <h3>Is 30 Plants free?</h3>
+          <p>Logging, the weekly grid, plant cards and an optional Sunday reminder are free. 30 Plants Plus, inside the app, adds shareable weekly cards and carousels, 28 high-variety recipes, weekly ideas and an archive of earlier weeks.</p>
+        </article>
+        <article class="card">
+          <h3>How many plants can I search?</h3>
+          <p>You can search 405 plants with real photos, or add your own. Nutrition per serving from USDA FoodData Central is shown for 272 plants.</p>
+        </article>
+        <article class="card">
+          <h3>Is 30 Plants nutrition advice?</h3>
+          <p>No. It is a food variety log for everyday eating, not medical or nutrition advice. 30 is a popular weekly goal, not a medical target.</p>
+        </article>
       </div>
     </section>
   </main>

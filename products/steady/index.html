@@ -32,16 +32,41 @@
   <meta name="twitter:image" content="https://chamsdel.online/og/products.png">
   <meta name="twitter:image:alt" content="Builds by Chaminda Delpagodage.">
 
+  <script type="application/ld+json" id="entity-jsonld">
+  {"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://chamsdel.online/#organization", "name": "ChamsDel Online", "legalName": "ChamsDel Online LLC", "url": "https://chamsdel.online", "logo": "https://chamsdel.online/apple-touch-icon.png", "email": "mailto:info@chamsdel.online", "founder": {"@id": "https://chamsdel.online/#person"}, "sameAs": ["https://x.com/chams_builds", "https://airunbook.substack.com"]}, {"@type": "Person", "@id": "https://chamsdel.online/#person", "name": "Chaminda Delpagodage", "url": "https://chamsdel.online", "description": "CISO and AI leader in a regulated fintech. 20 years of experience in systems engineering, automation, platform reliability, cybersecurity, AI and leadership. Ex-PayPal.", "email": "mailto:info@chamsdel.online", "sameAs": ["https://x.com/chams_builds", "https://www.linkedin.com/in/chamindadelpagodage", "https://airunbook.substack.com"], "knowsAbout": ["cybersecurity", "AI adoption", "AI governance", "fintech", "platform reliability", "software products", "build in public"], "worksFor": {"@id": "https://chamsdel.online/#organization"}}]}
+  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
+    "@type": "MobileApplication",
     "name": "Steady",
     "url": "https://steadyfasting.app",
-    "author": { "@type": "Person", "name": "Chaminda Delpagodage" },
+    "author": {
+      "@type": "Person",
+      "@id": "https://chamsdel.online/#person",
+      "name": "Chaminda Delpagodage",
+      "url": "https://chamsdel.online"
+    },
     "description": "An intermittent fasting app for iPhone and Android. Other fasting apps count the hours. Steady gets you through the hard one. No account, and nothing you enter leaves your phone.",
     "applicationCategory": "HealthApplication",
-    "operatingSystem": "iOS, Android"
+    "operatingSystem": "iOS, Android",
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://chamsdel.online/#organization",
+      "name": "ChamsDel Online",
+      "url": "https://chamsdel.online"
+    },
+    "@id": "https://chamsdel.online/products/steady/#app",
+    "inLanguage": "en-US",
+    "downloadUrl": [
+      "https://apps.apple.com/app/id6806104936",
+      "https://play.google.com/store/apps/details?id=com.chamsdel.steady"
+    ],
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
   }
   </script>
 
@@ -49,6 +74,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/site.css">
+  <script type="application/ld+json" id="faq-jsonld">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Steady?", "acceptedAnswer": {"@type": "Answer", "text": "Steady is an intermittent fasting app for iPhone and Android, built for people who already fast. Other fasting apps count the hours. Steady gets you through the hard one."}}, {"@type": "Question", "name": "How does Steady help in the hard hour?", "acceptedAnswer": {"@type": "Answer", "text": "You tell Steady which hour usually decides your fast, and it checks in half an hour before it. You can log how you feel in two taps, get three minutes of slow breathing or a small puzzle, and Steady checks back in about two hours later."}}, {"@type": "Question", "name": "Does Steady need an account?", "acceptedAnswer": {"@type": "Answer", "text": "No. There is no account, and nothing you enter leaves your phone."}}, {"@type": "Question", "name": "How much does Steady cost?", "acceptedAnswer": {"@type": "Answer", "text": "Steady is free to download, then a paid subscription."}}, {"@type": "Question", "name": "Is Steady medical advice?", "acceptedAnswer": {"@type": "Answer", "text": "No. Steady is not a medical device and does not give medical advice. Fasting windows run from 12 to 20 hours."}}]}
+  </script>
 </head>
 <body>
   <header class="topbar">
@@ -124,6 +152,35 @@
           <a class="store-badge store-badge--apple" href="https://apps.apple.com/app/apple-store/id6806104936?pt=128339296&amp;ct=chamsdel&amp;mt=8" target="_blank" rel="noopener noreferrer"><img src="/assets/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="120" height="40"></a>
           <a class="store-badge store-badge--google" href="https://play.google.com/store/apps/details?id=com.chamsdel.steady&amp;referrer=utm_source%3Dchamsdel%26utm_campaign%3Dproduct_page" target="_blank" rel="noopener noreferrer"><img src="/assets/badges/get-it-on-google-play.png" alt="Get it on Google Play" width="155" height="60"></a>
         </div>
+      </div>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-heading">
+      <div class="section-header">
+        <span class="eyebrow">Questions</span>
+        <h2 id="faq-heading" class="section-title">Quick answers about Steady</h2>
+      </div>
+      <div class="grid two">
+        <article class="card">
+          <h3>What is Steady?</h3>
+          <p>Steady is an intermittent fasting app for iPhone and Android, built for people who already fast. Other fasting apps count the hours. Steady gets you through the hard one.</p>
+        </article>
+        <article class="card">
+          <h3>How does Steady help in the hard hour?</h3>
+          <p>You tell Steady which hour usually decides your fast, and it checks in half an hour before it. You can log how you feel in two taps, get three minutes of slow breathing or a small puzzle, and Steady checks back in about two hours later.</p>
+        </article>
+        <article class="card">
+          <h3>Does Steady need an account?</h3>
+          <p>No. There is no account, and nothing you enter leaves your phone.</p>
+        </article>
+        <article class="card">
+          <h3>How much does Steady cost?</h3>
+          <p>Steady is free to download, then a paid subscription.</p>
+        </article>
+        <article class="card">
+          <h3>Is Steady medical advice?</h3>
+          <p>No. Steady is not a medical device and does not give medical advice. Fasting windows run from 12 to 20 hours.</p>
+        </article>
       </div>
     </section>
   </main>

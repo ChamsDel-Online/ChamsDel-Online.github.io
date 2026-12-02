@@ -39,18 +39,38 @@
   <meta name="twitter:image" content="https://chamsdel.online/og/default.png">
   <meta name="twitter:image:alt" content="Compliance Framework Finder: which frameworks apply to your business">
 
+  <script type="application/ld+json" id="entity-jsonld">
+  {"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://chamsdel.online/#organization", "name": "ChamsDel Online", "legalName": "ChamsDel Online LLC", "url": "https://chamsdel.online", "logo": "https://chamsdel.online/apple-touch-icon.png", "email": "mailto:info@chamsdel.online", "founder": {"@id": "https://chamsdel.online/#person"}, "sameAs": ["https://x.com/chams_builds", "https://airunbook.substack.com"]}, {"@type": "Person", "@id": "https://chamsdel.online/#person", "name": "Chaminda Delpagodage", "url": "https://chamsdel.online", "description": "CISO and AI leader in a regulated fintech. 20 years of experience in systems engineering, automation, platform reliability, cybersecurity, AI and leadership. Ex-PayPal.", "email": "mailto:info@chamsdel.online", "sameAs": ["https://x.com/chams_builds", "https://www.linkedin.com/in/chamindadelpagodage", "https://airunbook.substack.com"], "knowsAbout": ["cybersecurity", "AI adoption", "AI governance", "fintech", "platform reliability", "software products", "build in public"], "worksFor": {"@id": "https://chamsdel.online/#organization"}}]}
+  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
+    "@type": "WebApplication",
     "name": "Compliance Framework Finder",
     "url": "https://chamsdel.online/tools/compliance-framework-finder/",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Any",
     "description": "A free browser-based tool that identifies which compliance frameworks apply to your business based on industry, size, data types, and geography. Covers SOC 2, PCI DSS, HIPAA, GDPR, ISO 27001, NIST CSF, CCPA, and FedRAMP.",
     "isAccessibleForFree": true,
-    "author": { "@type": "Person", "name": "Chaminda Delpagodage", "url": "https://chamsdel.online" },
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    "author": {
+      "@type": "Person",
+      "@id": "https://chamsdel.online/#person",
+      "name": "Chaminda Delpagodage",
+      "url": "https://chamsdel.online"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://chamsdel.online/#organization",
+      "name": "ChamsDel Online",
+      "url": "https://chamsdel.online"
+    },
+    "@id": "https://chamsdel.online/tools/compliance-framework-finder/#app",
+    "inLanguage": "en-US"
   }
   </script>
 
