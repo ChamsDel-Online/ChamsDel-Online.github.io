@@ -35,6 +35,12 @@
       if (!a.closest("nav")) send("advisory_click", { link_location: loc });
     } else if (/^(https:\/\/chamsdel\.online)?\/tools\/ai-/.test(href)) {
       send("tool_link_click", { link_location: loc, tool_path: href.replace("https://chamsdel.online", "") });
+    } else if (a.classList.contains("store-badge") || href.indexOf("apps.apple.com") !== -1 || href.indexOf("play.google.com") !== -1) {
+      send("store_badge_click", {
+        link_location: loc,
+        store: href.indexOf("play.google.com") !== -1 ? "google_play" : "app_store",
+        app_name: a.getAttribute("data-app") || ""
+      });
     }
   });
 
