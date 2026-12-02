@@ -666,7 +666,7 @@ layout: default
         <div class="v0-card-icon">📱</div>
         <h3>Mobile Apps</h3>
         <p>
-          I've built several iOS apps using React Native and Expo. 
+          I've built several mobile apps using React Native and Expo. 
           I use Figma for app design and Supabase for backend. 
           The cross-platform approach lets me ship faster while maintaining native feel. 
           Each launch teaches me something new about mobile UX patterns.
