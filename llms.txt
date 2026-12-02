@@ -1,0 +1,55 @@
+# ChamsDel Online
+
+> ChamsDel Online is the site of Chaminda Delpagodage, a CISO and AI leader in a regulated fintech with 20 years of experience in systems engineering, automation, platform reliability, cybersecurity, AI and leadership (ex-PayPal). He builds indie iPhone apps, a Chrome extension and free founder tools in public, and advises regulated companies on getting AI approved by security and used by their teams. Operated by ChamsDel Online LLC.
+
+Contact: info@chamsdel.online. X: https://x.com/chams_builds. LinkedIn: https://www.linkedin.com/in/chamindadelpagodage. Newsletter: https://airunbook.substack.com
+
+## AI advisory
+
+- [Fractional AI advisory](https://chamsdel.online/advisory/): Workforce AI rollout for regulated companies. Starts with a two-week AI Readiness Review, from $3,750, credited toward the 90-Day Pilot Rollout if booked within 60 days.
+- [AI Use Policy Starter](https://chamsdel.online/tools/ai-use-policy-starter/): Free tool that builds a one-page AI acceptable use policy in your browser.
+- [Compliance Framework Finder](https://chamsdel.online/tools/compliance-framework-finder/): Free tool that shows which compliance frameworks, from SOC 2 and PCI DSS to GDPR, may apply to your business.
+- [Shadow AI: how to find it without banning ChatGPT](https://chamsdel.online/blog/how-to-find-shadow-ai-without-banning-chatgpt/): Five steps for a regulated company to find unapproved AI use.
+- [The one-page AI acceptable use policy for regulated companies](https://chamsdel.online/blog/one-page-ai-acceptable-use-policy-for-regulated-companies/): What goes on the page, and the extra lines for PCI, HIPAA and SOC 2.
+- [AI policy exceptions: every one needs an end date](https://chamsdel.online/blog/every-ai-exception-needs-an-end-date/): Exception versus risk acceptance, seven things to record, and a monthly review.
+- [The fastest AI approval starts with a will-not list](https://chamsdel.online/blog/the-fastest-ai-approval-starts-with-a-will-not-list/): What gets a quick yes from a security reviewer.
+- [Helping non-tech operators adopt AI without failing the audit](https://chamsdel.online/blog/ai-adoption-without-failing-the-audit/): The Govern, Enable, Measure method and who it is for.
+- [Why I started my AI advisory practice](https://chamsdel.online/blog/why-i-started-sound-ai-advisors/): The reason the advisory practice exists.
+- [The Boring AI Runbook](https://airunbook.substack.com): Free newsletter with plain-language runbooks on getting AI approved, adopted and measured.
+
+## Apps and products
+
+- [All products](https://chamsdel.online/products/): Every build, with status.
+- [Steady](https://chamsdel.online/products/steady/): Intermittent fasting app for iPhone and Android that gets you through the hard hour. No account.
+- [KeptCue](https://chamsdel.online/products/keptcue/): Home maintenance tracker for first-year homeowners, on the App Store for iPhone.
+- [Own Island](https://chamsdel.online/products/own-island/): iPhone app with real, cited teachings of the Buddha matched to how you feel.
+- [30 Plants](https://chamsdel.online/products/30-plants/): Weekly plant-variety tracker for iPhone.
+- [ReplyWisely](https://chamsdel.online/products/replywisely/): Chrome extension that finds people on X who have the problem your product solves and drafts help-first replies you review.
+- [IkigaiNiche](https://chamsdel.online/products/ikigainiche/): Find a niche that is personally sustainable and externally viable.
+- [NicheSlap](https://chamsdel.online/products/nicheslap/): Free X account analyzer that shows which niche, bio and offer earned real views and replies.
+
+## Free tools
+
+- [Free tools index](https://chamsdel.online/tools/): All free founder tools.
+- [SaaS Spend, Cost and Pricing Calculator](https://chamsdel.online/tools/saas-pricing-calculator/): Total SaaS spend, cost per employee and savings from unused seats, plus what to charge for your own SaaS.
+- [Time Budget Calculator](https://chamsdel.online/tools/time-budget-calculator/): Weekly builder hours from weeknight sessions and weekend time.
+- [Build in Public Post Generator](https://chamsdel.online/tools/build-in-public-post-generator/): Post angles for X and LinkedIn from six inputs.
+- [Freedom Calculator](https://chamsdel.online/tools/freedom-calculator/): How much revenue your life needs.
+- [MVP Launch Checklist](https://chamsdel.online/tools/mvp-launch-checklist/): Check the basics before you send people to your MVP.
+
+## Build log
+
+- [Build log](https://chamsdel.online/blog/): Build logs, postmortems, product stories and advisory posts.
+- [Spare energy, not spare time](https://chamsdel.online/blog/spare-energy-not-spare-time/): How I pick what to build with a day job and kids.
+- [Small bets only work if you stay long enough to find out](https://chamsdel.online/blog/small-bets-only-work-if-you-stay/): What went wrong with small bets and how to tell a slow idea from a dead one.
+- [Two questions I ask before I pick a problem worth solving](https://chamsdel.online/blog/two-questions-before-i-pick-a-problem-worth-solving/): Lessons from four shut-down products.
+- [IkigaiNiche turns one](https://chamsdel.online/blog/ikigainiche-turns-one-same-problem-four-people/): A year of commits on IkigaiNiche.
+
+## Programs
+
+- [First Dollar Sprint](https://chamsdel.online/first-dollar/): A two-week sprint for busy parents to ship a first web app and make a first internet dollar. Founding price $990.
+
+## Optional
+
+- [Privacy](https://chamsdel.online/privacy.html)
+- [Terms](https://chamsdel.online/terms.html)

@@ -3,4 +3,46 @@ Allow: /
 Disallow: /privacy.html
 Disallow: /terms.html
 
+# AI search and answer-engine crawlers: explicitly allowed, same path rules as everyone else.
+User-agent: GPTBot
+Allow: /
+Disallow: /privacy.html
+Disallow: /terms.html
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /privacy.html
+Disallow: /terms.html
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /privacy.html
+Disallow: /terms.html
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /privacy.html
+Disallow: /terms.html
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /privacy.html
+Disallow: /terms.html
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /privacy.html
+Disallow: /terms.html
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /privacy.html
+Disallow: /terms.html
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /privacy.html
+Disallow: /terms.html
+
 Sitemap: https://chamsdel.online/sitemap.xml
+
