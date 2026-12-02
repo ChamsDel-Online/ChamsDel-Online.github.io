@@ -1725,14 +1725,11 @@ input:focus, select:focus, textarea:focus,
   .footer-row { width: min(calc(100% - 28px), var(--max-width)); }
 
   .nav {
-    gap: 20px;
+    gap: 10px 16px;
     font-size: 0.9rem;
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: none;
+    flex-wrap: wrap;
+    overflow-x: visible;
   }
-  .nav::-webkit-scrollbar { display: none; }
 
   .footer-row { flex-direction: column; align-items: flex-start; }
 
@@ -1832,8 +1829,16 @@ input:focus, select:focus, textarea:focus,
 .cta-links a { color: var(--text-on-dark); text-decoration: underline; text-underline-offset: 3px; }
 
 @media (max-width: 640px) {
-  .topbar-inner { flex-wrap: wrap; gap: 10px 24px; }
+  .topbar-inner { flex-wrap: wrap; gap: 10px 16px; }
   .topbar-inner .nav { width: 100%; }
+  /* When the menu toggle is present, keep brand + Menu on one row until opened. */
+  .topbar:has(.nav-toggle) .topbar-inner { flex-wrap: nowrap; gap: 10px 12px; }
+  .topbar:has(.nav-toggle).nav-open .topbar-inner { flex-wrap: wrap; }
+  .topbar:has(.nav-toggle) .brand {
+    font-size: 1.28rem;
+    white-space: nowrap;
+    min-width: 0;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -2103,5 +2108,130 @@ a.tool-mini:focus-visible strong {
 
   .app-card-body h2 {
     font-size: 1.5rem;
+  }
+}
+
+
+/* ── Nav toggle and compact mobile menu ──────────────────────── */
+
+.nav-toggle {
+  display: none;
+  appearance: none;
+  margin: 0;
+  margin-left: auto;
+  padding: 0.4rem 0.95rem;
+  min-height: 44px;
+  min-width: 44px;
+  border: 2px solid var(--text-primary);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  cursor: pointer;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.nav-toggle:hover,
+.nav-toggle:focus-visible {
+  background: var(--text-primary);
+  color: var(--bg-primary);
+}
+
+@media (max-width: 1100px) {
+  .nav-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* No-JS fallback: wrap every item, no sideways scroll. */
+  .topbar:not(:has(.nav-toggle)) {
+    /* brand and links can wrap */
+  }
+  .topbar:not(:has(.nav-toggle)) .topbar-inner {
+    flex-wrap: wrap;
+    gap: 10px 16px;
+  }
+  .topbar:not(:has(.nav-toggle)) .nav {
+    width: 100%;
+    flex-wrap: wrap;
+    overflow: visible;
+    gap: 10px 16px;
+  }
+
+  /* JS menu: hide the link list until opened. */
+  .topbar:has(.nav-toggle) .nav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    overflow: visible;
+    padding: 0.35rem 0 0.5rem;
+  }
+
+  .topbar.nav-open:has(.nav-toggle) .topbar-inner,
+  .topbar:has(.nav-toggle[aria-expanded="true"]) .topbar-inner {
+    flex-wrap: wrap;
+  }
+
+  .topbar.nav-open:has(.nav-toggle) .nav,
+  .topbar:has(.nav-toggle[aria-expanded="true"]) .nav {
+    display: flex;
+  }
+
+  .topbar:has(.nav-toggle) .nav a {
+    white-space: normal;
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0.65rem 0;
+    border-bottom: 1px solid var(--border-soft);
+  }
+
+  .topbar:has(.nav-toggle) .nav a.button {
+    margin-top: 0.85rem;
+    margin-bottom: 0.15rem;
+    justify-content: center;
+    border-bottom: none;
+    min-height: 52px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+@media (min-width: 1101px) {
+  .nav-toggle {
+    display: none !important;
+  }
+
+  .topbar .nav {
+    display: flex !important;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    width: auto;
+    overflow: visible;
+    padding: 0;
+    gap: 34px;
+  }
+
+  .topbar .nav a {
+    border-bottom: none;
+    padding: 0;
+    min-height: 0;
+    display: inline;
+    width: auto;
+  }
+
+  .topbar .nav a.button {
+    margin: 0;
+    width: auto;
+    min-height: 52px;
+    display: inline-flex;
+    padding: 0.95rem 2rem;
   }
 }
