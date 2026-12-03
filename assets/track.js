@@ -31,6 +31,10 @@
       send("email_click", { link_location: loc });
     } else if (href.indexOf("gumroad.com/l/ship-safe") !== -1) {
       send("ship_safe_kit_click", { link_location: loc });
+    } else if (href.indexOf("replywisely.com") !== -1) {
+      send("replywisely_click", { link_location: loc });
+    } else if (a.getAttribute("data-track") === "app") {
+      send("app_click", { link_location: loc, app_name: a.getAttribute("data-app") || "" });
     } else if (href.indexOf("airunbook.substack.com") !== -1) {
       send("runbook_click", { link_location: loc });
     } else if (href.indexOf("x.com/chams_builds") !== -1 || href.indexOf("twitter.com/chams_builds") !== -1) {
