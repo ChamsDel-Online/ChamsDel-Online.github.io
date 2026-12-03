@@ -47,6 +47,10 @@ Contact: info@chamsdel.online. X: https://x.com/chams_builds. LinkedIn: https://
 - [Two questions I ask before I pick a problem worth solving](https://chamsdel.online/blog/two-questions-before-i-pick-a-problem-worth-solving/): Lessons from four shut-down products.
 - [IkigaiNiche turns one](https://chamsdel.online/blog/ikigainiche-turns-one-same-problem-four-people/): A year of commits on IkigaiNiche.
 
+## Start here
+
+- [X bio landing page](https://chamsdel.online/x/): Free Ship-Safe Kit for builders shipping AI apps (8 checklists and 9 skills, $0+), plus The Boring AI Runbook. The link used on @chams_builds.
+
 ## Programs
 
 - [First Dollar Sprint](https://chamsdel.online/first-dollar/): A two-week sprint for busy parents to ship a first web app and make a first internet dollar. Founding price $990.

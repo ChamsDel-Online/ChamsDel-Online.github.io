@@ -29,8 +29,14 @@
       send("book_call_click", { link_location: loc });
     } else if (href.indexOf("mailto:") === 0) {
       send("email_click", { link_location: loc });
+    } else if (href.indexOf("gumroad.com/l/ship-safe") !== -1) {
+      send("ship_safe_kit_click", { link_location: loc });
     } else if (href.indexOf("airunbook.substack.com") !== -1) {
       send("runbook_click", { link_location: loc });
+    } else if (href.indexOf("x.com/chams_builds") !== -1 || href.indexOf("twitter.com/chams_builds") !== -1) {
+      send("x_profile_click", { link_location: loc });
+    } else if (href.indexOf("linkedin.com/in/chamindadelpagodage") !== -1) {
+      send("linkedin_click", { link_location: loc });
     } else if (/^(https:\/\/chamsdel\.online)?\/advisory\/?(#.*)?$/.test(href) && window.location.pathname.indexOf("/advisory") !== 0) {
       if (!a.closest("nav")) send("advisory_click", { link_location: loc });
     } else if (/^(https:\/\/chamsdel\.online)?\/tools\/ai-/.test(href)) {

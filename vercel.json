@@ -19,6 +19,10 @@
       "handle": "filesystem"
     },
     {
+      "src": "/x/?",
+      "dest": "/x/index.html"
+    },
+    {
       "src": "/apps/?",
       "dest": "/apps/index.html"
     },
