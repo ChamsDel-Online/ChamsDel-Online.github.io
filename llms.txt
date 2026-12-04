@@ -7,8 +7,8 @@ Contact: info@chamsdel.online. X: https://x.com/chams_builds. LinkedIn: https://
 ## AI advisory
 
 - [Fractional AI advisory](https://chamsdel.online/advisory/): Workforce AI rollout for regulated companies. Starts with a two-week AI Readiness Review, from $3,750, credited toward the 90-Day Pilot Rollout if booked within 60 days.
-- [AI Use Policy Starter](https://chamsdel.online/tools/ai-use-policy-starter/): Free tool that builds a one-page AI acceptable use policy in your browser.
-- [Compliance Framework Finder](https://chamsdel.online/tools/compliance-framework-finder/): Free tool that shows which compliance frameworks, from SOC 2 and PCI DSS to GDPR, may apply to your business.
+- [AI Use Policy Starter](https://chamsdel.online/tools/ai-use-policy-starter/): Free tool that builds a one-page AI acceptable use policy in your browser, with a share link, print view and one-week rollout plan.
+- [Compliance Framework Finder](https://chamsdel.online/tools/compliance-framework-finder/): Free tool. Twelve questions map to the laws and frameworks that likely apply (GDPR, UK GDPR, HIPAA, CCPA, COPPA, FTC Safeguards Rule, PCI DSS, SOC 2, ISO/IEC 27001, NIST CSF 2.0, EU AI Act and more), with why, key obligations, first steps and official source links.
 - [Shadow AI: how to find it without banning ChatGPT](https://chamsdel.online/blog/how-to-find-shadow-ai-without-banning-chatgpt/): Five steps for a regulated company to find unapproved AI use.
 - [The one-page AI acceptable use policy for regulated companies](https://chamsdel.online/blog/one-page-ai-acceptable-use-policy-for-regulated-companies/): What goes on the page, and the extra lines for PCI, HIPAA and SOC 2.
 - [AI readiness assessment: what it should cover](https://chamsdel.online/blog/what-an-ai-readiness-assessment-should-cover/): The four outputs of an AI readiness assessment for a regulated company, plus a 10-question self-check.
@@ -33,12 +33,21 @@ Contact: info@chamsdel.online. X: https://x.com/chams_builds. LinkedIn: https://
 
 ## Free tools
 
-- [Free tools index](https://chamsdel.online/tools/): All free founder tools.
-- [SaaS Spend, Cost and Pricing Calculator](https://chamsdel.online/tools/saas-pricing-calculator/): Total SaaS spend, cost per employee and savings from unused seats, plus what to charge for your own SaaS.
-- [Time Budget Calculator](https://chamsdel.online/tools/time-budget-calculator/): Weekly builder hours from weeknight sessions and weekend time.
-- [Build in Public Post Generator](https://chamsdel.online/tools/build-in-public-post-generator/): Post angles for X and LinkedIn from six inputs.
-- [Freedom Calculator](https://chamsdel.online/tools/freedom-calculator/): How much revenue your life needs.
-- [MVP Launch Checklist](https://chamsdel.online/tools/mvp-launch-checklist/): Check the basics before you send people to your MVP.
+- [Free tools index](https://chamsdel.online/tools/): All sixteen free tools. Each runs in the browser and can copy, share or print its result.
+- [Side Project Time Budget Calculator](https://chamsdel.online/tools/time-budget-calculator/): Realistic weekly builder hours after skipped sessions, scope fit and a week by week plan.
+- [Micro SaaS Idea Scorecard](https://chamsdel.online/tools/saas-idea-scorecard/): Scores an idea on pain, willingness to pay, reach, energy and speed, with a validation plan.
+- [SaaS Spend and Pricing Calculator](https://chamsdel.online/tools/saas-pricing-calculator/): SaaS spend, cost per employee and seat savings, plus a starting price, customers needed at other prices and churn replacement.
+- [MVP Launch Checklist](https://chamsdel.online/tools/mvp-launch-checklist/): Sixteen launch checks with must-have blockers, a fix list and a launch day plan.
+- [Build in Public Post Generator](https://chamsdel.online/tools/build-in-public-post-generator/): Eight post drafts for X or LinkedIn, a thread outline and a weekly rhythm from six inputs, no AI.
+- [Tweet Hook Generator](https://chamsdel.online/tools/tweet-hook-generator/): Twelve opening lines across six hook formulas with a next-line tip for each.
+- [X Bio Generator](https://chamsdel.online/tools/x-bio-generator/): Up to six X bios under 160 characters with coverage checks and a profile checklist.
+- [X Growth Chart](https://chamsdel.online/tools/x-analytics-chart/): Charts an X analytics CSV in the browser with KPIs, engagement rate, best day and next moves.
+- [Niche Clarity Scorecard](https://chamsdel.online/tools/niche-clarity-scorecard/): Weighted score across six niche dimensions and what to fix this week.
+- [Weighted Decision Matrix](https://chamsdel.online/tools/decision-matrix/): Weighted scoring with a winner margin and a sensitivity check.
+- [Freedom Number Calculator](https://chamsdel.online/tools/freedom-calculator/): Escape number at 3%, 4% and 5% and a monthly business income target.
+- [Brand Archetype Quiz](https://chamsdel.online/tools/brand-archetype-quiz/): Primary and secondary archetype in 10 questions with do and avoid rules and post prompts.
+- [Brand Archetype Wheel](https://chamsdel.online/tools/brand-archetype-wheel/): All 12 brand archetypes with sample X voices and post prompts.
+- [Branding IQ Quiz](https://chamsdel.online/tools/branding-iq-quiz/): Brand score across five pillars with an upgrade list for weak answers.
 
 ## Build log
 
