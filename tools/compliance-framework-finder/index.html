@@ -11,7 +11,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Compliance Framework Finder: which frameworks apply to your business | ChamsDel Online</title>
-  <meta name="description" content="Free compliance framework finder. Answer a few questions to see which frameworks may apply to your business, including SOC 2, HIPAA, PCI DSS and GDPR.">
+  <meta name="description" content="Free compliance framework finder. Answer twelve questions to see which laws and frameworks likely apply (GDPR, HIPAA, CCPA, PCI DSS, SOC 2, FTC Safeguards Rule and more), why, key obligations, first steps and official sources.">
   <meta name="author" content="Chaminda Delpagodage">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#F5EFE4">
@@ -23,7 +23,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ChamsDel Online">
   <meta property="og:title" content="Compliance Framework Finder: which frameworks apply to your business">
-  <meta property="og:description" content="Free compliance framework finder. Answer a few questions to see which frameworks may apply to your business, including SOC 2, HIPAA, PCI DSS and GDPR.">
+  <meta property="og:description" content="Free compliance framework finder. Answer twelve questions to see which laws and frameworks likely apply (GDPR, HIPAA, CCPA, PCI DSS, SOC 2, FTC Safeguards Rule and more), why, key obligations, first steps and official sources.">
   <meta property="og:url" content="https://chamsdel.online/tools/compliance-framework-finder/">
   <meta property="og:image" content="https://chamsdel.online/og/default.png">
   <meta property="og:image:width" content="1200">
@@ -35,7 +35,7 @@
   <meta name="twitter:site" content="@chams_builds">
   <meta name="twitter:creator" content="@chams_builds">
   <meta name="twitter:title" content="Compliance Framework Finder: which frameworks apply to your business">
-  <meta name="twitter:description" content="Free compliance framework finder. Answer a few questions to see which frameworks may apply to your business, including SOC 2, HIPAA, PCI DSS and GDPR.">
+  <meta name="twitter:description" content="Free compliance framework finder. Answer twelve questions to see which laws and frameworks likely apply (GDPR, HIPAA, CCPA, PCI DSS, SOC 2, FTC Safeguards Rule and more), why, key obligations, first steps and official sources.">
   <meta name="twitter:image" content="https://chamsdel.online/og/default.png">
   <meta name="twitter:image:alt" content="Compliance Framework Finder: which frameworks apply to your business">
 
@@ -87,42 +87,60 @@
   </script>
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Which compliance framework do I actually need?",
-        "acceptedAnswer": { "@type": "Answer", "text": "It depends on three things: your industry, the data you handle, and where your customers are. A B2B SaaS selling to enterprises almost always needs SOC 2. Anyone touching card payments needs PCI DSS. Healthcare in the US means HIPAA. EU users mean GDPR. This tool asks eight questions and maps your answers to the frameworks that apply." }
-      },
-      {
-        "@type": "Question",
-        "name": "Do I need SOC 2 as a startup?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Not by law: SOC 2 is voluntary. You need it when enterprise buyers start asking for it in security questionnaires. That usually happens around your first real enterprise deal or when ACVs move above ~$25k. Start with a Type 1 report (point-in-time), then a Type 2 (six to twelve months) once you're past the first audit cycle." }
-      },
-      {
-        "@type": "Question",
-        "name": "When do I need PCI DSS?",
-        "acceptedAnswer": { "@type": "Answer", "text": "The moment you store, process, or transmit cardholder data. If you use Stripe Checkout or a hosted payment iframe, you're typically in scope for SAQ A (the lightest tier). If card data ever touches your servers, you're in a much heavier tier. The scope question matters more than the volume question, offload processing to a provider and your PCI burden drops dramatically." }
-      },
-      {
-        "@type": "Question",
-        "name": "Does GDPR apply to US companies?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes, if you have users in the EU or UK, or if you monitor EU residents' behavior (analytics, ad targeting). Location of your company doesn't matter, location of the data subject does. Minimum you need: a lawful basis for processing, a privacy notice, a way to handle data subject requests, and a Data Processing Agreement with every sub-processor." }
-      },
-      {
-        "@type": "Question",
-        "name": "What's the difference between SOC 2 and ISO 27001?",
-        "acceptedAnswer": { "@type": "Answer", "text": "SOC 2 is a US-led attestation focused on service organization controls against five trust principles. ISO 27001 is an international certification for an Information Security Management System (ISMS). US buyers usually ask for SOC 2; European and APAC buyers often prefer ISO 27001. Many companies eventually do both because 70–80% of the controls overlap." }
-      },
-      {
-        "@type": "Question",
-        "name": "How do I train my team on compliance once I know which framework applies?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Identify the framework first, then drill the controls into muscle memory. CompliQuiz is a question-based compliance training tool covering SOC 2, PCI DSS, HIPAA, GDPR, ISO 27001, and more, useful for onboarding new engineers and keeping the existing team audit-ready without sitting through another PDF." }
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Which compliance framework do I actually need?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on the data you handle, how you take payments, where your customers are and who you sell to. Laws such as GDPR, HIPAA, the CCPA, COPPA and the FTC Safeguards Rule apply when specific facts are true. PCI DSS applies through your card processor agreement. SOC 2 and ISO/IEC 27001 are voluntary, but business buyers often ask for them. The finder above maps your answers to each one and links the official source."
       }
-    ]
-  }
+    },
+    {
+      "@type": "Question",
+      "name": "Is SOC 2 legally required?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. SOC 2 is an examination by an independent CPA firm against the AICPA Trust Services Criteria. A Type 1 report covers the design of controls at a point in time, and a Type 2 report also tests whether they worked over a period. You need one when your customers ask for it, usually in a vendor security review."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When do I need PCI DSS?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "As soon as you store, process or transmit cardholder data, or run systems that can affect its security. A fully hosted or redirect checkout keeps most card data off your systems and usually points to the shortest Self-Assessment Questionnaire, SAQ A. Your processor or acquirer confirms which validation applies to you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does GDPR apply to US companies?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, when a company outside the EU offers goods or services to people in the EU or monitors their behaviour there, for example through analytics or ad tracking (GDPR Article 3). Where your company is based does not decide it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the CCPA apply to small businesses?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Only if the business meets at least one threshold: annual gross revenue over $26,625,000 in the prior calendar year (the figure adjusted on January 1, 2025), buying, selling or sharing the personal information of 100,000 or more California consumers or households, or earning 50% or more of revenue from selling or sharing it. Service providers to covered businesses still get CCPA duties through their contracts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between SOC 2 and ISO 27001?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "SOC 2 is an attestation report written by a CPA firm about your controls. ISO/IEC 27001 is a certification that your information security management system meets the standard, issued by an independent certification body, not by ISO itself."
+      }
+    }
+  ]
+}
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -151,71 +169,64 @@
 
   <main class="site-shell page stack">
     <section class="card">
-      <div class="eyebrow">Free Tool · Cybersecurity</div>
+      <div class="eyebrow">Free tool · Compliance</div>
       <h1 class="product-title">Compliance Framework <span>Finder</span></h1>
-      <p class="lead">Answer eight questions about your business and instantly see which compliance frameworks likely apply to you, from SOC 2 and PCI DSS to GDPR and FedRAMP. Once you know which frameworks apply, the harder problem is actually achieving readiness. That's where <a class="tool-link" href="/products/finsecscorecard/">FinSec Scorecard</a> comes in for fintech teams on AWS.</p>
+      <p class="lead">Which compliance frameworks apply to your business? It depends on what data you handle, how you take payments, where your customers are and who you sell to. Answer twelve questions to get a sourced map: laws and regulations first, then card network rules and customer-driven frameworks like SOC 2, each with key obligations, first steps and links to the regulator or standards body.</p>
     </section>
 
     <section class="tool-card" style="padding:26px">
-      <div class="project-tag">Free Tool 08</div>
+      <div class="project-tag">Compliance</div>
       <h2 style="margin:12px 0 8px;font-size:clamp(1.2rem,3vw,1.7rem);line-height:1.1">Compliance Framework Finder</h2>
-      <p>Tell us about your business and we will show you which compliance frameworks are required, recommended, or worth watching, with a brief explanation for each.</p>
+      <p>Answer twelve questions. You get each framework that likely applies, why it applies, its key obligations, your first three steps, and links to the official source. Every rule below is tied to a regulator or standards body page you can check yourself.</p>
       <form class="tool-form two" data-tool="compliance-finder">
         <label class="tool-field">
           <span class="tool-label">Industry</span>
           <select class="tool-input" name="industry">
-            <option value="fintech" selected>Fintech</option>
+            <option value="fintech" selected>Fintech (payments, lending, investing)</option>
             <option value="healthcare">Healthcare</option>
-            <option value="saas">SaaS / Cloud</option>
-            <option value="ecommerce">E-Commerce</option>
-            <option value="education">Education</option>
-            <option value="government">Government / Public Sector</option>
-            <option value="other">General / Other</option>
+            <option value="saas">SaaS or cloud software</option>
+            <option value="ecommerce">E-commerce or retail</option>
+            <option value="education">Education or edtech</option>
+            <option value="government">Government or public sector supplier</option>
+            <option value="other">General or other</option>
+          </select>
+        </label>
+        <label class="tool-field">
+          <span class="tool-label">Who do you sell to?</span>
+          <select class="tool-input" name="market">
+            <option value="b2b" selected>Businesses (B2B)</option>
+            <option value="b2c">Consumers (B2C)</option>
+            <option value="both">Both</option>
           </select>
         </label>
         <label class="tool-field">
           <span class="tool-label">Company size</span>
           <select class="tool-input" name="size">
-            <option value="1-10">1, 10 employees</option>
-            <option value="11-50" selected>11, 50 employees</option>
-            <option value="51-200">51, 200 employees</option>
-            <option value="201-1000">201, 1,000 employees</option>
-            <option value="1000+">1,000+ employees</option>
+            <option value="1-10">1 to 10 employees</option>
+            <option value="11-50" selected>11 to 50 employees</option>
+            <option value="51-249">51 to 249 employees</option>
+            <option value="250-999">250 to 999 employees</option>
+            <option value="1000+">1,000 or more employees</option>
           </select>
         </label>
         <label class="tool-field">
-          <span class="tool-label">Do you process payments?</span>
+          <span class="tool-label">How do you take card payments?</span>
           <select class="tool-input" name="payments">
-            <option value="yes" selected>Yes</option>
-            <option value="no">No</option>
+            <option value="none">We do not take card payments</option>
+            <option value="hosted" selected>Hosted or redirect checkout</option>
+            <option value="iframe">Processor fields in an iframe on our page</option>
+            <option value="directpost">Our page posts card data to the processor (direct post)</option>
+            <option value="server">Card data reaches our own servers or APIs</option>
+            <option value="terminal">In-person card terminals</option>
           </select>
         </label>
         <label class="tool-field">
-          <span class="tool-label">Do you handle health data?</span>
+          <span class="tool-label">Do you handle health information?</span>
           <select class="tool-input" name="health">
-            <option value="yes">Yes</option>
-            <option value="no" selected>No</option>
-          </select>
-        </label>
-        <label class="tool-field">
-          <span class="tool-label">Do you serve EU customers?</span>
-          <select class="tool-input" name="eu">
-            <option value="yes">Yes</option>
-            <option value="no" selected>No</option>
-          </select>
-        </label>
-        <label class="tool-field">
-          <span class="tool-label">Do you serve California residents?</span>
-          <select class="tool-input" name="california">
-            <option value="yes">Yes</option>
-            <option value="no" selected>No</option>
-          </select>
-        </label>
-        <label class="tool-field">
-          <span class="tool-label">Do you work with US federal agencies?</span>
-          <select class="tool-input" name="federal">
-            <option value="yes">Yes</option>
-            <option value="no" selected>No</option>
+            <option value="none" selected>No</option>
+            <option value="covered">Yes, we are a provider, plan or clearinghouse</option>
+            <option value="ba">Yes, as a vendor to one of those</option>
+            <option value="consumer">Yes, in a consumer health or fitness app</option>
           </select>
         </label>
         <label class="tool-field">
@@ -223,33 +234,92 @@
           <select class="tool-input" name="personaldata">
             <option value="yes" selected>Yes</option>
             <option value="no">No</option>
-            <option value="unsure">Unsure</option>
+            <option value="unsure">Not sure</option>
+          </select>
+        </label>
+        <label class="tool-field">
+          <span class="tool-label">Customers or users in the EU or EEA?</span>
+          <select class="tool-input" name="eu">
+            <option value="yes">Yes</option>
+            <option value="no" selected>No</option>
+          </select>
+        </label>
+        <label class="tool-field">
+          <span class="tool-label">Customers or users in the UK?</span>
+          <select class="tool-input" name="uk">
+            <option value="yes">Yes</option>
+            <option value="no" selected>No</option>
+          </select>
+        </label>
+        <label class="tool-field">
+          <span class="tool-label">Customers or users in California?</span>
+          <select class="tool-input" name="california">
+            <option value="yes">Yes</option>
+            <option value="no" selected>No</option>
+          </select>
+        </label>
+        <label class="tool-field">
+          <span class="tool-label">Last year, did you meet any CCPA threshold?</span>
+          <select class="tool-input" name="ccpa">
+            <option value="unsure" selected>Not sure</option>
+            <option value="yes">Yes, at least one</option>
+            <option value="no">No, none of these</option>
+          </select>
+          <span class="tk-muted">Thresholds: revenue over $26,625,000, or 100,000+ California consumers or households, or 50% or more of revenue from selling or sharing personal information.</span>
+        </label>
+        <label class="tool-field">
+          <span class="tool-label">Do you work with US federal agencies?</span>
+          <select class="tool-input" name="federal">
+            <option value="none" selected>No</option>
+            <option value="cloud">Yes, agencies use our cloud service</option>
+            <option value="dod">Yes, Department of Defense contracts</option>
+            <option value="civilian">Yes, other federal contracts</option>
+          </select>
+        </label>
+        <label class="tool-field">
+          <span class="tool-label">Children under 13, or student records?</span>
+          <select class="tool-input" name="minors">
+            <option value="none" selected>Neither</option>
+            <option value="children">We collect data from children under 13</option>
+            <option value="students">We receive student records from US schools</option>
+            <option value="both">Both</option>
+          </select>
+        </label>
+        <label class="tool-field">
+          <span class="tool-label">How do you use AI?</span>
+          <select class="tool-input" name="ai">
+            <option value="none">We do not use AI</option>
+            <option value="internal" selected>Our team uses AI tools</option>
+            <option value="product">We build AI features into our product</option>
           </select>
         </label>
       </form>
       <div class="tool-actions">
-        <button class="button" type="button" data-action="compliance-finder">Find My Frameworks</button>
+        <button class="button" type="button" data-action="compliance-finder">Find my frameworks</button>
       </div>
-      <p class="tool-note">Everything runs in your browser. No data is sent anywhere. Once you know which frameworks apply, the harder problem is achieving readiness. <a class="tool-link" href="/products/finsecscorecard/">FinSec Scorecard</a> covers PCI DSS and SOC 2 readiness for fintech teams on AWS.</p>
-      <div class="tool-result" data-result="compliance-finder"></div>
+      <p class="tool-note">Everything runs in your browser. Nothing you select is sent anywhere. This is a starting map, not legal advice.</p>
+      <div class="tool-result" data-result="compliance-finder" aria-live="polite"></div>
     </section>
 
 
     <section class="panel" id="how-to-read-your-result">
-      <h2 class="card-title">How to read your result</h2>
+      <h2 class="card-title">How do I read my result?</h2>
       <div class="copy">
-        <p>The result lists frameworks with one of two labels, plus a short reason tied to an answer you gave.</p>
+        <p>Each framework gets one label, so you can tell a legal duty from a sales requirement.</p>
         <ul class="list" style="margin-top:14px">
-          <li><strong>Required</strong> means this tool's rules put the framework in scope for those answers. That is not always a legal duty. SOC 2, for example, is not required by law; the tool marks it Required for SaaS and fintech because buyers usually expect it. PCI DSS, HIPAA and GDPR are marked Required when your answers include payments, health data or EU customers.</li>
-          <li><strong>Recommended</strong> means the framework is commonly useful for a business like yours, even if nothing you answered makes it a hard requirement. NIST CSF is often in this group when you are not working with US federal agencies.</li>
+          <li><strong>Law or regulation</strong>: a statute or regulator rule likely applies to you based on your answers, such as GDPR, HIPAA, COPPA or the FTC Safeguards Rule.</li>
+          <li><strong>Card network rules</strong>: PCI DSS is not a law. It is required by the card brands through your processor or acquirer agreement.</li>
+          <li><strong>Customer expectation</strong>: no law requires SOC 2 or ISO/IEC 27001, but business buyers often ask for them before they share data with you.</li>
+          <li><strong>Check if it applies</strong>: your answers point near a rule, but one more fact decides it, such as a revenue threshold or your exact role.</li>
+          <li><strong>Voluntary baseline</strong>: free frameworks like NIST CSF 2.0 and the NIST AI RMF that help you organise the work.</li>
         </ul>
-        <p>The counts at the top are simply how many names fell into each group. Read the reason under each one to see which answer triggered it. This is a starting point, not a certification, an audit or legal advice. Once you know which names apply, the next job is readiness.</p>
+        <p>Use Copy results to paste the full map into a doc or ticket, or Copy share link to send the same answers to a colleague. The result is a starting map, not a certification, an audit or legal advice.</p>
       </div>
     </section>
 
     <section class="panel">
       <h2 class="card-title">Guidance, not legal advice</h2>
-      <p class="copy">This tool provides a starting point for understanding which compliance frameworks may be relevant to your organization. It uses simplified heuristics based on common applicability criteria. Every business is different, engage qualified legal or compliance counsel before committing to a specific framework or making compliance claims. The results here do not constitute legal, regulatory, or professional advice.</p>
+      <p class="copy">This tool provides a starting point for understanding which compliance frameworks may be relevant to your organization. It uses simplified heuristics based on common applicability criteria. Every business is different. Engage qualified legal or compliance counsel before committing to a specific framework or making compliance claims. The results here do not constitute legal, regulatory, or professional advice.</p>
     </section>
 
     <section class="grid two">
@@ -271,17 +341,17 @@
       <h2 class="card-title">Frequently asked questions</h2>
       <div class="copy">
         <h3 style="margin-top:14px">Which compliance framework do I actually need?</h3>
-        <p>It depends on three things: your industry, the data you handle, and where your customers are. A B2B SaaS selling to enterprises almost always needs SOC 2. Anyone touching card payments needs PCI DSS. Healthcare in the US means HIPAA. EU users mean GDPR. This tool asks eight questions and maps your answers to the frameworks that apply.</p>
-        <h3 style="margin-top:14px">Do I need SOC 2 as a startup?</h3>
-        <p>Not by law, SOC 2 is voluntary. You need it when enterprise buyers start asking for it in security questionnaires. That usually happens around your first real enterprise deal or when ACVs move above ~$25k. Start with a Type 1 report (point-in-time), then a Type 2 (six to twelve months) once you're past the first audit cycle.</p>
+        <p>It depends on the data you handle, how you take payments, where your customers are and who you sell to. Laws such as GDPR, HIPAA, the CCPA, COPPA and the FTC Safeguards Rule apply when specific facts are true. PCI DSS applies through your card processor agreement. SOC 2 and ISO/IEC 27001 are voluntary, but business buyers often ask for them. The finder above maps your answers to each one and links the official source.</p>
+        <h3 style="margin-top:14px">Is SOC 2 legally required?</h3>
+        <p>No. SOC 2 is an examination by an independent CPA firm against the AICPA Trust Services Criteria. A Type 1 report covers the design of controls at a point in time, and a Type 2 report also tests whether they worked over a period. You need one when your customers ask for it, usually in a vendor security review.</p>
         <h3 style="margin-top:14px">When do I need PCI DSS?</h3>
-        <p>The moment you store, process, or transmit cardholder data. If you use Stripe Checkout or a hosted payment iframe, you're typically in scope for SAQ A (the lightest tier). If card data ever touches your servers, you're in a much heavier tier. The scope question matters more than the volume question, offload processing to a provider and your PCI burden drops dramatically.</p>
+        <p>As soon as you store, process or transmit cardholder data, or run systems that can affect its security. A fully hosted or redirect checkout keeps most card data off your systems and usually points to the shortest Self-Assessment Questionnaire, SAQ A. Your processor or acquirer confirms which validation applies to you.</p>
         <h3 style="margin-top:14px">Does GDPR apply to US companies?</h3>
-        <p>Yes, if you have users in the EU or UK, or if you monitor EU residents' behavior (analytics, ad targeting). Location of your company doesn't matter, location of the data subject does. Minimum you need: a lawful basis for processing, a privacy notice, a way to handle data subject requests, and a Data Processing Agreement with every sub-processor.</p>
-        <h3 style="margin-top:14px">What's the difference between SOC 2 and ISO 27001?</h3>
-        <p>SOC 2 is a US-led attestation focused on service organization controls against five trust principles. ISO 27001 is an international certification for an Information Security Management System (ISMS). US buyers usually ask for SOC 2; European and APAC buyers often prefer ISO 27001. Many companies eventually do both because 70, 80% of the controls overlap.</p>
-        <h3 style="margin-top:14px">How do I move from "knowing which framework applies" to actually being compliant?</h3>
-        <p>Identifying the framework is the easy part. The hard part is mapping controls, closing gaps, and producing audit-ready evidence without burning a quarter on it. For fintech teams on AWS, <a class="tool-link" href="/products/finsecscorecard/">FinSec Scorecard</a> walks through PCI DSS and SOC 2 readiness control by control, so you know exactly where you stand before you start writing checks to consultants.</p>
+        <p>Yes, when a company outside the EU offers goods or services to people in the EU or monitors their behaviour there, for example through analytics or ad tracking (GDPR Article 3). Where your company is based does not decide it.</p>
+        <h3 style="margin-top:14px">Does the CCPA apply to small businesses?</h3>
+        <p>Only if the business meets at least one threshold: annual gross revenue over $26,625,000 in the prior calendar year (the figure adjusted on January 1, 2025), buying, selling or sharing the personal information of 100,000 or more California consumers or households, or earning 50% or more of revenue from selling or sharing it. Service providers to covered businesses still get CCPA duties through their contracts.</p>
+        <h3 style="margin-top:14px">What is the difference between SOC 2 and ISO 27001?</h3>
+        <p>SOC 2 is an attestation report written by a CPA firm about your controls. ISO/IEC 27001 is a certification that your information security management system meets the standard, issued by an independent certification body, not by ISO itself.</p>
       </div>
     </section>
   </main>
@@ -300,161 +370,441 @@
 
   <script>
     (function () {
-      function val(form, name) {
-        var el = form.elements.namedItem(name);
-        return el ? el.value : "";
-      }
+      var SRC = {
+        aicpaSoc2: ["AICPA: SOC 2 examinations", "https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2"],
+        aicpaTsc: ["AICPA: Trust Services Criteria", "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"],
+        pciLib: ["PCI SSC: document library (PCI DSS v4.0.1 and SAQs)", "https://www.pcisecuritystandards.org/document_library/"],
+        pciMerch: ["PCI SSC: resources for merchants", "https://www.pcisecuritystandards.org/merchants/"],
+        hhsHipaa: ["HHS: HIPAA for professionals", "https://www.hhs.gov/hipaa/for-professionals/index.html"],
+        hhsCovered: ["HHS: covered entities and business associates", "https://www.hhs.gov/hipaa/for-professionals/covered-entities/index.html"],
+        hhsSecurity: ["HHS: Security Rule", "https://www.hhs.gov/hipaa/for-professionals/security/index.html"],
+        hhsBreach: ["HHS: Breach Notification Rule", "https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html"],
+        ftcHbnr: ["FTC: Health Breach Notification Rule", "https://www.ftc.gov/legal-library/browse/rules/health-breach-notification-rule"],
+        hbnrCfr: ["eCFR: Health Breach Notification Rule (16 CFR Part 318)", "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-318"],
+        hipaaCfr: ["eCFR: HIPAA administrative simplification (45 CFR Parts 160 to 164)", "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C"],
+        gdpr: ["EUR-Lex: GDPR, Regulation (EU) 2016/679", "https://eur-lex.europa.eu/eli/reg/2016/679/oj"],
+        edpbSme: ["EDPB: data protection guide for small business", "https://www.edpb.europa.eu/sme-data-protection-guide/home_en"],
+        ico: ["ICO: guidance for organisations", "https://ico.org.uk/for-organisations/"],
+        icoFee: ["ICO: data protection fee", "https://ico.org.uk/for-organisations/data-protection-fee/"],
+        cppaFaq: ["CPPA: who must comply with the CCPA", "https://cppa.ca.gov/faq.html"],
+        cppaRegs: ["CPPA: CCPA regulations", "https://cppa.ca.gov/regulations/"],
+        oagCcpa: ["California Attorney General: CCPA", "https://oag.ca.gov/privacy/ccpa"],
+        ftcSafeguards: ["FTC: Safeguards Rule, what your business needs to know", "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know"],
+        ecfr314: ["eCFR: 16 CFR Part 314", "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-314"],
+        nydfs: ["NYDFS: cybersecurity regulation (23 NYCRR Part 500)", "https://www.dfs.ny.gov/industry_guidance/cybersecurity"],
+        dora: ["EUR-Lex: DORA, Regulation (EU) 2022/2554", "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"],
+        iso27001: ["ISO: ISO/IEC 27001", "https://www.iso.org/standard/27001"],
+        isoCert: ["ISO: certification", "https://www.iso.org/certification.html"],
+        csf: ["NIST: Cybersecurity Framework 2.0", "https://www.nist.gov/cyberframework"],
+        nistSmb: ["NIST: small business cybersecurity corner", "https://www.nist.gov/itl/smallbusinesscyber"],
+        fedramp: ["FedRAMP: official site", "https://www.fedramp.gov/"],
+        cmmc: ["DoD CIO: CMMC", "https://dodcio.defense.gov/CMMC/"],
+        sp800171: ["NIST: SP 800-171 Rev. 3", "https://csrc.nist.gov/pubs/sp/800/171/r3/final"],
+        ferpa: ["US Department of Education: Student Privacy", "https://studentprivacy.ed.gov/"],
+        coppaFaq: ["FTC: COPPA frequently asked questions", "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions"],
+        coppaRule: ["eCFR: COPPA Rule (16 CFR Part 312)", "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-312"],
+        aiAct: ["EUR-Lex: AI Act, Regulation (EU) 2024/1689", "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"],
+        aiOmnibus: ["EUR-Lex: Digital Omnibus on AI, Regulation (EU) 2026/1744", "https://eur-lex.europa.eu/eli/reg/2026/1744/oj"],
+        aiActEc: ["European Commission: AI Act overview", "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"],
+        aiRmf: ["NIST: AI Risk Management Framework", "https://www.nist.gov/itl/ai-risk-management-framework"],
+        iso42001: ["ISO: ISO/IEC 42001", "https://www.iso.org/standard/42001"]
+      };
 
-      function sizeNumber(sizeStr) {
-        var map = { "1-10": 5, "11-50": 30, "51-200": 125, "201-1000": 600, "1000+": 1500 };
-        return map[sizeStr] || 30;
-      }
+      var TYPES = {
+        law: "Law or regulation",
+        contract: "Card network rules",
+        buyer: "Customer expectation",
+        baseline: "Voluntary baseline",
+        check: "Check if it applies"
+      };
+
+      function val(form, name) { var el = form.elements.namedItem(name); return el ? el.value : ""; }
+      function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
 
       function evaluate(form) {
-        var industry = val(form, "industry");
-        var size = val(form, "size");
-        var sizeNum = sizeNumber(size);
-        var payments = val(form, "payments") === "yes";
-        var health = val(form, "health") === "yes";
-        var eu = val(form, "eu") === "yes";
-        var california = val(form, "california") === "yes";
-        var federal = val(form, "federal") === "yes";
-        var personalData = val(form, "personaldata");
-        var storesPersonal = personalData === "yes" || personalData === "unsure";
+        var a = {
+          industry: val(form, "industry"), market: val(form, "market"), size: val(form, "size"),
+          payments: val(form, "payments"), health: val(form, "health"), personal: val(form, "personaldata"),
+          eu: val(form, "eu") === "yes", uk: val(form, "uk") === "yes", ca: val(form, "california") === "yes",
+          ccpa: val(form, "ccpa"), federal: val(form, "federal"), minors: val(form, "minors"), ai: val(form, "ai")
+        };
+        var b2b = a.market !== "b2c";
+        var hasPersonal = a.personal !== "no";
+        var big = a.size === "51-249" || a.size === "250-999" || a.size === "1000+";
+        var out = [];
 
-        var frameworks = [];
-
-        // SOC 2
-        if (industry === "saas" || industry === "fintech" || storesPersonal) {
-          frameworks.push({
-            name: "SOC 2",
-            status: (industry === "saas" || industry === "fintech") ? "Required" : "Recommended",
-            reason: industry === "saas"
-              ? "SaaS and cloud companies are almost always expected to hold SOC 2 by enterprise buyers."
-              : industry === "fintech"
-              ? "Fintech companies handling financial data are expected to demonstrate SOC 2 compliance."
-              : "You store personal data, so SOC 2 is strongly recommended to prove your security controls."
-          });
-        } else {
-          frameworks.push({
-            name: "SOC 2",
-            status: "Recommended",
-            reason: "SOC 2 is broadly valuable for demonstrating trust, even if not strictly required for your profile."
+        if (a.payments !== "none") {
+          var saq = {
+            hosted: "A fully outsourced hosted or redirect checkout usually points to SAQ A, the shortest questionnaire. Your processor confirms which one applies.",
+            iframe: "Payment fields served entirely by a PCI DSS compliant processor in an iframe usually still points to SAQ A. Your processor confirms which one applies.",
+            directpost: "When your own page builds or posts the card form, PCI SSC guidance points to SAQ A-EP, which covers your web servers too.",
+            server: "When card data reaches your own systems, expect SAQ D or a full assessment by a Qualified Security Assessor (QSA), depending on what your acquirer requires.",
+            terminal: "For in-person terminals, the SAQ depends on the terminal setup (for example SAQ B, B-IP or P2PE). Your acquirer confirms which one applies."
+          }[a.payments];
+          out.push({
+            name: "PCI DSS v4.0.1", type: "contract", priority: a.payments === "server" ? 1 : 2,
+            why: "You accept card payments. PCI DSS applies to every merchant and service provider that stores, processes or transmits cardholder data, and your processor agreement requires it. " + saq,
+            obligations: [
+              "Meet the 12 principal PCI DSS requirements for everything in scope, from network security controls and protecting stored account data to logging, testing and a security policy.",
+              "Validate the way your acquirer or processor asks: a Self-Assessment Questionnaire (SAQ) or an assessment by a QSA.",
+              "Scope follows the card data. Any system that stores, processes or transmits it, or can affect its security, is in scope, including scripts on payment pages."
+            ],
+            steps: [
+              "Draw how card data flows from the customer to your processor, including every third-party script on your checkout pages.",
+              "Ask your processor which SAQ or validation level applies to you, in writing.",
+              "Complete that SAQ, fix every item that is not in place, and keep the evidence for revalidation."
+            ],
+            sources: [SRC.pciLib, SRC.pciMerch]
           });
         }
 
-        // PCI DSS
-        if (payments) {
-          frameworks.push({
-            name: "PCI DSS",
-            status: "Required",
-            reason: "You process payments, so PCI DSS compliance is required to protect cardholder data."
+        if (a.health === "covered" || a.health === "ba") {
+          out.push({
+            name: "HIPAA", type: "law", priority: 1,
+            why: a.health === "covered"
+              ? "You told us you are a provider, health plan or clearinghouse. Covered entities must comply with the HIPAA Privacy, Security and Breach Notification Rules. (Providers are covered when they conduct certain transactions electronically; check the HHS guidance.)"
+              : "You handle health information for a provider, plan or clearinghouse, which usually makes you a business associate. Business associates are directly liable for parts of HIPAA, including the Security Rule.",
+            obligations: [
+              "Privacy Rule: limit uses and disclosures of protected health information (PHI) and support patient rights.",
+              "Security Rule: administrative, physical and technical safeguards for electronic PHI, starting with a documented risk analysis.",
+              "Breach Notification Rule: notify affected individuals without unreasonable delay and no later than 60 days after discovering a breach of unsecured PHI, and notify HHS (and the media when more than 500 residents of a state or jurisdiction are affected).",
+              "Sign a business associate agreement (BAA) with every party that handles PHI on your behalf, or on behalf of your customer."
+            ],
+            steps: [
+              "Confirm your role, covered entity or business associate, using the HHS covered entity guidance.",
+              "Complete the Security Rule risk analysis and record how you will treat each risk.",
+              "Put BAAs in place in both directions, with customers above you and vendors below you that touch PHI."
+            ],
+            sources: [SRC.hhsCovered, SRC.hhsSecurity, SRC.hhsBreach, SRC.hipaaCfr]
+          });
+        } else if (a.industry === "healthcare") {
+          out.push({
+            name: "HIPAA", type: "check", priority: 3,
+            why: "You are in healthcare but said you do not handle health information. HIPAA applies to covered entities and their business associates, so check whether any customer data you touch is PHI.",
+            obligations: ["If you are a covered entity or business associate: the Privacy, Security and Breach Notification Rules apply."],
+            steps: ["Read the HHS covered entity guidance.", "List every data field you receive from healthcare customers.", "Ask customers whether they consider you a business associate."],
+            sources: [SRC.hhsCovered, SRC.hhsHipaa]
           });
         }
 
-        // HIPAA
-        if (health || industry === "healthcare") {
-          frameworks.push({
-            name: "HIPAA",
-            status: "Required",
-            reason: health
-              ? "You handle health data, making HIPAA compliance mandatory for protecting PHI."
-              : "Healthcare organizations must comply with HIPAA to safeguard patient health information."
+        if (a.health === "consumer") {
+          out.push({
+            name: "FTC Health Breach Notification Rule", type: "law", priority: 1,
+            why: "You collect health information in a consumer app. Many health and fitness apps are not covered by HIPAA, and the FTC rule covers vendors of personal health records and related entities that HIPAA does not.",
+            obligations: [
+              "A breach includes unauthorized disclosures, such as sharing health data with an analytics or ad partner without the user's authorization, not only hacks.",
+              "After a breach of unsecured identifiable health information, notify affected people, the FTC and in some cases the media.",
+              "Notices are due without unreasonable delay and no later than 60 calendar days after you discover the breach."
+            ],
+            steps: [
+              "Inventory the health data you collect and every party you send it to, including SDKs and pixels.",
+              "Stop any sharing you have not clearly disclosed and obtained authorization for.",
+              "Write a breach response plan that meets the rule's notice content and timing."
+            ],
+            sources: [SRC.ftcHbnr, SRC.hbnrCfr]
           });
         }
 
-        // GDPR
-        if (eu) {
-          frameworks.push({
-            name: "GDPR",
-            status: "Required",
-            reason: "You serve EU customers, so GDPR applies to how you collect, process, and store their personal data."
+        if (a.eu && hasPersonal) {
+          out.push({
+            name: "GDPR", type: "law", priority: 1,
+            why: "You have users in the EU or EEA. Under Article 3, GDPR applies to companies outside the EU when they offer goods or services to people in the EU or monitor their behaviour, for example with analytics or ad tracking.",
+            obligations: [
+              "Have a lawful basis for each purpose (Article 6) and explain it in a clear privacy notice (Articles 13 and 14).",
+              "Honour data subject rights, including access, rectification, erasure and portability (Articles 15 to 20).",
+              "Sign data processing terms with every processor (Article 28) and keep records of processing (Article 30)." + (a.size === "250-999" || a.size === "1000+" ? "" : " The Article 30 exemption for organisations under 250 people is narrow and does not cover regular processing."),
+              "Notify the supervisory authority of a personal data breach within 72 hours where feasible (Article 33).",
+              "Without an EU establishment, you usually need an EU representative (Article 27). Transfers out of the EU need a valid mechanism (Chapter V)."
+            ],
+            steps: [
+              "Build a data map: what personal data you hold, why, where it lives and who receives it.",
+              "Publish or update your privacy notice and set up a way to handle rights requests.",
+              "Collect data processing agreements from vendors and confirm your transfer mechanism, such as Standard Contractual Clauses or the EU-U.S. Data Privacy Framework."
+            ],
+            note: "Fines can reach 20 million euros or 4% of worldwide annual turnover, whichever is higher (Article 83).",
+            sources: [SRC.gdpr, SRC.edpbSme]
           });
         }
 
-        // CCPA
-        if (california && (sizeNum > 50 || storesPersonal)) {
-          frameworks.push({
-            name: "CCPA",
-            status: "Required",
-            reason: "You serve California residents and meet the threshold criteria, so CCPA likely applies to your handling of personal information."
-          });
-        } else if (california) {
-          frameworks.push({
-            name: "CCPA",
-            status: "Recommended",
-            reason: "You serve California residents. While your company size may not trigger strict obligations, preparing for CCPA is prudent."
-          });
-        }
-
-        // ISO 27001
-        if (sizeNum >= 51 || industry === "fintech" || industry === "healthcare") {
-          frameworks.push({
-            name: "ISO 27001",
-            status: "Recommended",
-            reason: sizeNum >= 51
-              ? "At your company size, ISO 27001 certification demonstrates mature information security management to partners and clients."
-              : "Your industry benefits from ISO 27001 as a recognized international security standard."
+        if (a.uk && hasPersonal) {
+          out.push({
+            name: "UK GDPR and Data Protection Act 2018", type: "law", priority: 1,
+            why: "You have users in the UK. The UK kept its own version of GDPR, enforced by the Information Commissioner's Office (ICO).",
+            obligations: [
+              "Core duties mirror EU GDPR: lawful basis, transparency, individual rights, processor contracts, security and breach reporting within 72 hours.",
+              "Most organisations that process personal data must pay the ICO data protection fee unless an exemption applies.",
+              "Non-UK companies without a UK establishment may need a UK representative."
+            ],
+            steps: [
+              "Use the ICO fee self-assessment to see whether you must pay.",
+              "Reuse your GDPR data map and privacy notice, adjusted for UK specifics.",
+              "Check your UK transfer mechanism for data leaving the UK."
+            ],
+            sources: [SRC.ico, SRC.icoFee]
           });
         }
 
-        // NIST CSF
-        if (federal || industry === "government") {
-          frameworks.push({
-            name: "NIST CSF",
-            status: "Required",
-            reason: "Working with government or federal agencies makes the NIST Cybersecurity Framework a baseline requirement."
-          });
-        } else {
-          frameworks.push({
-            name: "NIST CSF",
-            status: "Recommended",
-            reason: "The NIST Cybersecurity Framework is a strong voluntary baseline for any organization looking to improve security posture."
+        if (a.ca && hasPersonal) {
+          var inScope = a.ccpa === "yes";
+          out.push({
+            name: "CCPA (as amended by CPRA)", type: inScope ? "law" : "check", priority: inScope ? 1 : 3,
+            why: inScope
+              ? "You do business with Californians and meet at least one CCPA threshold, so you are a covered business."
+              : a.ccpa === "no"
+                ? "You serve Californians but said you meet none of the thresholds, so you are probably not a covered business yet." + (b2b ? " If you process personal information for a covered business, its contract will pass service provider duties down to you." : "")
+                : "You serve Californians. The CCPA applies to for-profit businesses that meet any one threshold: annual gross revenue over $26,625,000 (adjusted January 1, 2025), buying, selling or sharing personal information of 100,000 or more California consumers or households, or earning 50% or more of revenue from selling or sharing it.",
+            obligations: [
+              "Give a notice at collection and keep a privacy policy that meets the CCPA content rules.",
+              "Honour requests to know, delete and correct, and to opt out of the sale or sharing of personal information.",
+              "If you sell or share personal information, offer a \"Do Not Sell or Share My Personal Information\" link and honour opt-out preference signals such as Global Privacy Control.",
+              "Use contracts with the required terms for service providers and contractors."
+            ],
+            steps: [
+              "Check each threshold against last calendar year's numbers.",
+              "Find where personal information is sold or shared, including ad and analytics tags.",
+              "Update your privacy policy and set up the request methods the regulations require."
+            ],
+            sources: [SRC.cppaFaq, SRC.cppaRegs, SRC.oagCcpa]
           });
         }
 
-        // FedRAMP
-        if (federal) {
-          frameworks.push({
-            name: "FedRAMP",
-            status: "Required",
-            reason: "You work with US federal agencies, so FedRAMP authorization is required for cloud products serving the federal government."
+        if (a.industry === "fintech") {
+          out.push({
+            name: "FTC Safeguards Rule (GLBA)", type: "law", priority: 1,
+            why: "You are in fintech. Non-bank financial institutions under FTC jurisdiction, such as lenders, finance companies, payment and money transfer businesses, and some investment advisers, must follow the Safeguards Rule. Banks and credit unions follow their own regulators' versions.",
+            obligations: [
+              "Name a Qualified Individual to run a written information security program.",
+              "Base it on a written risk assessment, with access controls, encryption of customer information, multi-factor authentication, a data inventory and secure disposal.",
+              "Monitor continuously, or run annual penetration tests and vulnerability assessments every six months. Train staff and oversee service providers.",
+              "Keep a written incident response plan, report to your board at least once a year, and notify the FTC no later than 30 days after discovering an event involving 500 or more consumers."
+            ],
+            steps: [
+              "Confirm you are a \"financial institution\" under the FTC's definition.",
+              "Name the Qualified Individual and complete the written risk assessment.",
+              "Close the specific gaps the rule lists, starting with multi-factor authentication and encryption."
+            ],
+            note: "If you hold a New York DFS license, the NYDFS cybersecurity regulation (23 NYCRR Part 500) also applies.",
+            sources: [SRC.ftcSafeguards, SRC.ecfr314, SRC.nydfs]
+          });
+          if (a.eu) {
+            out.push({
+              name: "DORA", type: "check", priority: 2,
+              why: "You are in fintech with EU customers. The Digital Operational Resilience Act has applied since 17 January 2025 to EU-regulated financial entities, and reaches their ICT providers through contracts.",
+              obligations: [
+                "An ICT risk management framework approved by the management body.",
+                "Classifying and reporting major ICT-related incidents to the competent authority.",
+                "Digital operational resilience testing and ICT third-party risk management, including required contract terms (Article 30)."
+              ],
+              steps: [
+                "Check whether you are one of the financial entities listed in Article 2, or an ICT provider to one.",
+                "List the ICT services that support critical or important functions.",
+                "Review your customer and vendor contracts against Article 30."
+              ],
+              sources: [SRC.dora]
+            });
+          }
+        }
+
+        if (a.federal === "cloud") {
+          out.push({
+            name: "FedRAMP", type: "law", priority: 1,
+            why: "Federal agencies use your cloud service. Cloud services used by federal agencies generally need a FedRAMP authorization.",
+            obligations: [
+              "Implement the FedRAMP security baseline for your impact level (Low, Moderate or High), built on NIST SP 800-53 controls.",
+              "Document the system and pass an independent assessment.",
+              "Run continuous monitoring after authorization."
+            ],
+            steps: [
+              "Confirm your offering is a cloud service in FedRAMP scope.",
+              "Read the current authorization paths on fedramp.gov, which have changed recently.",
+              "Run a gap assessment against the baseline for your likely impact level."
+            ],
+            sources: [SRC.fedramp]
+          });
+        }
+        if (a.federal === "dod" || a.federal === "civilian") {
+          out.push({
+            name: a.federal === "dod" ? "CMMC and NIST SP 800-171" : "NIST SP 800-171", type: a.federal === "dod" ? "law" : "check", priority: a.federal === "dod" ? 1 : 2,
+            why: a.federal === "dod"
+              ? "You hold DoD contracts. Contractors handling Controlled Unclassified Information (CUI) must protect it with NIST SP 800-171 under DFARS, and the CMMC program (32 CFR Part 170) is being phased into DoD contracts."
+              : "You hold federal contracts. If they involve Controlled Unclassified Information (CUI), the contract usually requires NIST SP 800-171 controls.",
+            obligations: [
+              "Protect CUI on your systems with the NIST SP 800-171 requirements named in your contract.",
+              a.federal === "dod" ? "Meet the CMMC level your contract specifies (Level 1 for Federal Contract Information, Level 2 or 3 for CUI)." : "Flow the same requirements down to subcontractors that handle CUI.",
+              "Report cyber incidents the way your contract clauses require."
+            ],
+            steps: [
+              "Find out whether you receive Federal Contract Information or CUI, and where it lives.",
+              "Do a NIST SP 800-171 self-assessment and record the gaps in a plan of action.",
+              a.federal === "dod" ? "Check the CMMC level in upcoming solicitations and plan the assessment." : "Ask your contracting officer which clauses and controls apply."
+            ],
+            sources: a.federal === "dod" ? [SRC.cmmc, SRC.sp800171] : [SRC.sp800171]
           });
         }
 
-        return frameworks;
+        if (a.minors === "children" || a.minors === "both") {
+          out.push({
+            name: "COPPA", type: "law", priority: 1,
+            why: "You collect personal information from children under 13. COPPA applies to online services directed to children and to services with actual knowledge that they collect from children under 13.",
+            obligations: [
+              "Post a clear online privacy policy describing your practices for children's data.",
+              "Give parents direct notice and get verifiable parental consent before collecting personal information from children.",
+              "Let parents review and delete their child's data, keep data only as long as needed, and protect it. The amended rule (compliance date April 22, 2026) requires a written information security program and a written data retention policy."
+            ],
+            steps: [
+              "Map every point where a child can enter or generate personal information, including third-party SDKs.",
+              "Choose a verifiable parental consent method from the FTC's list.",
+              "Write the security program and retention policy the amended rule requires."
+            ],
+            sources: [SRC.coppaFaq, SRC.coppaRule]
+          });
+        }
+        if (a.minors === "students" || a.minors === "both" || a.industry === "education") {
+          var hasStudents = a.minors === "students" || a.minors === "both";
+          out.push({
+            name: "FERPA", type: hasStudents ? "law" : "check", priority: hasStudents ? 2 : 3,
+            why: hasStudents
+              ? "You receive student records from US schools. FERPA binds schools that receive Department of Education funds; vendors usually work under it as \"school officials\" through their contracts."
+              : "You work in education. If you ever receive education records from US schools, FERPA terms will arrive through your school contracts.",
+            obligations: [
+              "Use education records only for the purpose the school authorized, under the school's direct control.",
+              "Do not re-disclose records except as FERPA and the contract allow.",
+              "Expect state student privacy laws and data agreements on top of FERPA."
+            ],
+            steps: [
+              "Read the data use terms in every school contract.",
+              "Limit internal access to student data to the contracted purpose.",
+              "Use the Department of Education's Student Privacy resources for vendors."
+            ],
+            sources: [SRC.ferpa]
+          });
+        }
+
+        if (a.ai !== "none" && a.eu) {
+          out.push({
+            name: "EU AI Act", type: a.ai === "product" ? "law" : "check", priority: 2,
+            why: a.ai === "product"
+              ? "You build AI features and have EU users, so you may be a provider under the AI Act. Its duties depend on the risk tier of each system."
+              : "Your team uses AI tools and you have EU users. As a deployer, most duties are light unless you use AI for high-risk purposes such as hiring or credit decisions.",
+            obligations: [
+              "Prohibited AI practices have been banned since 2 February 2025.",
+              "Transparency duties (Article 50), such as telling people they are dealing with an AI system and marking AI-generated content, apply from 2 August 2026, with a short transition for some generative AI marking.",
+              "Rules for stand-alone high-risk systems (Annex III, for example hiring or creditworthiness) apply from 2 December 2027 after the 2026 Digital Omnibus on AI."
+            ],
+            steps: [
+              "List every AI system you build or use and your role for each (provider or deployer).",
+              "Classify each by risk tier and confirm none is a prohibited practice.",
+              "Apply the transparency duties now and plan any high-risk work against the 2027 date."
+            ],
+            sources: [SRC.aiAct, SRC.aiOmnibus, SRC.aiActEc]
+          });
+        }
+
+        if (b2b && (a.industry === "saas" || a.industry === "fintech" || a.industry === "healthcare" || hasPersonal)) {
+          out.push({
+            name: "SOC 2", type: "buyer", priority: 2,
+            why: "You sell to businesses. SOC 2 is not a law, but business buyers commonly ask for a SOC 2 report in security reviews before they share their data with a vendor.",
+            obligations: [
+              "An independent CPA firm examines your controls against the AICPA Trust Services Criteria. Security is always in scope; Availability, Processing Integrity, Confidentiality and Privacy are optional.",
+              "A Type 1 report covers the design of your controls at a point in time. A Type 2 report also tests whether they operated effectively over a period.",
+              "Expect to show evidence for access control, change management, risk assessment, vendor management and incident response."
+            ],
+            steps: [
+              "Ask your largest prospects which report they need (Type 1 or Type 2) and by when.",
+              "Choose the criteria in scope. Start with Security unless customers ask for more.",
+              "Run a readiness review against the criteria, fix the gaps, then engage a CPA firm."
+            ],
+            sources: [SRC.aicpaSoc2, SRC.aicpaTsc]
+          });
+        }
+
+        if (b2b && (a.eu || a.uk || big)) {
+          out.push({
+            name: "ISO/IEC 27001", type: "buyer", priority: 3,
+            why: (a.eu || a.uk) ? "You sell to businesses in Europe, where buyers often ask for ISO/IEC 27001 certification instead of, or alongside, SOC 2." : "At your size, business buyers and partners may ask for an internationally recognised security certification.",
+            obligations: [
+              "Run an information security management system (ISMS): scope, risk assessment and treatment, leadership, internal audit and management review (clauses 4 to 10).",
+              "Choose controls from Annex A (93 controls in the 2022 edition) and justify them in a Statement of Applicability.",
+              "Certification comes from an independent certification body. ISO itself does not certify companies."
+            ],
+            steps: [
+              "Set the ISMS scope: which teams, systems and locations.",
+              "Do the risk assessment and write the Statement of Applicability.",
+              "Run the ISMS for a cycle, complete an internal audit, then book the certification audit."
+            ],
+            sources: [SRC.iso27001, SRC.isoCert]
+          });
+        }
+
+        if (a.ai !== "none") {
+          out.push({
+            name: "NIST AI RMF", type: "baseline", priority: 3,
+            why: a.ai === "product" ? "You build AI features. The NIST AI Risk Management Framework is a free, voluntary way to manage AI risk that buyers increasingly recognise." : "Your team uses AI tools. A light AI governance baseline keeps that use safe and explainable to customers.",
+            obligations: [
+              "Four functions: Govern, Map, Measure and Manage.",
+              "NIST also publishes a Generative AI Profile (NIST AI 600-1) with risks specific to generative AI.",
+              "If customers want a certifiable AI standard, ISO/IEC 42001 defines an AI management system."
+            ],
+            steps: [
+              "Write a one-page AI use policy (the free AI Use Policy Starter on this site builds one).",
+              "Keep an inventory of AI tools and features, with an owner for each.",
+              "Map the risks of each use against the Govern, Map, Measure and Manage functions."
+            ],
+            sources: [SRC.aiRmf, SRC.iso42001]
+          });
+        }
+
+        out.push({
+          name: "NIST Cybersecurity Framework 2.0", type: "baseline", priority: 4,
+          why: "Every business benefits from a common security baseline. NIST CSF 2.0 is free and voluntary, and many of the frameworks above map to it.",
+          obligations: [
+            "Six functions: Govern, Identify, Protect, Detect, Respond and Recover.",
+            "Use Organizational Profiles to describe where you are today and where you want to be.",
+            "NIST publishes quick start guides, including one for small businesses."
+          ],
+          steps: [
+            "Write a current profile: one line per function on what you do today.",
+            "Write a target profile based on your risks and the frameworks above.",
+            "Turn the gaps into a short, owned plan."
+          ],
+          sources: [SRC.csf, SRC.nistSmb]
+        });
+
+        out.sort(function (x, y) { return x.priority - y.priority; });
+        return { list: out, a: a, hasPersonal: hasPersonal };
       }
 
       function render(form, container) {
-        var frameworks = evaluate(form);
-        var required = frameworks.filter(function (f) { return f.status === "Required"; }).length;
-        var recommended = frameworks.filter(function (f) { return f.status === "Recommended"; }).length;
-        var total = frameworks.length;
+        var r = evaluate(form), list = r.list;
+        var counts = { law: 0, other: 0, baseline: 0 };
+        list.forEach(function (f) { if (f.type === "law") counts.law++; else if (f.type === "baseline") counts.baseline++; else counts.other++; });
 
-        var html = "<div class=\"tool-kpis\">" +
-          "<div class=\"tool-kpi\"><span>Frameworks Found</span><strong>" + total + "</strong></div>" +
-          "<div class=\"tool-kpi\"><span>Required</span><strong>" + required + "</strong></div>" +
-          "<div class=\"tool-kpi\"><span>Recommended</span><strong>" + recommended + "</strong></div>" +
-        "</div>";
-
-        html += "<div class=\"tool-frameworks\" style=\"margin-top:20px;display:flex;flex-direction:column;gap:14px\">";
-
-        for (var i = 0; i < frameworks.length; i++) {
-          var f = frameworks[i];
-          var color = f.status === "Required" ? "#f79ac0" : f.status === "Recommended" ? "#8de1ff" : "var(--muted, #888)";
-          html += "<div style=\"border-left:3px solid " + color + ";padding:10px 14px;background:rgba(255,255,255,.03);border-radius:6px\">" +
-            "<div style=\"display:flex;align-items:center;gap:10px;flex-wrap:wrap\">" +
-              "<strong style=\"font-size:1.05rem\">" + f.name + "</strong>" +
-              "<span style=\"font-size:.78rem;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:" + color + "\">" + f.status + "</span>" +
-            "</div>" +
-            "<p style=\"margin:6px 0 0;font-size:.92rem;opacity:.85;line-height:1.5\">" + f.reason + "</p>" +
+        var html = "<strong>" + list.length + " frameworks to look at</strong>" +
+          "<p>Sorted with legal duties first. Each card says why it showed up, what it asks of you, and where to read the official text.</p>" +
+          "<div class=\"tool-kpis\">" +
+          "<div class=\"tool-kpi\"><span>Laws or regulations</span><strong>" + counts.law + "</strong></div>" +
+          "<div class=\"tool-kpi\"><span>Contracts, customers or checks</span><strong>" + counts.other + "</strong></div>" +
+          "<div class=\"tool-kpi\"><span>Voluntary baselines</span><strong>" + counts.baseline + "</strong></div>" +
           "</div>";
-        }
 
-        html += "</div>";
+        var start = [];
+        if (r.hasPersonal) start.push("Build one data map: what personal data you hold, why, where it lives and who receives it. GDPR, CCPA, HIPAA and PCI DSS scoping all start from it.");
+        start.push("Do one written risk assessment. HIPAA, the FTC Safeguards Rule, ISO/IEC 27001 and SOC 2 each expect one, so a single good one serves several.");
+        var firstLaw = list.filter(function (f) { return f.type === "law"; })[0];
+        start.push(firstLaw ? "Work through the first steps for " + firstLaw.name + " before anything voluntary." : "Use NIST CSF 2.0 to set a baseline, then add a customer-driven framework when buyers ask.");
+        html += "<div class=\"tk-block\"><h3>Start here</h3><ol>" + start.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + "</ol></div>";
 
-        html += "<p style=\"margin-top:20px;font-size:.88rem;opacity:.7;line-height:1.5\">Once you know which frameworks apply, the harder problem is achieving readiness. <a class=\"tool-link\" href=\"/products/finsecscorecard/\">FinSec Scorecard</a> assesses PCI DSS and SOC 2 readiness for fintech teams on AWS.</p>";
+        list.forEach(function (f) {
+          html += "<div class=\"tk-block\"><div class=\"tk-head\"><h3>" + esc(f.name) + "</h3><span class=\"tk-pill " + f.type + "\">" + TYPES[f.type] + "</span></div>" +
+            "<h5>Why it shows up</h5><p>" + esc(f.why) + "</p>" +
+            "<h5>Key obligations</h5><ul>" + f.obligations.map(function (o) { return "<li>" + esc(o) + "</li>"; }).join("") + "</ul>" +
+            (f.note ? "<p class=\"tk-muted\">" + esc(f.note) + "</p>" : "") +
+            "<h5>Your first 3 steps</h5><ol>" + f.steps.map(function (o) { return "<li>" + esc(o) + "</li>"; }).join("") + "</ol>" +
+            "<h5>Official sources</h5><ul>" + f.sources.map(function (s) { return "<li><a href=\"" + s[1] + "\" target=\"_blank\" rel=\"noopener\">" + esc(s[0]) + "</a></li>"; }).join("") + "</ul>" +
+            "</div>";
+        });
 
+        html += "<p class=\"tk-muted\" style=\"margin-top:1rem\">Not covered here: other US state privacy laws, sector rules such as insurance or securities regulation, and rules outside the US, EU and UK. Cost and timeline ranges are left out on purpose because no official source publishes them. This is a starting map, not legal advice.</p>";
         container.innerHTML = html;
       }
 
@@ -462,13 +812,13 @@
       var result = document.querySelector('[data-result="compliance-finder"]');
       if (form && result) {
         render(form, result);
-
         form.addEventListener("change", function () { render(form, result); });
-
         var btn = document.querySelector('[data-action="compliance-finder"]');
-        if (btn) btn.addEventListener("click", function () { render(form, result); });
+        if (btn) btn.addEventListener("click", function () { render(form, result); result.scrollIntoView({ behavior: "smooth", block: "start" }); });
       }
     }());
   </script>
+  <script>window.TOOLKIT = {"name": "Compliance Framework Finder", "run": "[data-action=\"compliance-finder\"]", "next": [{"kind": "Free tool", "title": "AI Use Policy Starter", "desc": "Build a one-page AI acceptable use policy that fits the frameworks you found.", "href": "/tools/ai-use-policy-starter/"}, {"kind": "Blog", "title": "AI adoption without failing the audit", "desc": "How regulated teams adopt AI while keeping auditors comfortable.", "href": "/blog/ai-adoption-without-failing-the-audit/"}, {"kind": "AI advisory", "title": "Want a second pair of eyes?", "desc": "If this raised questions about AI or security in your company, see how the advisory works.", "href": "/advisory/"}]};</script>
+  <script src="/assets/tool-kit.js" defer></script>
 </body>
 </html>
