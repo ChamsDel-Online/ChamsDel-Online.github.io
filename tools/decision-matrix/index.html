@@ -10,8 +10,8 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Decision Matrix | ChamsDel Online</title>
-  <meta name="description" content="Structure a decision in minutes. Weighted criteria, clear output, no friction.">
+  <title>Weighted Decision Matrix: compare options with weighted criteria | ChamsDel Online</title>
+  <meta name="description" content="Free weighted decision matrix. Score options against weighted criteria, see the winner, how close it is, and whether dropping any criterion changes the result.">
   <meta name="author" content="Chaminda Delpagodage">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#F5EFE4">
@@ -22,22 +22,22 @@
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ChamsDel Online">
-  <meta property="og:title" content="Decision Matrix">
-  <meta property="og:description" content="Structure a decision in minutes. Weighted criteria, clear output, no friction.">
+  <meta property="og:title" content="Weighted Decision Matrix: compare options with weighted criteria">
+  <meta property="og:description" content="Free weighted decision matrix. Score options against weighted criteria, see the winner, how close it is, and whether dropping any criterion changes the result.">
   <meta property="og:url" content="https://chamsdel.online/tools/decision-matrix/">
   <meta property="og:image" content="https://chamsdel.online/og/default.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Decision Matrix">
+  <meta property="og:image:alt" content="Weighted Decision Matrix: compare options with weighted criteria">
   <meta property="og:locale" content="en_US">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@chams_builds">
   <meta name="twitter:creator" content="@chams_builds">
-  <meta name="twitter:title" content="Decision Matrix">
-  <meta name="twitter:description" content="Structure a decision in minutes. Weighted criteria, clear output, no friction.">
+  <meta name="twitter:title" content="Weighted Decision Matrix: compare options with weighted criteria">
+  <meta name="twitter:description" content="Free weighted decision matrix. Score options against weighted criteria, see the winner, how close it is, and whether dropping any criterion changes the result.">
   <meta name="twitter:image" content="https://chamsdel.online/og/default.png">
-  <meta name="twitter:image:alt" content="Decision Matrix">
+  <meta name="twitter:image:alt" content="Weighted Decision Matrix: compare options with weighted criteria">
 
   <script type="application/ld+json" id="entity-jsonld">
   {"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://chamsdel.online/#organization", "name": "ChamsDel Online", "legalName": "ChamsDel Online LLC", "url": "https://chamsdel.online", "logo": "https://chamsdel.online/apple-touch-icon.png", "email": "mailto:info@chamsdel.online", "founder": {"@id": "https://chamsdel.online/#person"}, "sameAs": ["https://x.com/chams_builds", "https://airunbook.substack.com"]}, {"@type": "Person", "@id": "https://chamsdel.online/#person", "name": "Chaminda Delpagodage", "url": "https://chamsdel.online", "description": "CISO and AI leader in a regulated fintech. 20 years of experience in systems engineering, automation, platform reliability, cybersecurity, AI and leadership. Ex-PayPal.", "email": "mailto:info@chamsdel.online", "sameAs": ["https://x.com/chams_builds", "https://www.linkedin.com/in/chamindadelpagodage", "https://airunbook.substack.com"], "knowsAbout": ["cybersecurity", "AI adoption", "AI governance", "fintech", "platform reliability", "software products", "build in public"], "worksFor": {"@id": "https://chamsdel.online/#organization"}}]}
@@ -87,42 +87,60 @@
   </script>
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "What is a decision matrix?",
-        "acceptedAnswer": { "@type": "Answer", "text": "A decision matrix is a structured tool for comparing multiple options against the same set of criteria. You list the criteria that matter, score each option against each criterion, and the option with the highest total wins. It replaces gut-feel pros-and-cons lists with a comparable number." }
-      },
-      {
-        "@type": "Question",
-        "name": "How do I use a weighted decision matrix?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Four steps: define 3-6 criteria that genuinely matter, assign each a weight from 1-10 based on relative importance, score each option 1-10 against every criterion, then multiply scores by weights and sum per option. The highest weighted total is your analytically best choice. This tool does all the math for you as you type." }
-      },
-      {
-        "@type": "Question",
-        "name": "How is a weighted matrix different from a regular pros-and-cons list?",
-        "acceptedAnswer": { "@type": "Answer", "text": "A pros-and-cons list treats every point as equal and compares options in your head. A weighted matrix forces you to rank what actually matters, score options on the same scale, and produces a single number per option. It removes the \"but I just feel like\" bias that makes most decisions drift back to the status quo." }
-      },
-      {
-        "@type": "Question",
-        "name": "How do I make a hard decision when options feel equally good?",
-        "acceptedAnswer": { "@type": "Answer", "text": "If two options score within 5 points of each other, the matrix is telling you the logical choice is genuinely close. At that point switch methods, ask which option you'd regret not choosing in 5 years, or which keeps the most future options open. For founders stuck on which niche or idea to commit to, pair this with IkigaiNiche to re-examine the alignment layer." }
-      },
-      {
-        "@type": "Question",
-        "name": "What kinds of decisions is a decision matrix best for?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Anything with 2-5 comparable options and criteria you can name: picking a job offer, choosing between startup ideas, selecting a tech stack, comparing apartments, deciding which niche to commit to, picking which feature to ship next. It's weakest for binary stay-or-leave decisions where the alternatives aren't yet defined." }
-      },
-      {
-        "@type": "Question",
-        "name": "How many criteria and options should I include?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Aim for 3-6 criteria and 2-5 options. Fewer than 3 criteria and you're essentially flipping a coin. More than 6 and you're padding with criteria that don't actually change the outcome. If every criterion gets weight 8-10, prune, weight differences are what give the matrix its power." }
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is a decision matrix?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A decision matrix is a structured tool for comparing multiple options against the same set of criteria. You list the criteria that matter, score each option against each criterion, and the option with the highest total wins. It replaces gut-feel pros-and-cons lists with a comparable number."
       }
-    ]
-  }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I use a weighted decision matrix?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Four steps: define 3-6 criteria that genuinely matter, assign each a weight from 1-10 based on relative importance, score each option 1-10 against every criterion, then multiply scores by weights and sum per option. The highest weighted total is your analytically best choice. This tool does all the math for you as you type."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is a weighted matrix different from a regular pros-and-cons list?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A pros-and-cons list treats every point as equal and compares options in your head. A weighted matrix forces you to rank what actually matters, score options on the same scale, and produces a single number per option. It reduces the \"but I just feel like\" pull that can drag a decision back to the status quo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I make a hard decision when options feel equally good?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If two options score within 5 points of each other, the matrix is telling you the logical choice is genuinely close. At that point switch methods, ask which option you'd regret not choosing in 5 years, or which keeps the most future options open. For founders stuck on which niche or idea to commit to, re-examine the alignment layer with IkigaiNiche."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What kinds of decisions is a decision matrix best for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Anything with 2-5 comparable options and criteria you can name: picking a job offer, choosing between startup ideas, selecting a tech stack, comparing apartments, deciding which niche to commit to, picking which feature to ship next. It's weakest for binary stay-or-leave decisions where the alternatives aren't yet defined."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many criteria and options should I include?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Aim for 3-6 criteria and 2-5 options. Fewer than 3 criteria and you're essentially flipping a coin. More than 6 and you're padding with criteria that don't actually change the outcome. If every criterion gets weight 8-10, prune, weight differences are what give the matrix its power."
+      }
+    }
+  ]
+}
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -151,13 +169,13 @@
 
   <main class="site-shell page stack">
     <section class="card">
-      <div class="eyebrow">Free Tool · Decision Making</div>
+      <div class="eyebrow">Free tool · Decisions</div>
       <h1 class="product-title">Weighted Decision <span>Matrix</span></h1>
       <p class="lead">Stop overthinking and start comparing. Define your criteria, weight what matters most, score each option, and let the math surface the best choice. Classic use case: comparing niche candidates, score each one and pair the exercise with <a class="tool-link" href="/products/ikigainiche/">IkigaiNiche</a> for structured discovery.</p>
     </section>
 
     <section class="tool-card" style="padding:26px">
-      <div class="project-tag">Free Tool 11</div>
+      <div class="project-tag">Decisions</div>
       <h2 style="margin:12px 0 8px;font-size:clamp(1.2rem,3vw,1.7rem);line-height:1.1">Weighted Decision Matrix</h2>
       <p>Compare options objectively by scoring them against weighted criteria. Everything runs in your browser, no server, no signup.</p>
 
@@ -185,7 +203,7 @@
         <li>Score each option honestly against every criterion.</li>
         <li>Read the results, the highest score is your analytically best choice.</li>
       </ol>
-      <p class="copy" style="margin-top:14px">Everything updates instantly in your browser. No server, no signup, no tracking.</p>
+      <p class="copy" style="margin-top:14px">Everything updates instantly in your browser. No server, no signup, and nothing you enter is sent anywhere.</p>
     </section>
 
     <section class="grid two">
@@ -197,7 +215,7 @@
       </article>
       <article class="panel">
         <div class="project-tag">Related tool</div>
-        <h2 class="card-title">SaaS Idea Scorecard</h2>
+        <h2 class="card-title">Micro SaaS Idea Scorecard</h2>
         <p class="copy">Use a weighted scorecard purpose-built for validating micro SaaS ideas before you commit to building.</p>
         <a class="card-link" href="/tools/saas-idea-scorecard/">Use the scorecard →</a>
       </article>
@@ -211,7 +229,7 @@
         <h3 style="margin-top:14px">How do I use a weighted decision matrix?</h3>
         <p>Four steps: define 3-6 criteria that genuinely matter, assign each a weight from 1-10 based on relative importance, score each option 1-10 against every criterion, then multiply scores by weights and sum per option. The highest weighted total is your analytically best choice. This tool does all the math for you as you type.</p>
         <h3 style="margin-top:14px">How is a weighted matrix different from a regular pros-and-cons list?</h3>
-        <p>A pros-and-cons list treats every point as equal and compares options in your head. A weighted matrix forces you to rank what actually matters, score options on the same scale, and produces a single number per option. It removes the "but I just feel like" bias that makes most decisions drift back to the status quo.</p>
+        <p>A pros-and-cons list treats every point as equal and compares options in your head. A weighted matrix forces you to rank what actually matters, score options on the same scale, and produces a single number per option. It reduces the "but I just feel like" pull that can drag a decision back to the status quo.</p>
         <h3 style="margin-top:14px">How do I make a hard decision when options feel equally good?</h3>
         <p>If two options score within 5 points of each other, the matrix is telling you the logical choice is genuinely close. At that point switch methods, ask which option you'd regret not choosing in 5 years, or which keeps the most future options open. For founders stuck on which niche or idea to commit to, re-examine the alignment layer with <a class="tool-link" href="/products/ikigainiche/">IkigaiNiche</a>.</p>
         <h3 style="margin-top:14px">What kinds of decisions is a decision matrix best for?</h3>
@@ -315,7 +333,7 @@
         html += '<th style="text-align:left;padding:8px 6px;color:var(--muted);font-weight:500">Criterion</th>';
         html += '<th style="text-align:center;padding:8px 6px;color:var(--muted);font-weight:500;width:70px">Weight</th>';
         for (var o = 0; o < options.length; o++) {
-          html += '<th style="text-align:center;padding:8px 6px;color:var(--fg);font-weight:600">' + escapeHtml(options[o].name || "Option " + (o + 1)) + '</th>';
+          html += '<th style="text-align:center;padding:8px 6px;color:var(--text-primary);font-weight:600">' + escapeHtml(options[o].name || "Option " + (o + 1)) + '</th>';
         }
         html += '</tr></thead><tbody>';
 
@@ -377,18 +395,53 @@
           html +=
             '<div style="margin-bottom:10px">' +
               '<div style="display:flex;justify-content:space-between;margin-bottom:4px;font-size:.85rem">' +
-                '<span style="color:var(--fg);font-weight:' + (isWinner ? '600' : '400') + '">' + escapeHtml(sorted[s].name) + '</span>' +
-                '<span style="color:var(--muted)">' + sorted[s].score + '/100</span>' +
+                '<span style="color:var(--text-primary);font-weight:' + (isWinner ? '600' : '400') + '">' + escapeHtml(sorted[s].name) + '</span>' +
+                '<span style="color:var(--text-secondary)">' + sorted[s].score + '/100</span>' +
               '</div>' +
-              '<div style="height:12px;border-radius:6px;background:rgba(255,255,255,0.06);overflow:hidden">' +
-                '<div style="height:100%;width:' + pct + '%;border-radius:6px;background:' + (isWinner ? 'var(--accent)' : 'rgba(255,255,255,0.18)') + ';transition:width .3s ease"></div>' +
+              '<div style="height:12px;border-radius:6px;background:var(--bg-surface);border:1px solid var(--border-soft);overflow:hidden">' +
+                '<div style="height:100%;width:' + pct + '%;border-radius:6px;background:' + (isWinner ? 'var(--accent-orange)' : 'var(--text-tertiary)') + ';transition:width .3s ease"></div>' +
               '</div>' +
             '</div>';
         }
         html += '</div>';
-
-        container.innerHTML = html;
+      function scoreWith(skip) {
+        var tw = 0, out = [];
+        for (var c2 = 0; c2 < criteria.length; c2++) if (c2 !== skip) tw += criteria[c2].weight;
+        if (!tw) tw = 1;
+        for (var o2 = 0; o2 < options.length; o2++) {
+          var sum = 0;
+          for (var c3 = 0; c3 < criteria.length; c3++) if (c3 !== skip) sum += scores[c3][o2] * criteria[c3].weight;
+          out.push(Math.round(sum / tw * 10));
+        }
+        return out;
       }
+      var wi = results.indexOf(winner);
+      var second = sorted[1];
+      var margin = second ? winner.score - second.score : 0;
+      var read = !second ? "Add a second option to compare." : margin >= 10 ? "A clear lead. The numbers back this choice unless a criterion is missing." : margin >= 5 ? "A modest lead. Check the sensitivity notes below before you commit." : "Too close to call on these numbers. Treat it as a tie and decide on the factor the matrix cannot capture, such as which choice you would regret not making.";
+      html += '<div class="tk-block"><h3>' + escapeHtml(winner.name) + (second ? ' leads by ' + margin + ' points' : '') + '</h3><p>' + read + '</p></div>';
+      var notes = [];
+      if (second && criteria.length > 1) {
+        for (var k = 0; k < criteria.length; k++) {
+          var alt = scoreWith(k), best = 0;
+          for (var q = 1; q < alt.length; q++) if (alt[q] > alt[best]) best = q;
+          if (best !== wi) notes.push('Without <b>' + escapeHtml(criteria[k].name || 'Criterion ' + (k + 1)) + '</b>, ' + escapeHtml(results[best].name) + ' would win. The decision hinges on how much that criterion matters.');
+        }
+        if (!notes.length) notes.push('Removing any single criterion does not change the winner. The result is robust to how you weighted things.');
+      }
+      if (notes.length) html += '<div class="tk-block"><h3>Sensitivity check</h3><ul>' + notes.map(function (n) { return '<li>' + n + '</li>'; }).join('') + '</ul></div>';
+      var rows = results.map(function (r, o3) {
+        var best = 0, worst = 0;
+        for (var c4 = 1; c4 < criteria.length; c4++) {
+          if (scores[c4][o3] > scores[best][o3]) best = c4;
+          if (scores[c4][o3] < scores[worst][o3]) worst = c4;
+        }
+        return '<li><b>' + escapeHtml(r.name) + ' (' + r.score + '/100):</b> strongest on ' + escapeHtml(criteria[best].name || 'Criterion ' + (best + 1)) + ' (' + scores[best][o3] + '/10), weakest on ' + escapeHtml(criteria[worst].name || 'Criterion ' + (worst + 1)) + ' (' + scores[worst][o3] + '/10).</li>';
+      });
+      html += '<div class="tk-block"><h3>Option by option</h3><ul>' + rows.join('') + '</ul></div>';
+      html += '<div class="tk-block"><h3>Before you decide</h3><ol><li>Ask whether a criterion is missing. If the result feels wrong, there usually is one.</li><li>Check that the weights reflect what matters, not what is easy to score.</li><li>Write one sentence on why you chose, and copy the result so you can revisit it later.</li></ol></div>';
+      container.innerHTML = html;
+    }
 
       /* ---- ensure scores array is sized correctly ---- */
       function syncScores() {
@@ -402,7 +455,22 @@
         scores = newScores;
       }
 
-      /* ---- full re-render ---- */
+      /* ---- share state for tool-kit ---- */
+  window.DM_STATE = {
+    get: function () { return { m: JSON.stringify({ c: criteria, o: options, s: scores }) }; },
+    set: function (obj) {
+      try {
+        var d = JSON.parse(obj.m || "{}");
+        if (Array.isArray(d.c) && Array.isArray(d.o) && Array.isArray(d.s)) {
+          criteria = d.c.slice(0, MAX_CRITERIA).map(function (x) { return { name: String(x.name || "").slice(0, 60), weight: clamp(parseInt(x.weight, 10) || 1, 1, 10) }; });
+          options = d.o.slice(0, MAX_OPTIONS).map(function (x) { return { name: String(x.name || "").slice(0, 60) }; });
+          scores = d.s.map(function (row) { return (row || []).map(function (v) { return clamp(parseInt(v, 10) || 1, 1, 10); }); });
+          renderAll();
+        }
+      } catch (e) {}
+    }
+  };
+  /* ---- full re-render ---- */
       function renderAll() {
         syncScores();
         renderCriteria();
@@ -499,5 +567,7 @@
       renderAll();
     }());
   </script>
+  <script>window.TOOLKIT = {"name": "Weighted Decision Matrix", "next": [{"kind": "Free tool", "title": "Micro SaaS Idea Scorecard", "desc": "Comparing ideas? Score each one on the dimensions that matter.", "href": "/tools/saas-idea-scorecard/"}, {"kind": "Blog", "title": "Two questions before I pick a problem", "desc": "A quick filter before the full matrix.", "href": "/blog/two-questions-before-i-pick-a-problem-worth-solving/"}, {"kind": "Free tool", "title": "Niche Clarity Scorecard", "desc": "Choosing a niche? Score it on six dimensions.", "href": "/tools/niche-clarity-scorecard/"}],"state":window.DM_STATE};</script>
+  <script src="/assets/tool-kit.js" defer></script>
 </body>
 </html>
