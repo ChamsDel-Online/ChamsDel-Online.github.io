@@ -108,6 +108,39 @@
       padding: 0.35rem 0.95rem;
       border-radius: 999px;
     }
+    .x-page .x-ship-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+      margin: 0.15rem 0 0;
+      padding: 0;
+    }
+    .x-page .x-ship-item {
+      padding: 0;
+    }
+    .x-page .x-ship-item + .x-ship-item {
+      padding-top: 1.15rem;
+      border-top: 1px solid var(--border-soft);
+    }
+    .x-page .x-ship-item p.x-ship-label {
+      margin: 0 0 0.15rem;
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      color: var(--text-secondary);
+    }
+    .x-page .x-ship-item h3 {
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin: 0 0 0.45rem;
+      color: var(--text-primary);
+    }
+    .x-page .x-ship-item .actions { margin-top: 0.85rem; }
+    .x-page .x-ship-item .x-app-row { margin-top: 0.15rem; }
     .x-page .x-apps-label {
       margin: 1.25rem 0 0.65rem;
       font-family: var(--font-sans);
@@ -208,45 +241,59 @@
         <li>
           <article class="x-path" data-cta="ship">
             <h2>Curious what I ship?</h2>
-            <p>ReplyWisely is the Chrome extension that finds people on X who have the problem your product solves and drafts help-first replies you approve.</p>
-            <p>Starter is $9.99/mo, with 3 days free.</p>
-            <div class="actions">
-              <a class="button" href="https://replywisely.com/?utm_source=chamsdel&amp;utm_medium=x-bio&amp;utm_campaign=x-page" target="_blank" rel="noopener noreferrer">Visit ReplyWisely</a>
+            <div class="x-ship-list">
+              <div class="x-ship-item">
+                <p class="x-ship-label">Chrome extension</p>
+                <h3>ReplyWisely</h3>
+                <p>ReplyWisely is the Chrome extension that finds people on X who have the problem your product solves and drafts help-first replies you approve.</p>
+                <p>Starter is $9.99/mo, with 3 days free.</p>
+                <div class="actions">
+                  <a class="button" href="https://replywisely.com/?utm_source=chamsdel&amp;utm_medium=x-bio&amp;utm_campaign=x-page" target="_blank" rel="noopener noreferrer">Visit ReplyWisely</a>
+                </div>
+              </div>
+              <div class="x-ship-item">
+                <p class="x-ship-label">Micro SaaS</p>
+                <h3>NicheSlap</h3>
+                <p>NicheSlap is a free Twitter account analyzer that turns your X history into one timeline of every niche, bio and offer you have tried, and which one was actually working.</p>
+                <p><a class="text-link" href="https://nicheslap.me/?utm_source=chamsdel&amp;utm_medium=x-bio&amp;utm_campaign=x-page" target="_blank" rel="noopener noreferrer">Visit NicheSlap</a></p>
+              </div>
+              <div class="x-ship-item">
+                <p class="x-ship-label">Mobile apps</p>
+                <ul class="x-app-row">
+                  <li>
+                    <a href="/products/steady/" data-track="app" data-app="steady">
+                      <img src="/assets/apps/steady.png" alt="" width="512" height="512">
+                      <span>Steady</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/products/30-plants/" data-track="app" data-app="30-plants">
+                      <img src="/assets/apps/30-plants.png" alt="" width="512" height="512">
+                      <span>30 Plants</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/products/keptcue/" data-track="app" data-app="keptcue">
+                      <img src="/assets/apps/keptcue.png" alt="" width="512" height="512">
+                      <span>KeptCue</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/products/own-island/" data-track="app" data-app="own-island">
+                      <img src="/assets/apps/own-island.png" alt="" width="512" height="512">
+                      <span>Own Island</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://getwhile.app" data-track="app" data-app="while" target="_blank" rel="noopener noreferrer">
+                      <img src="/assets/apps/while.png" alt="" width="512" height="512">
+                      <span>While</span>
+                    </a>
+                  </li>
+                </ul>
+                <p class="x-apps-more"><a class="text-link" href="/apps/" data-track="app" data-app="apps-index">All mobile apps</a></p>
+              </div>
             </div>
-            <p class="x-apps-label">Mobile apps</p>
-            <ul class="x-app-row">
-              <li>
-                <a href="/products/steady/" data-track="app" data-app="steady">
-                  <img src="/assets/apps/steady.png" alt="" width="512" height="512">
-                  <span>Steady</span>
-                </a>
-              </li>
-              <li>
-                <a href="/products/30-plants/" data-track="app" data-app="30-plants">
-                  <img src="/assets/apps/30-plants.png" alt="" width="512" height="512">
-                  <span>30 Plants</span>
-                </a>
-              </li>
-              <li>
-                <a href="/products/keptcue/" data-track="app" data-app="keptcue">
-                  <img src="/assets/apps/keptcue.png" alt="" width="512" height="512">
-                  <span>KeptCue</span>
-                </a>
-              </li>
-              <li>
-                <a href="/products/own-island/" data-track="app" data-app="own-island">
-                  <img src="/assets/apps/own-island.png" alt="" width="512" height="512">
-                  <span>Own Island</span>
-                </a>
-              </li>
-              <li>
-                <a href="https://getwhile.app" data-track="app" data-app="while" target="_blank" rel="noopener noreferrer">
-                  <img src="/assets/apps/while.png" alt="" width="512" height="512">
-                  <span>While</span>
-                </a>
-              </li>
-            </ul>
-            <p class="x-apps-more"><a class="text-link" href="/apps/" data-track="app" data-app="apps-index">All mobile apps</a></p>
           </article>
         </li>
       </ul>
