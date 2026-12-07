@@ -16,11 +16,18 @@
       }
     },
     {
+      "src": "/x/?",
+      "status": 301,
+      "headers": {
+        "Location": "/my-offers/"
+      }
+    },
+    {
       "handle": "filesystem"
     },
     {
-      "src": "/x/?",
-      "dest": "/x/index.html"
+      "src": "/my-offers/?",
+      "dest": "/my-offers/index.html"
     },
     {
       "src": "/apps/?",
