@@ -12,6 +12,7 @@ Contact: info@chamsdel.online. X: https://x.com/chams_builds. LinkedIn: https://
 - [Shadow AI: how to find it without banning ChatGPT](https://chamsdel.online/blog/how-to-find-shadow-ai-without-banning-chatgpt/): Five steps for a regulated company to find unapproved AI use.
 - [The one-page AI acceptable use policy for regulated companies](https://chamsdel.online/blog/one-page-ai-acceptable-use-policy-for-regulated-companies/): What goes on the page, and the extra lines for PCI, HIPAA and SOC 2.
 - [AI readiness assessment: what it should cover](https://chamsdel.online/blog/what-an-ai-readiness-assessment-should-cover/): The four outputs of an AI readiness assessment for a regulated company, plus a 10-question self-check.
+- [AI data leakage: how customer data ends up in AI tools](https://chamsdel.online/blog/ai-data-leakage-how-customer-data-ends-up-in-ai-tools/): The five paths (paste, broad access, built-in AI features, agents, logs), the control for each, and a 30-minute check.
 - [AI policy exceptions: every one needs an end date](https://chamsdel.online/blog/every-ai-exception-needs-an-end-date/): Exception versus risk acceptance, seven things to record, and a monthly review.
 - [The fastest AI approval starts with a will-not list](https://chamsdel.online/blog/the-fastest-ai-approval-starts-with-a-will-not-list/): What gets a quick yes from a security reviewer.
 - [Helping non-tech operators adopt AI without failing the audit](https://chamsdel.online/blog/ai-adoption-without-failing-the-audit/): The Govern, Enable, Measure method and who it is for.
