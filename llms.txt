@@ -64,7 +64,7 @@ Contact: info@chamsdel.online. X: https://x.com/chams_builds. LinkedIn: https://
 
 ## Programs
 
-- [First Dollar Sprint](https://chamsdel.online/first-dollar/): A two-week sprint for busy parents to ship a first web app and make a first internet dollar. Founding price $990.
+- [First Dollar Sprint](https://chamsdel.online/first-dollar/): A two-week sprint for busy parents to ship a first web app and make a first internet dollar. The price is $1,940, half to start and half on day 14.
 
 ## Optional
 
