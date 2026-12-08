@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://chamsdel.online/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://chamsdel.online/first-dollar/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://chamsdel.online/advisory/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://chamsdel.online/advisory/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://chamsdel.online/products/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://chamsdel.online/apps/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://chamsdel.online/my-offers/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://chamsdel.online/blog/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://chamsdel.online/blog/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://chamsdel.online/tools/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 
   <url><loc>https://chamsdel.online/products/steady/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -41,8 +41,9 @@
   <url><loc>https://chamsdel.online/blog/the-roller-coaster-of-wanting-to-quit-the-day-job/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://chamsdel.online/blog/nobody-is-checking-your-stripe-dashboard-but-you/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://chamsdel.online/blog/ai-made-the-code-fast-demand-is-the-slow-part/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://chamsdel.online/blog/ai-data-leakage-how-customer-data-ends-up-in-ai-tools/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://chamsdel.online/blog/what-an-ai-readiness-assessment-should-cover/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://chamsdel.online/blog/how-to-roll-out-ai-in-a-regulated-company/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://chamsdel.online/blog/ai-data-leakage-how-customer-data-ends-up-in-ai-tools/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://chamsdel.online/blog/what-an-ai-readiness-assessment-should-cover/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://chamsdel.online/blog/every-ai-exception-needs-an-end-date/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://chamsdel.online/blog/how-to-find-shadow-ai-without-banning-chatgpt/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://chamsdel.online/blog/one-page-ai-acceptable-use-policy-for-regulated-companies/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -51,7 +52,7 @@
   <url><loc>https://chamsdel.online/blog/five-checks-before-you-trust-an-ai-number/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://chamsdel.online/blog/pick-a-family-safe-word-tonight/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://chamsdel.online/blog/two-prompts-that-make-ai-a-better-teacher/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://chamsdel.online/blog/ai-adoption-without-failing-the-audit/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://chamsdel.online/blog/ai-adoption-without-failing-the-audit/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://chamsdel.online/blog/why-i-started-the-boring-ai-runbook/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://chamsdel.online/blog/steady-a-fasting-app-for-the-hard-hour/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://chamsdel.online/blog/why-i-built-compliquiz/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
