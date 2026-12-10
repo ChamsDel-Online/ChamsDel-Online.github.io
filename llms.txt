@@ -54,6 +54,7 @@ Contact: info@chamsdel.online. X: https://x.com/chams_builds. LinkedIn: https://
 ## Build log
 
 - [Build log](https://chamsdel.online/blog/): Build logs, postmortems, product stories and advisory posts.
+- [When to pivot: change the product before you change the problem](https://chamsdel.online/blog/when-to-pivot-change-the-product-before-the-problem/): Build log on four things a solo builder can change when a product is not pulling (audience, pitch, product, problem), in that order, the signs that mean the problem itself is wrong, told through a year of changing ReplyWisely.
 - [AI made the code fast. Demand is the slow part.](https://chamsdel.online/blog/ai-made-the-code-fast-demand-is-the-slow-part/): Build log on where my evenings go now that AI writes most of the code: the fun-list test, what I still read before shipping, and where buyers came from.
 - [Spare energy, not spare time](https://chamsdel.online/blog/spare-energy-not-spare-time/): How I pick what to build with a day job and kids.
 - [Small bets only work if you stay long enough to find out](https://chamsdel.online/blog/small-bets-only-work-if-you-stay/): What went wrong with small bets and how to tell a slow idea from a dead one.
