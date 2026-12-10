@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-L6VPXH0LQK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag("js", new Date());
+    gtag("config", "G-L6VPXH0LQK");
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI agent governance: five permission checks | ChamsDel Online</title>
+  <meta name="description" content="AI agent governance for a regulated company in five permission checks: its own key, read-only by default, approval on risky actions, hard limits in code, and untrusted input with logs. With a 10-question check.">
+  <meta name="author" content="Chaminda">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#F5EFE4">
+  <link rel="canonical" href="https://chamsdel.online/blog/ai-agent-governance-five-permission-checks/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ChamsDel Online">
+  <meta property="og:title" content="AI agent governance: five permission checks before an agent touches production">
+  <meta property="og:description" content="Most AI agent failures are permission failures, not model failures. Five checks to run before an agent can write, pay, send or delete, and a 10-question check you can run this week.">
+  <meta property="og:url" content="https://chamsdel.online/blog/ai-agent-governance-five-permission-checks/">
+  <meta property="og:image" content="https://chamsdel.online/og/blog-v2.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Chaminda. Building software in public at 43.">
+  <meta property="og:locale" content="en_US">
+  <meta property="article:author" content="Chaminda">
+  <meta property="article:published_time" content="2026-12-10">
+  <meta property="article:modified_time" content="2026-12-08">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@chams_builds">
+  <meta name="twitter:creator" content="@chams_builds">
+  <meta name="twitter:title" content="AI agent governance: five permission checks before an agent touches production">
+  <meta name="twitter:description" content="Most AI agent failures are permission failures, not model failures. Five checks to run before an agent can write, pay, send or delete, and a 10-question check you can run this week.">
+  <meta name="twitter:image" content="https://chamsdel.online/og/blog-v2.png">
+  <meta name="twitter:image:alt" content="Chaminda. Building software in public at 43.">
+
+  <script type="application/ld+json" id="entity-jsonld">
+  {"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://chamsdel.online/#organization", "name": "ChamsDel Online", "legalName": "ChamsDel Online LLC", "url": "https://chamsdel.online", "logo": "https://chamsdel.online/apple-touch-icon.png", "email": "mailto:info@chamsdel.online", "founder": {"@id": "https://chamsdel.online/#person"}, "sameAs": ["https://x.com/chams_builds", "https://airunbook.substack.com"]}, {"@type": "Person", "@id": "https://chamsdel.online/#person", "name": "Chaminda", "url": "https://chamsdel.online", "description": "CISO and AI leader in a regulated fintech. 20 years of experience in systems engineering, automation, platform reliability, cybersecurity, AI and leadership. Ex-PayPal.", "email": "mailto:info@chamsdel.online", "sameAs": ["https://x.com/chams_builds", "https://www.linkedin.com/in/chamindadelpagodage", "https://airunbook.substack.com"], "knowsAbout": ["cybersecurity", "AI adoption", "AI governance", "fintech", "platform reliability", "software products", "build in public"], "worksFor": {"@id": "https://chamsdel.online/#organization"}}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "AI agent governance: five permission checks before an agent touches production", "description": "AI agent governance for a regulated company in five permission checks: its own key, read-only by default, approval on risky actions, hard limits in code, and untrusted input with logs. With a 10-question check.", "author": {"@id": "https://chamsdel.online/#person"}, "publisher": {"@id": "https://chamsdel.online/#organization"}, "url": "https://chamsdel.online/blog/ai-agent-governance-five-permission-checks/", "mainEntityOfPage": "https://chamsdel.online/blog/ai-agent-governance-five-permission-checks/", "image": "https://chamsdel.online/og/blog-v2.png", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "inLanguage": "en-US", "isPartOf": {"@type": "Blog", "@id": "https://chamsdel.online/blog/#blog", "name": "ChamsDel Online Build Log", "url": "https://chamsdel.online/blog/"}, "keywords": "ai agent governance, ai agent security, agentic ai security, ai agent guardrails, human in the loop ai, excessive agency", "@id": "https://chamsdel.online/blog/ai-agent-governance-five-permission-checks/#article"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://chamsdel.online/"}, {"@type": "ListItem", "position": 2, "name": "Build Log", "item": "https://chamsdel.online/blog/"}, {"@type": "ListItem", "position": 3, "name": "AI agent governance: five permission checks before an agent touches production", "item": "https://chamsdel.online/blog/ai-agent-governance-five-permission-checks/"}]}]}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/track.js" defer></script>
+  <script type="application/ld+json" id="faq-jsonld">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is AI agent governance?", "acceptedAnswer": {"@type": "Answer", "text": "AI agent governance is the set of rules and controls that decide what an AI agent can reach, what it can do without a person, and how you find out what it did. In practice it is permissions: whose key it uses, which systems it can read or write, which actions need approval, what limits stop it, and what gets logged."}}, {"@type": "Question", "name": "What are the biggest AI agent security risks?", "acceptedAnswer": {"@type": "Answer", "text": "Too much access, too much autonomy and untrusted input. An agent with write access to production can delete it. An agent that can pay, send or delete without approval will eventually do it by mistake. And an agent that reads web pages, emails or documents can be steered by instructions hidden inside them, which is prompt injection."}}, {"@type": "Question", "name": "Should an AI agent have write access to production?", "acceptedAnswer": {"@type": "Answer", "text": "Not by default. Start read-only, on a scoped copy where you can. Let the agent propose a change and have a person apply it. Grant write access per task, with a short-lived credential and an approval step for anything that writes to production, moves money or touches customer records."}}, {"@type": "Question", "name": "Is a human in the loop enough?", "acceptedAnswer": {"@type": "Answer", "text": "Only if the human has a specific thing to check. A reviewer asked whether a draft looks right tends to approve it. A reviewer asked one narrow question, such as whether every price came from the price list, catches real mistakes. Put the question in the approval step."}}, {"@type": "Question", "name": "Do prompt instructions count as a guardrail?", "acceptedAnswer": {"@type": "Answer", "text": "No. A rule that lives only in the prompt or the chat can be ignored, forgotten or overridden by injected text. Limits that matter, such as read-only access, separate production systems, spend caps and approval gates, belong in the permissions and the code."}}]}
+  </script>
+  <script src="/assets/nav.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/" aria-label="Chaminda home"><span>Chaminda</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="/apps/">Apps</a>
+        <a href="/products/">Builds</a>
+        <a href="/tools/">Tools</a>
+        <a href="/blog/">Blog</a>
+        <a href="/#story">Story</a>
+        <a href="/first-dollar/">Sprint</a>
+        <a href="/advisory/">AI Advisory</a>
+        <a class="button" href="https://x.com/chams_builds" target="_blank" rel="noopener noreferrer">Follow @chams_builds</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-shell page">
+    <article class="card article-body">
+      <div class="eyebrow pink">Advisory</div>
+      <h1 class="article-title">AI data leakage: how customer data ends up in AI tools, and how to stop it.</h1>
+      <div class="article-meta"><span>By <a class="text-link" href="/#story" rel="author">Chaminda</a></span><span>December 7, 2026</span><span>Advisory</span></div>
+
+      <p>AI data leakage is customer data, source code or credentials leaving your control through an AI tool. In a regulated company it almost never looks like an attack. It looks like a person pasting a spreadsheet into a chat window to finish a report, a pilot that was given "access to our data," or a log file full of prompts that nobody locked down. You stop it by shrinking what goes in, putting a control behind every rule, and keeping proof that the control works.</p>
+      <p>This post covers the five ways customer data ends up in AI tools, why a ban does not fix it, and the controls that close each path. There is a 30-minute check at the end you can run this week.</p>
+
+      <h2>Where does AI data leakage actually happen?</h2>
+      <p>When people picture a leak they picture a breach. The AI version is quieter. These are the five paths I look for first.</p>
+
+      <h3>1. Someone pastes it into a tool nobody approved</h3>
+      <p>A team needs an answer by Monday. The approved route takes two weeks, or there is no approved route at all. So somebody exports the data, opens a free AI tool on a personal account and pastes it in. They are not being reckless. They are doing their job with the tool in front of them. This is shadow AI, and it is the most common path by far. If you have not looked for it yet, start with <a class="text-link" href="/blog/how-to-find-shadow-ai-without-banning-chatgpt/">how to find shadow AI without banning ChatGPT</a>.</p>
+
+      <h3>2. The access request asks for everything</h3>
+      <p>Most AI requests ask for far more data than the task needs, because asking for everything is easier than working out which part you need. A support team wants ticket summaries and asks for the whole help desk, payment details included. A finance team wants monthly reports and asks for the production database, names and card numbers included. The extra part is almost always the part that leaks, and it is the part security was protecting. I wrote about this in the Runbook issue <a class="text-link" href="https://airunbook.substack.com/p/the-data-you-never-needed" target="_blank" rel="noopener noreferrer">The Data You Never Needed</a>.</p>
+      <blockquote class="pullquote">as a CISO, the data i worry about most is the data nobody needed.<br><a class="text-link" href="https://x.com/chams_builds/status/2128268984852103590" target="_blank" rel="noopener noreferrer">@chams_builds, Dec 2, 2026</a></blockquote>
+
+      <h3>3. An AI feature gets switched on inside software you already use</h3>
+      <p>Your CRM, your help desk, your document editor and your meeting tool may all ship AI features now. Some are on by default. These rarely go through the review a new vendor would get, yet they can read everything the host app holds. Treat a new AI feature in an existing tool like a new use: which data can it read, where does it send it, and what do the vendor's terms say about training and retention?</p>
+
+      <h3>4. An agent or integration holds a key that is too wide</h3>
+      <p>An agent or script with an API key can read, copy and send data without a person in the loop. If that key can reach the whole system, so can every mistake the agent makes and every instruction hidden in a web page or document it reads. My rule for builders and companies is the same: start read-only, let it propose changes a person applies, and grant write access per task, not per agent.</p>
+      <blockquote class="pullquote">start read-only. let it propose the change, you apply it. earn write access per task, not per agent.<br><a class="text-link" href="https://x.com/chams_builds/status/2129632217215254679" target="_blank" rel="noopener noreferrer">@chams_builds, Dec 6, 2026</a></blockquote>
+
+      <h3>5. The logs keep a copy of everything</h3>
+      <p>This is the one most teams miss. To debug an AI feature, someone turns on full logging. Now every prompt, every customer email the model summarized and every request body sits in a logging tool that far more people can open than the system it came from.</p>
+      <blockquote class="pullquote">"log everything" is good debugging advice and a quiet data leak. log ids and outcomes, not payloads. as a ciso i treat logs like a database. they are one.<br><a class="text-link" href="https://x.com/chams_builds/status/2125733875926102131" target="_blank" rel="noopener noreferrer">@chams_builds, Nov 25, 2026</a></blockquote>
+
+      <h2>Why doesn't banning ChatGPT stop it?</h2>
+      <p>A ban on company devices is a real control. It blocks one path. What it does not do is remove the work that sent people to the tool, so the same data moves to a personal phone, where you see nothing at all. Samsung is the public example: after engineers put source code into ChatGPT in 2023, the company banned generative AI on company devices in one of its largest divisions and asked staff not to upload company information from personal devices. The first half is a control. The second half is a rule with nothing behind it.</p>
+      <p>A ban works best as one half of an answer. The other half is an approved tool that people can actually use for the job, so the safe route is also the easy one.</p>
+
+      <h2>How do you prevent AI data leakage?</h2>
+      <p>One control per path. None of these needs a new platform.</p>
+      <ol class="tool-list">
+        <li><strong>Shrink every request to the fields the job needs.</strong> Before any AI request goes to security, write the job in one sentence without the tool's name in it, list the fields the job uses, list the fields you can leave out (names, card numbers, account details, health details), and say where the data will sit and who can open it. A copy with the sensitive fields removed, in one folder one team can open, is a request security can say yes to. This is data minimization, and it is the cheapest AI data privacy control there is: a field you never send cannot leak.</li>
+        <li><strong>Give people an approved tool behind company sign-in.</strong> Staff sign in to AI tools with their work account, and sign-in only works for tools on the approved list. That turns "please only use approved tools" into something that is enforced and leaves a record.</li>
+        <li><strong>Write the never-goes-in list down.</strong> One short list of data that never goes into an AI tool, on a one-page policy people can find. The <a class="text-link" href="/blog/one-page-ai-acceptable-use-policy-for-regulated-companies/">one-page AI acceptable use policy</a> post covers what goes on the page, and the free <a class="text-link" href="/tools/ai-use-policy-starter/">AI Use Policy Starter</a> builds a first draft in your browser.</li>
+        <li><strong>Put a control, evidence and an owner behind each rule.</strong> For every line in that policy, ask what stops it being broken, what record proves the control worked last month, and which one person acts when it breaks. A data loss prevention (DLP) rule on company laptops can block account numbers being pasted into unapproved AI sites, but say plainly that it does not cover phones, and name the person who reads its weekly report. I go through this line by line in the Runbook issue <a class="text-link" href="https://airunbook.substack.com/p/a-policy-is-not-a-control" target="_blank" rel="noopener noreferrer">A Policy Is Not a Control</a>.</li>
+        <li><strong>Review AI features like new vendors.</strong> When a tool you already pay for adds AI, record which data it can read, whether it is on by default, and the vendor's training and retention terms, before the team starts using it.</li>
+        <li><strong>Scope agent and integration keys to one task.</strong> Read-only by default, short-lived where you can, and anything that deletes, pays, sends or touches production waits for a person to say yes.</li>
+        <li><strong>Log ids and outcomes, not payloads.</strong> Keep the request id, the user, the tool, the time and whether it worked. Leave the prompt text and customer content out of general logs, and lock down the log tool like the database it is.</li>
+      </ol>
+      <p>When a use needs an exception to any of these, give the exception an owner and an end date. Here is <a class="text-link" href="/blog/every-ai-exception-needs-an-end-date/">how to run AI policy exceptions</a> so they do not outlive the pilot.</p>
+
+      <h2>A 30-minute AI data leakage check</h2>
+      <p>Answer yes or no. Every "no" is a path that is open today.</p>
+      <ol class="tool-list">
+        <li>Is there a written list of data that never goes into an AI tool, and can staff find it?</li>
+        <li>Is there at least one approved AI tool people can use for everyday work?</li>
+        <li>Does sign-in to AI tools go through work accounts, so unapproved tools are blocked or at least visible?</li>
+        <li>Does every open AI access request list the fields it needs, and the fields it leaves out?</li>
+        <li>Do you know which AI features are switched on inside the software you already pay for?</li>
+        <li>Does every AI agent or integration key have a named owner and a scope you could describe in one sentence?</li>
+        <li>Do your logs keep prompts or customer content? If you do not know, the answer is yes.</li>
+        <li>If a DLP rule exists, does a named person read its reports, and is it written down what the rule does not cover?</li>
+      </ol>
+
+      <h2>One thing to do tomorrow</h2>
+      <p>Pick one AI request that is stuck in review, or one AI tool a team already uses. Sit with the team for 20 minutes and write two lists: the fields the task actually uses, and the fields it can do without. If the second list is longer than you expected, you just found most of your leakage risk, and you also wrote the version of the request that is easiest to approve.</p>
+
+      <p class="copy">I am a CISO and AI leader in a regulated fintech, with 20 years of experience in systems engineering, automation, platform reliability, cybersecurity, AI and leadership. Ex-PayPal. Finding where data goes into AI tools, and which rules have nothing behind them, is part of my two-week AI Readiness Review: an inventory, a risk review and gap list, a draft AI use policy and a 90-day plan. <a class="text-link" href="/advisory/">See how the advisory works</a>, or start the policy yourself with the free <a class="text-link" href="/tools/ai-use-policy-starter/">AI Use Policy Starter</a>.</p>
+
+      <h2 id="faq">AI data leakage: common questions</h2>
+      <h3>What is AI data leakage?</h3>
+      <p>AI data leakage is sensitive data leaving your control through an AI tool: customer records pasted into a chat window, an AI feature or agent given access to more data than its task needs, or prompts and request bodies written into logs that too many people can read. In most regulated companies it is not an attack. It is someone trying to finish their work.</p>
+      <h3>Is it safe to paste customer data into ChatGPT?</h3>
+      <p>Not by default. Whether it is allowed depends on the account type, the vendor's contract terms on training and retention, and what your own policy and customer contracts permit for that data. For regulated data such as card numbers, health details or account numbers, the safe answer is no unless the tool is approved for that exact data and task.</p>
+      <h3>Does blocking ChatGPT stop AI data leakage?</h3>
+      <p>Not on its own. A block on company devices is a real control, but the work still needs doing, so people move to personal phones and accounts where you can see nothing. A block works best next to an approved tool that people can actually use.</p>
+      <h3>What does data minimization mean for AI tools?</h3>
+      <p>Give the AI only the fields the task needs. Write the job in one sentence, list the fields it uses, list the fields you can leave out, and say where the copy sits and who can open it. The fields you leave out cannot leak.</p>
+      <h3>Can DLP tools prevent AI data leakage?</h3>
+      <p>They help where they run. A data loss prevention rule on company laptops can spot and block things like account numbers being pasted into unapproved AI sites. It usually does not cover personal phones, and its reports only matter if a named person reads them. Write down what the rule covers and what it does not.</p>
+
+      <div class="newsletter-panel article-newsletter" data-cta="newsletter">
+        <div class="newsletter-copy">
+          <span class="eyebrow green">Newsletter</span>
+          <h2 class="section-title">The Boring AI Runbook</h2>
+          <p class="section-copy">Not ready for a call? Plain-language runbooks on getting AI approved, adopted and measured in a regulated company. Free.</p>
+        </div>
+        <div class="newsletter-form">
+          <div class="newsletter-embed">
+            <iframe src="https://airunbook.substack.com/embed" title="Subscribe to The Boring AI Runbook" width="100%" height="320" style="border:0; background:white;" frameborder="0" scrolling="no" loading="lazy"></iframe>
+          </div>
+          <p class="newsletter-fallback"><a class="text-link" href="https://airunbook.substack.com" target="_blank" rel="noopener noreferrer">Or read it on Substack</a></p>
+        </div>
+      </div>
+
+      <p><strong>More from the advisory practice:</strong> <a class="text-link" href="/blog/how-to-roll-out-ai-in-a-regulated-company/">How to roll out AI in a regulated company: Govern, Enable, Measure</a> &middot; <a class="text-link" href="/blog/how-to-find-shadow-ai-without-banning-chatgpt/">How to find shadow AI without banning ChatGPT</a> &middot; <a class="text-link" href="/blog/what-an-ai-readiness-assessment-should-cover/">What an AI readiness assessment should cover</a></p>
+    </article>
+  
+</main>
+
+  <footer class="footer">
+    <div class="footer-row">
+      <div class="footer-copy">ChamsDel Online LLC. Built by Chaminda.</div>
+      <div class="footer-links">
+        <a class="text-link" href="/privacy.html">Privacy</a>
+        <a class="text-link" href="/terms.html">Terms</a>
+        <a class="text-link" href="https://x.com/chams_builds" target="_blank" rel="noopener noreferrer">X</a>
+        <a class="text-link" href="https://www.linkedin.com/in/chamindadelpagodage/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
