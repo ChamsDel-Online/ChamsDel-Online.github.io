@@ -61,6 +61,9 @@ Contact: info@chamsdel.online. X: https://x.com/chams_builds. LinkedIn: https://
 - [Small bets only work if you stay long enough to find out](https://chamsdel.online/blog/small-bets-only-work-if-you-stay/): What went wrong with small bets and how to tell a slow idea from a dead one.
 - [Two questions I ask before I pick a problem worth solving](https://chamsdel.online/blog/two-questions-before-i-pick-a-problem-worth-solving/): Lessons from four shut-down products.
 - [IkigaiNiche turns one](https://chamsdel.online/blog/ikigainiche-turns-one-same-problem-four-people/): A year of commits on IkigaiNiche.
+- [The roller coaster of wanting to quit the day job](https://chamsdel.online/blog/the-roller-coaster-of-wanting-to-quit-the-day-job/): Why I keep the day job while building, and the three things that drive the urge to quit.
+- [Steady: a fasting app for the one hour that decides your fast](https://chamsdel.online/blog/steady-a-fasting-app-for-the-hard-hour/): Product story for Steady: a timer, one check-in at the hour that matters, no account.
+- [Why I killed HardChoice](https://chamsdel.online/blog/why-i-killed-hardchoice/): Postmortem on shutting down a working product that did not fit the audience.
 
 ## Start here
 
