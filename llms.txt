@@ -20,6 +20,7 @@ Contact: info@chamsdel.online. X: https://x.com/chams_builds. LinkedIn: https://
 - [The fastest AI approval starts with a will-not list](https://chamsdel.online/blog/the-fastest-ai-approval-starts-with-a-will-not-list/): What gets a quick yes from a security reviewer.
 - [Helping non-tech operators adopt AI without failing the audit](https://chamsdel.online/blog/ai-adoption-without-failing-the-audit/): The Govern, Enable, Measure method and who it is for.
 - [Why I started my AI advisory practice](https://chamsdel.online/blog/why-i-started-sound-ai-advisors/): The reason the advisory practice exists.
+- [Why I started The Boring AI Runbook](https://chamsdel.online/blog/why-i-started-the-boring-ai-runbook/): Who the free newsletter is for, the four places AI rollouts in regulated companies get stuck, and why the useful parts are boring.
 - [The Boring AI Runbook](https://airunbook.substack.com): Free newsletter with plain-language runbooks on getting AI approved, adopted and measured.
 
 ## Apps and products
@@ -64,6 +65,7 @@ Contact: info@chamsdel.online. X: https://x.com/chams_builds. LinkedIn: https://
 - [IkigaiNiche turns one](https://chamsdel.online/blog/ikigainiche-turns-one-same-problem-four-people/): A year of commits on IkigaiNiche.
 - [The roller coaster of wanting to quit the day job](https://chamsdel.online/blog/the-roller-coaster-of-wanting-to-quit-the-day-job/): Why I keep the day job while building, and the three things that drive the urge to quit.
 - [Steady: a fasting app for the one hour that decides your fast](https://chamsdel.online/blog/steady-a-fasting-app-for-the-hard-hour/): Product story for Steady: a timer, one check-in at the hour that matters, no account.
+- [Steady: two paid subscriptions and the rule behind them](https://chamsdel.online/blog/steady-two-paid-subscriptions-and-the-rule-behind-them/): The rule behind Steady (a pain point in a tool you use every day is one other people share), why the app is anti-tracking, and building it in about a week with AI.
 - [Why I killed HardChoice](https://chamsdel.online/blog/why-i-killed-hardchoice/): Postmortem on shutting down a working product that did not fit the audience.
 
 ## Start here
