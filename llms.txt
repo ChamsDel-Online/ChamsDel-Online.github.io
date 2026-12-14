@@ -7,6 +7,7 @@ Contact: info@chamsdel.online. X: https://x.com/chams_builds. LinkedIn: https://
 ## AI advisory
 
 - [Fractional AI advisory](https://chamsdel.online/advisory/): Workforce AI rollout for regulated companies. Starts with a two-week AI Readiness Review, from $3,750, credited toward the 90-Day Pilot Rollout if booked within 60 days.
+- [AI Readiness Checklist](https://chamsdel.online/tools/ai-readiness-checklist/): Free 15-question AI readiness assessment for regulated companies. Score out of 15, a gap list in the order to fix it, and a first fix for each gap. Runs in the browser.
 - [AI Use Policy Starter](https://chamsdel.online/tools/ai-use-policy-starter/): Free tool that builds a one-page AI acceptable use policy in your browser, with a share link, print view and one-week rollout plan.
 - [Compliance Framework Finder](https://chamsdel.online/tools/compliance-framework-finder/): Free tool. Twelve questions map to the laws and frameworks that likely apply (GDPR, UK GDPR, HIPAA, CCPA, COPPA, FTC Safeguards Rule, PCI DSS, SOC 2, ISO/IEC 27001, NIST CSF 2.0, EU AI Act and more), with why, key obligations, first steps and official source links.
 - [How to roll out AI in a regulated company: Govern, Enable, Measure](https://chamsdel.online/blog/how-to-roll-out-ai-in-a-regulated-company/): The pillar guide. What each step produces (inventory, one-page policy, controls; pilot teams and one workflow; a one-page report), with a nine-question check for where to start.
@@ -36,7 +37,7 @@ Contact: info@chamsdel.online. X: https://x.com/chams_builds. LinkedIn: https://
 
 ## Free tools
 
-- [Free tools index](https://chamsdel.online/tools/): All sixteen free tools. Each runs in the browser and can copy, share or print its result.
+- [Free tools index](https://chamsdel.online/tools/): All seventeen free tools. Each runs in the browser and can copy, share or print its result.
 - [Side Project Time Budget Calculator](https://chamsdel.online/tools/time-budget-calculator/): Realistic weekly builder hours after skipped sessions, scope fit and a week by week plan.
 - [Micro SaaS Idea Scorecard](https://chamsdel.online/tools/saas-idea-scorecard/): Scores an idea on pain, willingness to pay, reach, energy and speed, with a validation plan.
 - [SaaS Spend and Pricing Calculator](https://chamsdel.online/tools/saas-pricing-calculator/): SaaS spend, cost per employee and seat savings, plus a starting price, customers needed at other prices and churn replacement.
