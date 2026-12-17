@@ -2297,3 +2297,13 @@ a.tool-mini:focus-visible strong {
 .site-shell.page.stack { grid-template-columns: minmax(0, 1fr); }
 .tool-card { overflow-wrap: break-word; }
 .tool-result table { display: block; max-width: 100%; overflow-x: auto; }
+
+/* Next-step box at the end of posts (Dec 2026): a helpful next step, not a pitch */
+.next-step { margin: 2.5rem 0 1.5rem; padding: clamp(1.25rem, 3vw, 2rem); background: var(--bg-surface); border: 1px solid var(--border-soft); border-left: 4px solid var(--accent-orange); border-radius: 24px; }
+.next-step .eyebrow { margin-bottom: 0.9rem; }
+.article-body .next-step-title, .next-step-title { font-family: var(--font-serif); font-weight: 600; font-size: clamp(1.2rem, 2.4vw, 1.45rem); line-height: 1.3; color: var(--text-primary); margin: 0 0 0.6rem; }
+.article-body .next-step p { margin: 0 0 0.6rem; }
+.next-step-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.1rem !important; }
+.next-step-actions .button, .next-step-actions .button-ghost { padding: 0.75rem 1.4rem; min-height: 48px; font-size: 0.98rem; text-align: center; }
+.article-body .next-step .next-step-note { font-size: 0.88rem; color: var(--text-tertiary); margin: 0.8rem 0 0; line-height: 1.5; }
+@media (max-width: 640px) { .next-step-actions .button, .next-step-actions .button-ghost { width: 100%; } }
