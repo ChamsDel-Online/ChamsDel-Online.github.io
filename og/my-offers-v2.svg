@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <style>
+      .bg      { fill: #F5EFE4; }
+      .pill    { fill: #9FE3A1; }
+      .label   { font-family: 'Inter', sans-serif; font-weight: 600; font-size: 16px; fill: #0F1419; }
+      .headline{ font-family: 'Fraunces', 'Lora', Georgia, serif; font-weight: 600; font-size: 58px; fill: #0F1419; letter-spacing: -1.2px; }
+      .sub     { font-family: 'Inter', sans-serif; font-weight: 400; font-size: 22px; fill: #3F4650; }
+      .byline  { font-family: 'Inter', sans-serif; font-weight: 500; font-size: 18px; fill: #3F4650; }
+      .bar     { fill: #FF704D; }
+      .stepname{ font-family: 'Fraunces', 'Lora', Georgia, serif; font-weight: 600; font-size: 30px; fill: #0F1419; }
+      .stepsub { font-family: 'Inter', sans-serif; font-weight: 500; font-size: 19px; fill: #0F1419; }
+      .num     { font-family: 'Fraunces', 'Lora', Georgia, serif; font-weight: 600; font-size: 64px; fill: rgba(15,20,25,0.18); }
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="630"/>
+
+  <g transform="translate(70,70)">
+    <rect class="pill" x="0" y="0" rx="999" ry="999" width="150" height="36"/>
+    <text class="label" x="16" y="23">For AI builders</text>
+  </g>
+
+  <text class="headline" x="70" y="215">Ship-Safe</text>
+  <text class="headline" x="70" y="285">for AI builders.</text>
+  <text class="sub" x="70" y="345">Three steps, in order.</text>
+  <text class="sub" x="70" y="378">Start free.</text>
+
+  <text class="byline" x="70" y="558">Chaminda. @chams_builds</text>
+  <rect class="bar" x="500" y="553" width="48" height="4" rx="2" ry="2"/>
+
+  <g transform="translate(600,0)">
+    <rect x="0" y="0" width="600" height="210" fill="#FF704D"/>
+    <text class="stepsub" x="44" y="62" fill="#0F1419">Step 1. Free</text>
+    <text class="stepname" x="44" y="112" font-size="40">Ship-Safe Kit</text>
+    <text class="stepsub" x="44" y="156">57-box checklist and agent skills</text>
+    <text class="num" x="520" y="170">1</text>
+
+    <rect x="0" y="210" width="600" height="210" fill="#F4D93B"/>
+    <text class="stepsub" x="44" y="272">Step 2. $39 one-time</text>
+    <text class="stepname" x="44" y="322" font-size="40">Ship-Safe Pro Pack</text>
+    <text class="stepsub" x="44" y="366">60 more boxes, 4 deeper modules</text>
+    <text class="num" x="520" y="380">2</text>
+
+    <rect x="0" y="420" width="600" height="210" fill="#D5C5F0"/>
+    <text class="stepsub" x="44" y="482">Step 3. $199, 2 slots a month</text>
+    <text class="stepname" x="44" y="532" font-size="40">Written Audit Review</text>
+    <text class="stepsub" x="44" y="576">Async "fix this first" memo</text>
+    <text class="num" x="520" y="590">3</text>
+  </g>
+</svg>
