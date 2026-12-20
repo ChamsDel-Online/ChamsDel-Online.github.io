@@ -2,6 +2,14 @@
   "version": 2,
   "routes": [
     {
+      "src": "/(.*)",
+      "headers": {
+        "X-Frame-Options": "DENY",
+        "Content-Security-Policy": "frame-ancestors 'none'"
+      },
+      "continue": true
+    },
+    {
       "src": "/products/soundaiadvisors/?",
       "status": 301,
       "headers": {
@@ -65,21 +73,6 @@
       "src": "/(.*)",
       "status": 404,
       "dest": "/404.html"
-    }
-  ],
-  "headers": [
-    {
-      "source": "/(.*)",
-      "headers": [
-        {
-          "key": "X-Frame-Options",
-          "value": "DENY"
-        },
-        {
-          "key": "Content-Security-Policy",
-          "value": "frame-ancestors 'none'"
-        }
-      ]
     }
   ]
 }
