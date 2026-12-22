@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-L6VPXH0LQK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag("js", new Date());
+    gtag("config", "G-L6VPXH0LQK");
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pre-Launch Security and Reliability Health Check for AI-Built Web Apps | ChamsDel Online</title>
+  <meta name="description" content="A practical pre-launch security and reliability checklist for web apps built with Cursor, Claude Code, Lovable, Bolt, Replit or v0: HTTPS, security headers, keys in the JavaScript bundle, SPF and DMARC, and what a passive check cannot see.">
+  <meta name="author" content="Chaminda">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#F5EFE4">
+  <link rel="canonical" href="https://chamsdel.online/blog/pre-launch-security-reliability-health-check-ai-built-web-apps/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ChamsDel Online">
+  <meta property="og:title" content="AI training for employees that people actually finish">
+  <meta property="og:description" content="A practical pre-launch checklist for AI-built web apps: HTTPS, security headers, keys in the JavaScript bundle, SPF and DMARC, and what a passive check cannot see.">
+  <meta property="og:url" content="https://chamsdel.online/blog/pre-launch-security-reliability-health-check-ai-built-web-apps/">
+  <meta property="og:image" content="https://chamsdel.online/og/blog-v2.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Chaminda. Building software in public at 43.">
+  <meta property="og:locale" content="en_US">
+  <meta property="article:author" content="Chaminda">
+  <meta property="article:published_time" content="2026-12-21">
+  <meta property="article:modified_time" content="2026-12-21">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@chams_builds">
+  <meta name="twitter:creator" content="@chams_builds">
+  <meta name="twitter:title" content="AI training for employees that people actually finish">
+  <meta name="twitter:description" content="A practical pre-launch checklist for AI-built web apps: HTTPS, security headers, keys in the JavaScript bundle, SPF and DMARC, and what a passive check cannot see.">
+  <meta name="twitter:image" content="https://chamsdel.online/og/blog-v2.png">
+  <meta name="twitter:image:alt" content="Chaminda. Building software in public at 43.">
+
+  <script type="application/ld+json" id="entity-jsonld">
+  {"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://chamsdel.online/#organization", "name": "ChamsDel Online", "legalName": "ChamsDel Online LLC", "url": "https://chamsdel.online", "logo": "https://chamsdel.online/apple-touch-icon.png", "email": "mailto:info@chamsdel.online", "founder": {"@id": "https://chamsdel.online/#person"}, "sameAs": ["https://x.com/chams_builds", "https://airunbook.substack.com"]}, {"@type": "Person", "@id": "https://chamsdel.online/#person", "name": "Chaminda", "url": "https://chamsdel.online", "description": "CISO and AI leader in a regulated fintech. 20 years of experience in systems engineering, automation, platform reliability, cybersecurity, AI and leadership. Ex-PayPal.", "email": "mailto:info@chamsdel.online", "sameAs": ["https://x.com/chams_builds", "https://www.linkedin.com/in/chamindadelpagodage", "https://airunbook.substack.com"], "knowsAbout": ["cybersecurity", "AI adoption", "AI governance", "fintech", "platform reliability", "software products", "build in public"], "worksFor": {"@id": "https://chamsdel.online/#organization"}}]}
+  </script>
+  <script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Pre-Launch Security and Reliability Health Check for AI-Built Web Apps", "description": "A practical pre-launch security and reliability checklist for web apps built with Cursor, Claude Code, Lovable, Bolt, Replit or v0: HTTPS, security headers, keys in the JavaScript bundle, SPF and DMARC, and what a passive check cannot see.", "author": {"@id": "https://chamsdel.online/#person"}, "publisher": {"@id": "https://chamsdel.online/#organization"}, "url": "https://chamsdel.online/blog/pre-launch-security-reliability-health-check-ai-built-web-apps/", "mainEntityOfPage": "https://chamsdel.online/blog/pre-launch-security-reliability-health-check-ai-built-web-apps/", "image": "https://chamsdel.online/og/blog-v2.png", "datePublished": "2026-12-21", "dateModified": "2026-12-21", "inLanguage": "en-US", "isPartOf": {"@type": "Blog", "@id": "https://chamsdel.online/blog/#blog", "name": "ChamsDel Online Build Log", "url": "https://chamsdel.online/blog/"}, "keywords": "vibe coded app security check, pre-launch security checklist, ai-built web app security, lovable app security check, leaked api keys in javascript bundle, security headers, spf dmarc", "mentions": {"@type": "SoftwareApplication", "name": "QuietFault", "url": "https://quietfault.dev/"}, "@id": "https://chamsdel.online/blog/pre-launch-security-reliability-health-check-ai-built-web-apps/#article"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://chamsdel.online/"}, {"@type": "ListItem", "position": 2, "name": "Build Log", "item": "https://chamsdel.online/blog/"}, {"@type": "ListItem", "position": 3, "name": "Pre-Launch Security and Reliability Health Check for AI-Built Web Apps", "item": "https://chamsdel.online/blog/pre-launch-security-reliability-health-check-ai-built-web-apps/"}]}]}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/track.js" defer></script>
+  <script type="application/ld+json" id="faq-jsonld">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What should I check before launching an AI-built web app?", "acceptedAnswer": {"@type": "Answer", "text": "Start with what any visitor can see from outside: HTTPS works and the certificate is valid, security headers are set, no secret keys sit in the JavaScript bundle, and your domain's SPF and DMARC records are right. Then check what the outside cannot show you, such as database access rules, webhook signature checks and API routes that need a login."}}, {"@type": "Question", "name": "How do I check if my app is leaking API keys?", "acceptedAnswer": {"@type": "Answer", "text": "Open your live site, open the browser developer tools, and search the downloaded JavaScript files for strings that look like secret keys, such as sk_live, service_role, or provider keys from OpenAI or Anthropic. Public keys meant for the browser are fine. Anything that can act as your server should never be in that bundle."}}, {"@type": "Question", "name": "Which security headers should a web app have?", "acceptedAnswer": {"@type": "Answer", "text": "At minimum, check Strict-Transport-Security so browsers stay on HTTPS, a Content-Security-Policy to limit what the page can load, and X-Frame-Options or a frame-ancestors directive so other sites cannot frame your app. X-Content-Type-Options and Referrer-Policy are worth setting too."}}, {"@type": "Question", "name": "Is a passive URL health check the same as a penetration test?", "acceptedAnswer": {"@type": "Answer", "text": "No. A passive check reads only what a live URL exposes publicly: HTTPS, response headers, client-side JavaScript and public DNS records. A penetration test actively tries to break in, often with login access, and needs explicit authorization. A passive check is a useful first look, not a substitute for a real test."}}]}
+  </script>
+  <script src="/assets/nav.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/" aria-label="Chaminda home"><span>Chaminda</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="/apps/">Apps</a>
+        <a href="/products/">Builds</a>
+        <a href="/tools/">Tools</a>
+        <a href="/blog/">Blog</a>
+        <a href="/#story">Story</a>
+        <a href="/first-dollar/">Sprint</a>
+        <a href="/advisory/">AI Advisory</a>
+        <a class="button" href="https://x.com/chams_builds" target="_blank" rel="noopener noreferrer">Follow @chams_builds</a>
+      </nav>
+    </div>
+  </header>
+
+    <main class="site-shell page">
+    <article class="card article-body">
+      <div class="eyebrow">Build log</div>
+      <h1 class="article-title">Pre-Launch Security and Reliability Health Check for AI-Built Web Apps.</h1>
+      <div class="article-meta"><span>By <a class="text-link" href="/#story" rel="author">Chaminda</a></span><span>December 21, 2026</span><span>Ship safe</span></div>
+
+      <p>Before you launch a web app you built with Cursor, Claude Code, Lovable, Bolt, Replit or v0, check four things any visitor can see from the outside: HTTPS works and the certificate is valid, the security headers are set, no secret keys sit in the JavaScript your visitors download, and your domain's email records (SPF and DMARC) are right. Then check the things the outside cannot show you, such as database access rules and webhook checks. AI tools are very good at making an app work. They are not always good at telling you what it quietly exposes.</p>
+      <p>I spend my day job as a security leader in a regulated fintech, and my evenings building indie apps, so I kept seeing the same gap: the app runs, the demo looks great, and nobody looked at what the live URL gives away. This is the checklist I would run before sharing a link. It takes about 20 minutes by hand, or about 30 seconds with a passive check.</p>
+
+      <h2>Why do AI-built apps miss these checks?</h2>
+      <p>Because none of them stop the app from working. A missing header does not break a page. A secret key in the bundle still lets the feature run. A missing DMARC record does not stop you from sending a test email. The problems show up later, as a leaked key, a receipt in spam, or a browser warning, and by then customers are the ones who find them.</p>
+      <p>When AI writes the code quickly, the boring checks are the ones that get skipped. That is also why I keep saying that <a class="text-link" href="/blog/ai-made-the-code-fast-demand-is-the-slow-part/">auth, payments and anything that deletes data are worth reading yourself before it ships</a>.</p>
+
+      <h2>1. HTTPS and the certificate</h2>
+      <ul>
+        <li>Does <code>http://</code> redirect to <code>https://</code> on your domain?</li>
+        <li>Does <code>www</code> redirect to your main domain (or the other way round), so you do not have two versions of the site?</li>
+        <li>Is the certificate valid, issued for your exact domain, and not close to expiring?</li>
+        <li>Does the page load anything over plain <code>http://</code>, such as an image or script? Browsers warn about mixed content.</li>
+      </ul>
+      <p>Most hosts, including Vercel, issue certificates for you. The usual gap is a custom domain or a <code>www</code> subdomain that was pointed at the host but never attached to the project, so it serves a certificate for a different name.</p>
+
+      <h2>2. HTTP security headers</h2>
+      <p>Security headers are short instructions your server sends with every response. They cost nothing and most AI-built apps ship without them. Check these:</p>
+      <ul>
+        <li><strong>Strict-Transport-Security (HSTS):</strong> tells browsers to always use HTTPS for your domain.</li>
+        <li><strong>Content-Security-Policy (CSP):</strong> limits which scripts, styles and connections the page can use. Start with a simple policy and tighten it.</li>
+        <li><strong>X-Frame-Options or CSP <code>frame-ancestors</code>:</strong> stops other sites from putting your app in a hidden frame.</li>
+        <li><strong>X-Content-Type-Options: nosniff:</strong> stops browsers from guessing a file type.</li>
+        <li><strong>Referrer-Policy:</strong> limits how much of your URL is sent to other sites.</li>
+      </ul>
+      <p>To see yours, open the browser developer tools, go to the Network tab, reload the page and click the first request. Or run <code>curl -I https://yourapp.com</code> in a terminal. If you want your AI coding tool to add them, give it the exact list and ask it to check the deployed URL afterwards, not just the config file.</p>
+
+      <h2>3. Secret keys in the JavaScript bundle</h2>
+      <p>Anything in your client-side JavaScript is public. Visitors download it, and anyone can read it. Public keys meant for the browser, such as a Stripe publishable key or a Supabase anon key, are fine there. Secret keys are not: a Stripe secret key, a Supabase service-role key, or an OpenAI or Anthropic key can act as your server, and on a paid API that can mean someone else's usage on your bill.</p>
+      <ul>
+        <li>Search the built files, not just your source, for <code>sk_live</code>, <code>sk-</code>, <code>service_role</code> and similar strings.</li>
+        <li>Check which environment variables your framework exposes to the browser. Names that start with <code>NEXT_PUBLIC_</code> or <code>VITE_</code> end up in the bundle.</li>
+        <li>If a secret was ever shipped, rotate it. Removing it from the code does not make the old value safe.</li>
+        <li>Move calls that need a secret to a server route or serverless function.</li>
+      </ul>
+      <p>Keys are only one kind of exposure. If an agent or integration in your app holds a key, the same thinking applies to how wide that key is: <a class="text-link" href="/blog/ai-data-leakage-how-customer-data-ends-up-in-ai-tools/">an agent with a key that is too wide</a> can reach everything that key can reach.</p>
+
+      <h2>4. Email authentication: SPF and DMARC</h2>
+      <p>If your app sends login links, magic links, receipts or notifications from your own domain, mailbox providers check DNS records to decide whether to trust them.</p>
+      <ul>
+        <li><strong>SPF</strong> lists the services allowed to send mail for your domain. There should be one SPF record, and it should include every service you send through.</li>
+        <li><strong>DMARC</strong> tells receivers what to do when a message fails the checks, and where to send reports. Even <code>p=none</code> with a reporting address is better than no record.</li>
+        <li><strong>DKIM</strong> signs your mail. Your email provider gives you the records to add.</li>
+      </ul>
+      <p>You can look at yours with <code>dig TXT yourapp.com</code> and <code>dig TXT _dmarc.yourapp.com</code>. A missing record is a common reason login links and receipts land in spam, and users rarely tell you.</p>
+
+      <h2>What a passive check cannot see</h2>
+      <p>Everything above is visible from outside, without logging in. That makes it a good first look, but it is not the whole picture, and it is not a penetration test. These need access to your code, your dashboard, or proof that you own the app:</p>
+      <ul>
+        <li>Database access rules, such as Supabase tables anyone can read with the public anon key.</li>
+        <li>Stripe or other webhooks that skip signature checks.</li>
+        <li>API routes that do not check who is logged in.</li>
+        <li>Exposed <code>.env</code>, <code>.git</code> or backup files, and secrets committed to the repository.</li>
+        <li>What an AI agent in your app is allowed to do. That is a permissions question, covered in <a class="text-link" href="/blog/ai-agent-governance-five-permission-checks/">five permission checks before an agent touches production</a>.</li>
+      </ul>
+
+      <h2>A 20-minute pre-launch checklist</h2>
+      <ol class="tool-list">
+        <li>Does http redirect to https, and does www redirect to your main domain?</li>
+        <li>Is the certificate valid for your domain and not close to expiring?</li>
+        <li>Are HSTS, CSP, X-Frame-Options (or frame-ancestors), nosniff and Referrer-Policy set on the live URL?</li>
+        <li>Did you search the deployed JavaScript for secret keys, and rotate any that were ever exposed?</li>
+        <li>Are SPF and DMARC records present and correct for the domain you send mail from?</li>
+        <li>Do database rules, webhooks and API routes check access on the server?</li>
+        <li>Is there a signup or checkout check that tells you when it breaks?</li>
+      </ol>
+
+      <h2>Doing the outside checks in one step</h2>
+      <p>I built <a class="text-link" href="https://quietfault.dev/" target="_blank" rel="noopener noreferrer">QuietFault</a> to run the outside part of this list for me. You paste a live URL, and in about 30 seconds it does a free, read-only check of HTTPS, security headers, exposed keys in the client-side JavaScript, and SPF and DMARC. It groups what it finds into Fix Now, Fix Soon and Good to Tighten, and gives you a copy-paste fix prompt for Cursor or Claude Code. It does not log in, and it does not scan your repository. You can see <a class="text-link" href="https://quietfault.dev/sample" target="_blank" rel="noopener noreferrer">a sample report</a> for a fictional app before you try your own URL.</p>
+
+      <aside class="next-step" data-cta="next-step" aria-label="Next step">
+        <span class="eyebrow yellow">Next step</span>
+        <p class="next-step-title">Check your live URL before you share the link.</p>
+        <p>Run the free QuietFault check on your deployed app to see what the outside world can see: HTTPS, security headers, leaked client-side keys, and SPF and DMARC. If you want the deeper checklist to work through yourself, the free Ship-Safe Kit covers secrets and API keys, spend caps, agent guardrails, restores, rollback and pre-launch checks, with paste-ready AI audit prompts.</p>
+        <p class="next-step-actions"><a class="button" href="https://quietfault.dev/" target="_blank" rel="noopener noreferrer">Run the free QuietFault check</a> <a class="button-ghost" href="/my-offers/">See the Ship-Safe offers</a></p>
+        <p class="next-step-note">QuietFault's free check needs no signup. On <a class="text-link" href="/my-offers/">my offers page</a>: the Free Ship-Safe Kit, the $39 Ship-Safe Pro Pack, and the $199 Written Audit Review.</p>
+      </aside>
+
+      <h2>One thing to do tomorrow</h2>
+      <p>Open your live app URL in a private window and run <code>curl -I</code> on it. Write down which security headers are missing, then search the downloaded JavaScript for one secret-looking string. Fix whatever you find before you post the link anywhere.</p>
+
+      <h2 id="faq">Pre-launch security checks: common questions</h2>
+      <h3>What should I check before launching an AI-built web app?</h3>
+      <p>Start with what any visitor can see from outside: HTTPS works and the certificate is valid, security headers are set, no secret keys sit in the JavaScript bundle, and your domain's SPF and DMARC records are right. Then check what the outside cannot show you, such as database access rules, webhook signature checks and API routes that need a login.</p>
+      <h3>How do I check if my app is leaking API keys?</h3>
+      <p>Open your live site, open the browser developer tools, and search the downloaded JavaScript files for strings that look like secret keys, such as sk_live, service_role, or provider keys from OpenAI or Anthropic. Public keys meant for the browser are fine. Anything that can act as your server should never be in that bundle.</p>
+      <h3>Which security headers should a web app have?</h3>
+      <p>At minimum, check Strict-Transport-Security so browsers stay on HTTPS, a Content-Security-Policy to limit what the page can load, and X-Frame-Options or a frame-ancestors directive so other sites cannot frame your app. X-Content-Type-Options and Referrer-Policy are worth setting too.</p>
+      <h3>Is a passive URL health check the same as a penetration test?</h3>
+      <p>No. A passive check reads only what a live URL exposes publicly: HTTPS, response headers, client-side JavaScript and public DNS records. A penetration test actively tries to break in, often with login access, and needs explicit authorization. A passive check is a useful first look, not a substitute for a real test.</p>
+
+      <div class="newsletter-panel article-newsletter" data-cta="newsletter">
+        <div class="newsletter-copy">
+          <span class="eyebrow green">Newsletter</span>
+          <h2 class="section-title">The Boring AI Runbook</h2>
+          <p class="section-copy">Not ready for a call? Plain-language runbooks on getting AI approved, adopted and measured in a regulated company. Free.</p>
+        </div>
+        <div class="newsletter-form">
+          <div class="newsletter-embed">
+            <iframe src="https://airunbook.substack.com/embed" title="Subscribe to The Boring AI Runbook" width="100%" height="320" style="border:0; background:white;" frameborder="0" scrolling="no" loading="lazy"></iframe>
+          </div>
+          <p class="newsletter-fallback"><a class="text-link" href="https://airunbook.substack.com" target="_blank" rel="noopener noreferrer">Or read it on Substack</a></p>
+        </div>
+      </div>
+      <p><strong>More for builders shipping AI apps:</strong> <a class="text-link" href="/blog/ai-made-the-code-fast-demand-is-the-slow-part/">AI made the code fast. Demand is the slow part</a> &middot; <a class="text-link" href="/blog/ai-agent-governance-five-permission-checks/">AI agent governance: five permission checks</a> &middot; <a class="text-link" href="/blog/ai-data-leakage-how-customer-data-ends-up-in-ai-tools/">AI data leakage: how customer data ends up in AI tools</a></p>
+    </article>
+  
+</main>
+
+  <footer class="footer">
+    <div class="footer-row">
+      <div class="footer-copy">ChamsDel Online LLC. Built by Chaminda.</div>
+      <div class="footer-links">
+        <a class="text-link" href="/privacy.html">Privacy</a>
+        <a class="text-link" href="/terms.html">Terms</a>
+        <a class="text-link" href="https://x.com/chams_builds" target="_blank" rel="noopener noreferrer">X</a>
+        <a class="text-link" href="https://www.linkedin.com/in/chamindadelpagodage/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
