@@ -32,7 +32,7 @@ Contact: info@chamsdel.online. X: https://x.com/chams_builds. LinkedIn: https://
 
 - [Mobile apps](https://chamsdel.online/apps/): Steady, Own Island, KeptCue, 30 Plants and While, each with a store link.
 - [All products](https://chamsdel.online/products/): Every build, with status.
-- [QuietFault](https://chamsdel.online/products/quietfault/): Free, read-only health check for AI-built web apps. Checks a live URL for HTTPS, security headers, leaked client-side keys, Supabase tables listed in the public API schema, and SPF/DMARC, with fix prompts for Cursor or Claude Code. App: https://quietfault.dev/
+- [QuietFault](https://chamsdel.online/products/quietfault/): Free, read-only health check for AI-built web apps. Checks a live URL for HTTPS, security headers, leaked client-side keys, Supabase tables listed in the public API schema, and SPF/DMARC, with fix prompts for Cursor or Claude Code. The free check is $0; the Full Health Check Report is $9 one-time and opens on-page in about 30 seconds (Print/Save PDF, .zip AI Fix Prompt Bundle for Cursor, Claude Code, or Codex, Markdown download; email within 24 hours only as a fallback if a firewall blocks automated checks), and the Weekly Drift Monitor is $19/mo for up to 3 apps. App: https://quietfault.dev/
 - [Steady](https://chamsdel.online/products/steady/): Intermittent fasting app for iPhone and Android that gets you through the hard hour. No account.
 - [KeptCue](https://chamsdel.online/products/keptcue/): Home maintenance tracker for first-year homeowners, on the App Store for iPhone.
 - [Own Island](https://chamsdel.online/products/own-island/): iPhone app with real, cited teachings of the Buddha matched to how you feel.
