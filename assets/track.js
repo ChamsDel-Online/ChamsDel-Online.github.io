@@ -31,6 +31,8 @@
       send("email_click", { link_location: loc });
     } else if (href.indexOf("gumroad.com/l/ship-safe") !== -1) {
       send("ship_safe_kit_click", { link_location: loc });
+    } else if (href.indexOf("quietfault.dev") !== -1) {
+      send("quietfault_click", { link_location: loc });
     } else if (href.indexOf("replywisely.com") !== -1) {
       send("replywisely_click", { link_location: loc });
     } else if (a.getAttribute("data-track") === "app") {
