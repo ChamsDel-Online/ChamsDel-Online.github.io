@@ -2008,6 +2008,13 @@ a.tool-mini:focus-visible strong {
   max-width: 46ch;
 }
 
+.apps-builder-tools {
+  color: var(--text-secondary);
+  font-size: 0.98rem;
+  line-height: 1.6;
+  margin: 1rem 0 0;
+}
+
 .apps-grid {
   display: grid;
   grid-template-columns: 1fr;
