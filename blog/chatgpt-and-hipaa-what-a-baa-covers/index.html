@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-L6VPXH0LQK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag("js", new Date());
+    gtag("config", "G-L6VPXH0LQK");
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChatGPT and HIPAA: what a BAA covers | ChamsDel Online</title>
+  <meta name="description" content="Is ChatGPT HIPAA compliant? Which OpenAI products can be used with PHI under a signed BAA, what the BAA leaves out, and a short checklist to run tomorrow.">
+  <meta name="author" content="Chaminda">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#F5EFE4">
+  <link rel="canonical" href="https://chamsdel.online/blog/chatgpt-and-hipaa-what-a-baa-covers/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ChamsDel Online">
+  <meta property="og:title" content="ChatGPT and HIPAA: what a BAA covers, and what it does not">
+  <meta property="og:description" content="Is ChatGPT HIPAA compliant? Which OpenAI products can be used with PHI under a signed BAA, what the BAA leaves out, and a short checklist to run tomorrow.">
+  <meta property="og:url" content="https://chamsdel.online/blog/chatgpt-and-hipaa-what-a-baa-covers/">
+  <meta property="og:image" content="https://chamsdel.online/og/blog-v2.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Chaminda. Building software in public at 43.">
+  <meta property="og:locale" content="en_US">
+  <meta property="article:author" content="Chaminda">
+  <meta property="article:published_time" content="2026-12-28">
+  <meta property="article:modified_time" content="2026-12-28">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@chams_builds">
+  <meta name="twitter:creator" content="@chams_builds">
+  <meta name="twitter:title" content="ChatGPT and HIPAA: what a BAA covers, and what it does not">
+  <meta name="twitter:description" content="Is ChatGPT HIPAA compliant? Which OpenAI products can be used with PHI under a signed BAA, what the BAA leaves out, and a short checklist to run tomorrow.">
+  <meta name="twitter:image" content="https://chamsdel.online/og/blog-v2.png">
+  <meta name="twitter:image:alt" content="Chaminda. Building software in public at 43.">
+
+  <script type="application/ld+json" id="entity-jsonld">
+  {"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://chamsdel.online/#organization", "name": "ChamsDel Online", "legalName": "ChamsDel Online LLC", "url": "https://chamsdel.online", "logo": "https://chamsdel.online/apple-touch-icon.png", "email": "mailto:info@chamsdel.online", "founder": {"@id": "https://chamsdel.online/#person"}, "sameAs": ["https://x.com/chams_builds", "https://airunbook.substack.com"]}, {"@type": "Person", "@id": "https://chamsdel.online/#person", "name": "Chaminda", "url": "https://chamsdel.online", "description": "CISO and AI leader in a regulated fintech. 20 years of experience in systems engineering, automation, platform reliability, cybersecurity, AI and leadership. Ex-PayPal.", "email": "mailto:info@chamsdel.online", "sameAs": ["https://x.com/chams_builds", "https://www.linkedin.com/in/chamindadelpagodage", "https://airunbook.substack.com"], "knowsAbout": ["cybersecurity", "AI adoption", "AI governance", "fintech", "platform reliability", "software products", "build in public"], "worksFor": {"@id": "https://chamsdel.online/#organization"}}]}
+  </script>
+  <script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "ChatGPT and HIPAA: what a BAA covers, and what it does not", "description": "Is ChatGPT HIPAA compliant? Which OpenAI products can be used with PHI under a signed BAA, what the BAA leaves out, and a short checklist to run tomorrow.", "author": {"@id": "https://chamsdel.online/#person"}, "publisher": {"@id": "https://chamsdel.online/#organization"}, "url": "https://chamsdel.online/blog/chatgpt-and-hipaa-what-a-baa-covers/", "mainEntityOfPage": "https://chamsdel.online/blog/chatgpt-and-hipaa-what-a-baa-covers/", "image": "https://chamsdel.online/og/blog-v2.png", "datePublished": "2026-12-28", "dateModified": "2026-12-28", "inLanguage": "en-US", "isPartOf": {"@type": "Blog", "@id": "https://chamsdel.online/blog/#blog", "name": "ChamsDel Online Build Log", "url": "https://chamsdel.online/blog/"}, "keywords": "hipaa chatgpt, is chatgpt hipaa compliant, hipaa ai, chatgpt baa, openai baa, phi, ai governance", "citation": ["https://help.openai.com/en/articles/20001069-hipaa-eligible-products-and-functionality", "https://cdn.openai.com/osa/baa-hipaa-guide.pdf"], "@id": "https://chamsdel.online/blog/chatgpt-and-hipaa-what-a-baa-covers/#article"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://chamsdel.online/"}, {"@type": "ListItem", "position": 2, "name": "Build Log", "item": "https://chamsdel.online/blog/"}, {"@type": "ListItem", "position": 3, "name": "ChatGPT and HIPAA: what a BAA covers, and what it does not", "item": "https://chamsdel.online/blog/chatgpt-and-hipaa-what-a-baa-covers/"}]}]}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/track.js" defer></script>
+  <script type="application/ld+json" id="faq-jsonld">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is ChatGPT HIPAA compliant?", "acceptedAnswer": {"@type": "Answer", "text": "Not by default. OpenAI offers a Business Associate Agreement (BAA) for specific products, and its HIPAA guide says you may not use its services with protected health information without one. Even with a BAA, compliance depends on how you configure and use the product."}}, {"@type": "Question", "name": "Can I use ChatGPT Free, Plus, Pro or Business with PHI?", "acceptedAnswer": {"@type": "Answer", "text": "No. OpenAI's HIPAA guide says the consumer services (such as Free, Plus and Pro) and ChatGPT Business are not Eligible Services, so PHI may not be entered into them."}}, {"@type": "Question", "name": "Which OpenAI products are available with a BAA?", "acceptedAnswer": {"@type": "Answer", "text": "OpenAI lists ChatGPT for Healthcare, ChatGPT for Enterprise with Regulated Workspace, ChatGPT FedRAMP, ChatGPT for Clinicians, the API with Modified Retention, and API FedRAMP with Modified Retention. Check which of these your own signed BAA names."}}, {"@type": "Question", "name": "Does a BAA cover every ChatGPT feature?", "acceptedAnswer": {"@type": "Answer", "text": "No. OpenAI lists functionality that is not covered even inside an eligible workspace, including improved memory, event-triggered scheduled tasks, and internet access in Canvas and code blocks. These are disabled by default, and admins can enable them only for uses that do not involve PHI."}}, {"@type": "Question", "name": "Can I use the OpenAI API with PHI?", "acceptedAnswer": {"@type": "Answer", "text": "Only if your BAA expressly includes the API services and your account is provisioned for Modified Retention. OpenAI's guide says it must show as activated for the Org ID and Project you use to send PHI."}}]}
+  </script>
+  <script src="/assets/nav.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/" aria-label="Chaminda home"><span>Chaminda</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="/apps/">Apps</a>
+        <a href="/products/">Builds</a>
+        <a href="/tools/">Tools</a>
+        <a href="/blog/">Blog</a>
+        <a href="/#story">Story</a>
+        <a href="/first-dollar/">Sprint</a>
+        <a href="/advisory/">AI Advisory</a>
+        <a class="button" href="https://x.com/chams_builds" target="_blank" rel="noopener noreferrer">Follow @chams_builds</a>
+      </nav>
+    </div>
+  </header>
+
+    <main class="site-shell page">
+    <article class="card article-body">
+      <div class="eyebrow pink">Advisory</div>
+      <h1 class="article-title">ChatGPT and HIPAA: what a BAA covers, and what it does not.</h1>
+      <div class="article-meta"><span>By <a class="text-link" href="/#story" rel="author">Chaminda</a></span><span>December 28, 2026</span><span>Advisory</span></div>
+
+      <p>Is ChatGPT HIPAA compliant? Not by default: OpenAI's own guide says that without a signed Business Associate Agreement (BAA) you may not use its services with protected health information (PHI), and Free, Plus, Pro and Business accounts are not eligible. OpenAI does offer a BAA for specific products, including ChatGPT for Healthcare and ChatGPT for Enterprise with Regulated Workspace. Even then, the BAA covers only part of what the product can do, and the configuration, access and monitoring stay with you.</p>
+      <p>This post is for the person who has to answer the HIPAA ChatGPT question inside a company: which plans qualify, what the BAA leaves out, what remains your job, and how to check what people are using today. It draws on two OpenAI documents: the help page on <a class="text-link" href="https://help.openai.com/en/articles/20001069-hipaa-eligible-products-and-functionality" target="_blank" rel="noopener noreferrer">HIPAA eligible products and functionality</a> and the <a class="text-link" href="https://cdn.openai.com/osa/baa-hipaa-guide.pdf" target="_blank" rel="noopener noreferrer">HIPAA Implementation and Configuration Guide</a> posted July 9, 2026, which is part of the BAA. This post reflects both as of December 28, 2026. OpenAI says it may update them, so check the current versions before you decide anything.</p>
+      <p><strong>This is practical guidance, not legal advice.</strong></p>
+
+      <h2>Is ChatGPT HIPAA compliant on every plan?</h2>
+      <p>No. The plan decides whether PHI is allowed at all, so start there.</p>
+      <h3>Products OpenAI offers with a BAA</h3>
+      <ul>
+        <li>ChatGPT for Healthcare</li>
+        <li>ChatGPT for Enterprise with Regulated Workspace</li>
+        <li>ChatGPT FedRAMP</li>
+        <li>ChatGPT for Clinicians</li>
+        <li>API with Modified Retention</li>
+        <li>API FedRAMP with Modified Retention</li>
+      </ul>
+      <h3>Plans that are not eligible</h3>
+      <ul>
+        <li>ChatGPT services for consumers, such as Free, Plus and Pro</li>
+        <li>ChatGPT Business</li>
+      </ul>
+      <p>Two details are easy to miss. Paying for an account does not make it eligible: Plus, Pro and Business are all outside the list. And "we have Enterprise" is not a full answer either, because the product OpenAI lists is Enterprise with Regulated Workspace.</p>
+      <p>Being on the list is also only the first half. The guide is direct about the second: "If you do not have a BAA with OpenAI, you may not use the Services with Protected Health Information." You need the eligible product and a BAA that names it.</p>
+
+      <h2>What does a ChatGPT BAA cover, and what does it leave out?</h2>
+      <p>OpenAI's help page lists the functionality covered when it is used from an eligible workspace and enabled for the member's role. It also lists functionality that is not covered, where PHI should not be entered. The second list is the one I would put in front of your admins:</p>
+      <ul>
+        <li><strong>Improved memory,</strong> which can use context from a member's past chats.</li>
+        <li><strong>Event-triggered scheduled tasks,</strong> which respond to activity in connected apps.</li>
+        <li><strong>Browser use and network access for Work in the cloud.</strong></li>
+        <li><strong>Internet access in Canvas and code blocks.</strong></li>
+        <li><strong>Sharing workspace agents with agent-owned connections.</strong></li>
+      </ul>
+      <p>These are disabled by default. Admins can enable them, but only for uses that do not involve PHI. So a setting switched on for one harmless project can put an uncovered feature in front of someone who works with patient data. If you turn one on, limit it to the roles that need it and tell those people plainly that PHI stays out.</p>
+      <p>Three more limits to know:</p>
+      <ul>
+        <li><strong>Early access features</strong> do not support HIPAA compliance and should not be used with PHI.</li>
+        <li><strong>A feature that is not on either list</strong> is not automatically covered. The help page says recently added functionality may not be listed yet.</li>
+        <li><strong>Available does not mean covered.</strong> A feature's availability does not by itself determine whether a particular use, or a connected third-party service, falls under your BAA. Review each connected app as its own vendor.</li>
+      </ul>
+      <p>If the help page, the guide and your signed agreement do not seem to agree on a feature, I would keep PHI out of it until OpenAI confirms the answer in writing.</p>
+
+      <h3>What about the OpenAI API?</h3>
+      <p>The API needs its own check. Your BAA must expressly include the API services, and the account must be provisioned for Modified Retention. The guide says it must show as activated for the Org ID and Project you use, and that each Org ID is activated separately. A BAA that covers ChatGPT does not, on its own, cover a script that calls the API with a key from another project.</p>
+
+      <h2>What stays your responsibility after the BAA is signed?</h2>
+      <p>Most of the daily work. The guide says that following it does not ensure compliance, and that you are responsible for evaluating your own use. Here is how I would group what it leaves with you.</p>
+      <h3>Access</h3>
+      <ul>
+        <li>Configure single sign-on (SSO) and manage who has access.</li>
+        <li>Before inviting someone, confirm they are part of your organization and authorized to access PHI.</li>
+        <li>Enable sharing with workspace members only if every member is authorized to access any PHI that could be shared.</li>
+        <li>Do not create accounts directly for patients or plan members.</li>
+      </ul>
+      <h3>Devices</h3>
+      <ul>
+        <li>Secure the devices people use, including mobile device management. OpenAI may store some data locally on a device, such as message edits in progress.</li>
+        <li>If you require PHI to be encrypted at rest, encrypt every device that runs the app or a browser session.</li>
+      </ul>
+      <h3>Monitoring and records</h3>
+      <ul>
+        <li>Put your own tools and process in place to monitor how people use the service.</li>
+        <li>Plan backup, recovery and emergency access for PHI yourself.</li>
+        <li>Do not use the service to maintain PHI as part of a designated record set. In practice, I would keep the official record in the system built for it.</li>
+      </ul>
+      <h3>Places PHI must never go</h3>
+      <ul>
+        <li>Support requests to OpenAI, including screenshots and attachments.</li>
+        <li>User profile data, such as names and email addresses.</li>
+        <li>The workspace name or image.</li>
+      </ul>
+      <p>The support request rule is the one I would repeat most. Imagine someone hits an error, takes a screenshot and sends it, and the screenshot has a patient's details in it. Put that example in your training. For the other ways sensitive data gets out, see <a class="text-link" href="/blog/ai-data-leakage-how-customer-data-ends-up-in-ai-tools/">AI data leakage: how customer data ends up in AI tools</a>.</p>
+
+      <h2>How do you check what your staff actually use?</h2>
+      <p>A signed BAA protects nothing if people are pasting into a personal account. The agreement applies to the eligible workspace, not to the Free account open in another tab. So before you debate features, find out which accounts exist.</p>
+      <p>Here is how I would start:</p>
+      <ul>
+        <li><strong>Ask first.</strong> A short, no-blame question to each team: which AI tools do you use, on which account, and for what?</li>
+        <li><strong>Check the sign-in records you already have</strong> for ChatGPT and other AI tools.</li>
+        <li><strong>Check expenses</strong> for individual subscriptions.</li>
+        <li><strong>Ask developers about API keys,</strong> including which organization and project each key belongs to.</li>
+      </ul>
+      <p>If you find PHI-related work on an account that is not eligible, stop that use, give the person an approved route, and bring in your privacy or legal lead to decide what happens next. <a class="text-link" href="/blog/how-to-find-shadow-ai-without-banning-chatgpt/">How to find shadow AI without banning ChatGPT</a> covers the wider method.</p>
+
+      <h2>A HIPAA AI checklist you can start tomorrow</h2>
+      <p>These are practical steps, in the order I would do them. The first two tell you whether you have an urgent problem.</p>
+      <ol>
+        <li><strong>List every ChatGPT and OpenAI account in use, with its plan.</strong> Include personal accounts used for work and API keys. Put one owner next to each.</li>
+        <li><strong>Find the signed BAA and read which products it names.</strong> If you cannot find one, treat the answer as no BAA and keep PHI out until that changes.</li>
+        <li><strong>Check which workspace features your admins have enabled.</strong> Compare them with OpenAI's current "not covered" list, and record who has each one and why.</li>
+        <li><strong>Check SSO, sharing and device rules.</strong> Confirm who can join the workspace, who can see shared chats and projects, and whether the devices are managed and encrypted.</li>
+        <li><strong>If you use the API, confirm Modified Retention</strong> for each Org ID and Project that handles PHI.</li>
+        <li><strong>Write the rule into your AI use policy.</strong> One line works: "PHI goes only into the approved workspace, never into a personal account, a support ticket or a feature on the not covered list." <a class="text-link" href="/blog/one-page-ai-acceptable-use-policy-for-regulated-companies/">The one-page AI acceptable use policy</a> shows where it fits.</li>
+      </ol>
+      <p>Keep the results with a date on them. The same list answers many of the questions in <a class="text-link" href="/blog/soc-2-and-ai-what-auditors-ask/">SOC 2 and AI: what auditors ask</a>, and it is the starting point for the wider plan in <a class="text-link" href="/blog/how-to-roll-out-ai-in-a-regulated-company/">how to roll out AI in a regulated company</a>.</p>
+
+      <h2>One thing to do tomorrow</h2>
+      <p>If you only have ten minutes, do step two. Find the BAA, open it, and write down the exact products it names. Then compare that with the account your team opens every morning. If the two do not match, you know what to fix first.</p>
+
+      <p class="copy">CISO and AI leader in a regulated fintech. 20 years of experience in systems engineering, automation, platform reliability, cybersecurity, AI and leadership. Ex-PayPal. If you want to know where your AI controls stand before an auditor asks, the two-week AI Readiness Review (from $3,750) starts with an inventory of the AI in use and ends with a risk review and gap list, a draft AI use policy and a 90-day plan. The fee is credited toward the 90-Day Pilot Rollout if you book within 60 days. <a class="text-link" href="/advisory/">See how the advisory works</a>. To start on your own, the free <a class="text-link" href="/tools/ai-use-policy-starter/">AI Use Policy Starter</a> builds a one-page draft in your browser, the <a class="text-link" href="/tools/ai-readiness-checklist/">AI Readiness Checklist</a> scores your gaps in the order to fix them, and <a class="text-link" href="https://airunbook.substack.com" target="_blank" rel="noopener noreferrer">The Boring AI Runbook</a> is the free newsletter if you would rather read first.</p>
+
+      <h2 id="faq">ChatGPT and HIPAA: common questions</h2>
+      <h3>Is ChatGPT HIPAA compliant?</h3>
+      <p>Not by default. OpenAI offers a Business Associate Agreement (BAA) for specific products, and its HIPAA guide says you may not use its services with protected health information without one. Even with a BAA, compliance depends on how you configure and use the product.</p>
+      <h3>Can I use ChatGPT Free, Plus, Pro or Business with PHI?</h3>
+      <p>No. OpenAI's HIPAA guide says the consumer services (such as Free, Plus and Pro) and ChatGPT Business are not Eligible Services, so PHI may not be entered into them.</p>
+      <h3>Which OpenAI products are available with a BAA?</h3>
+      <p>OpenAI lists ChatGPT for Healthcare, ChatGPT for Enterprise with Regulated Workspace, ChatGPT FedRAMP, ChatGPT for Clinicians, the API with Modified Retention, and API FedRAMP with Modified Retention. Check which of these your own signed BAA names.</p>
+      <h3>Does a BAA cover every ChatGPT feature?</h3>
+      <p>No. OpenAI lists functionality that is not covered even inside an eligible workspace, including improved memory, event-triggered scheduled tasks, and internet access in Canvas and code blocks. These are disabled by default, and admins can enable them only for uses that do not involve PHI.</p>
+      <h3>Can I use the OpenAI API with PHI?</h3>
+      <p>Only if your BAA expressly includes the API services and your account is provisioned for Modified Retention. OpenAI's guide says it must show as activated for the Org ID and Project you use to send PHI.</p>
+      <div class="newsletter-panel article-newsletter" data-cta="newsletter">
+        <div class="newsletter-copy">
+          <span class="eyebrow green">Newsletter</span>
+          <h2 class="section-title">The Boring AI Runbook</h2>
+          <p class="section-copy">Not ready for a call? Plain-language runbooks on getting AI approved, adopted and measured in a regulated company. Free.</p>
+        </div>
+        <div class="newsletter-form">
+          <div class="newsletter-embed">
+            <iframe src="https://airunbook.substack.com/embed" title="Subscribe to The Boring AI Runbook" width="100%" height="320" style="border:0; background:white;" frameborder="0" scrolling="no" loading="lazy"></iframe>
+          </div>
+          <p class="newsletter-fallback"><a class="text-link" href="https://airunbook.substack.com" target="_blank" rel="noopener noreferrer">Or read it on Substack</a></p>
+        </div>
+      </div>
+      <p><strong>More from the advisory practice:</strong> <a class="text-link" href="/blog/ai-data-leakage-how-customer-data-ends-up-in-ai-tools/">AI data leakage: how customer data ends up in AI tools</a> &middot; <a class="text-link" href="/blog/how-to-find-shadow-ai-without-banning-chatgpt/">How to find shadow AI without banning ChatGPT</a> &middot; <a class="text-link" href="/blog/soc-2-and-ai-what-auditors-ask/">SOC 2 and AI: what auditors ask</a> &middot; <a class="text-link" href="/blog/microsoft-copilot-security-review/">Microsoft Copilot security review</a></p>
+    </article>
+  
+</main>
+
+  <footer class="footer">
+    <div class="footer-row">
+      <div class="footer-copy">ChamsDel Online LLC. Built by Chaminda.</div>
+      <div class="footer-links">
+        <a class="text-link" href="/my-offers/">Offers</a>
+        <a class="text-link" href="/privacy.html">Privacy</a>
+        <a class="text-link" href="/terms.html">Terms</a>
+        <a class="text-link" href="https://x.com/chams_builds" target="_blank" rel="noopener noreferrer">X</a>
+        <a class="text-link" href="https://www.linkedin.com/in/chamindadelpagodage/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
