@@ -81,7 +81,8 @@ Contact: info@chamsdel.online. X: https://x.com/chams_builds. LinkedIn: https://
 
 ## Start here
 
-- [My offers, the X bio page](https://chamsdel.online/my-offers/): Ship-Safe for AI builders, three steps in order: the free Ship-Safe Kit, the $39 Ship-Safe Pro Pack, and the $199 Written Ship-Safe Audit Review. Below that, The Boring AI Runbook and the corporate AI Readiness Review for rolling out AI at work. Also on this page: QuietFault, the free live URL health check for AI-built apps (https://quietfault.dev/). The link used on @chams_builds. The old /x/ URL redirects here.
+- [My offers, the X bio page](https://chamsdel.online/my-offers/): Ship-Safe for AI builders, three steps in order: the free Ship-Safe Kit, the $39 Ship-Safe Pro Pack, and the $199 Written Ship-Safe Audit Review. Below that, The Boring AI Runbook and the corporate AI Readiness Review for rolling out AI at work. Also on this page: QuietFault, the free live URL health check for AI-built apps (https://quietfault.dev/). Previously the link used on @chams_builds. The @chams_builds bio link now goes to /x/, the free Ship-Safe Kit page.
+- [Free Ship-Safe Kit](https://chamsdel.online/x/): The free Ship-Safe Kit for solo builders shipping AI apps or agents. A 15-page PDF guide with 8 checklists (57 boxes in total), each with a paste-ready AI audit prompt, plus 9 Claude skills that audit your repo or setup and score how many boxes you tick. Works in Claude Code, Claude.ai and Cursor, with plain prompts for ChatGPT and Gemini. Free, or name a fair price.
 
 ## Programs
 
