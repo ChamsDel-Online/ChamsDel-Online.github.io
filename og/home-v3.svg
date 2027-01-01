@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <style>
+      .bg      { fill: #F5EFE4; }
+      .pill    { fill: #D5C5F0; }
+      .label   { font-family: 'Inter', sans-serif; font-weight: 600; font-size: 28px; fill: #0F1419; }
+      .headline{ font-family: 'Fraunces', 'Lora', Georgia, serif; font-weight: 600; font-size: 102px; fill: #0F1419; letter-spacing: -2px; }
+      .byline  { font-family: 'Inter', sans-serif; font-weight: 500; font-size: 30px; fill: #3F4650; }
+      .bar     { fill: #FF704D; }
+      .curve   { stroke: rgba(15,20,25,0.05); stroke-width: 2; fill: none; }
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="630"/>
+  <circle class="curve" cx="1300" cy="-50" r="700"/>
+  <circle class="curve" cx="-100" cy="750" r="600"/>
+
+  <g transform="translate(80,64)">
+    <rect class="pill" x="0" y="0" rx="30" ry="30" width="540" height="60"/>
+    <text class="label" x="270" y="40" text-anchor="middle">AI adoption for regulated companies</text>
+  </g>
+
+  <text class="headline" x="80" y="248">Get AI approved</text>
+  <text class="headline" x="80" y="360">by security, then</text>
+  <text class="headline" x="80" y="472">get it used.</text>
+
+  <text class="byline" x="80" y="568">Chaminda, chamsdel.online</text>
+  <rect class="bar" x="1056" y="555" width="64" height="6" rx="3" ry="3"/>
+  <g class="brandmark" transform="translate(1067,112)">
+    <text x="0" y="0" font-family="Fraunces, 'Lora', Georgia, serif" font-weight="600" font-size="60" letter-spacing="-2" fill="#0F1419">c</text>
+    <circle cx="45" cy="-4" r="8" fill="#FF704D"/>
+  </g>
+</svg>
