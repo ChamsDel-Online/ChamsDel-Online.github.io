@@ -85,6 +85,7 @@
       "priceCurrency": "USD"
     },
     "@id": "https://chamsdel.online/tools/saas-pricing-calculator/#app",
+    "dateModified": "2027-01-01",
     "inLanguage": "en-US"
   }
   </script>
@@ -124,6 +125,14 @@
     },
     {
       "@type": "Question",
+      "name": "What is a SaaS savings calculator?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A SaaS savings calculator shows how much you could save on the software subscriptions you already pay for. This one looks at two savings: seats you pay for but nobody uses, and moving monthly plans to yearly billing when the vendor offers a discount. It uses the seats, prices and billing period you enter."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "How do I calculate SaaS savings?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -159,7 +168,7 @@
       "name": "Does this calculator save or send my data?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Both calculators run entirely in your browser with plain JavaScript. Nothing you type is sent to a server or stored, and the page never asks for passwords or payment details."
+        "text": "Both calculators work in your browser, and the page does not save your answers between visits. If you use Copy share link or Copy results, your answers become part of the link or the copied text, so only share either one with people who should see them. The link keeps your answers in the web address, so that address reaches our web host when someone opens it. The page never asks for passwords or payment details."
       }
     }
   ]
@@ -180,11 +189,22 @@
     .spend-table th, .spend-table td { text-align: left; padding: 8px 6px; border-bottom: 1px solid rgba(0,0,0,.08); }
     .spend-table td.num, .spend-table th.num { text-align: right; }
     .spend-note { font-size: .85rem; color: var(--text-secondary); margin-top: 10px; }
+    .jump-more { margin-top: 12px; }
+    .savings-example { margin-bottom: 18px; }
+    .savings-example th:nth-child(4), .savings-example td:nth-child(4) { padding-left: 24px; }
     .jump-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
     @media (max-width: 760px) {
       .spend-row { grid-template-columns: 1fr 1fr; }
       .spend-row .spend-name { grid-column: 1 / -1; }
       .spend-table { font-size: .82rem; }
+      .savings-example, .savings-example tbody, .savings-example tr, .savings-example td { display: block; }
+      .savings-example { font-size: .92rem; }
+      .savings-example thead, .savings-example td.blank { display: none; }
+      .savings-example tr { padding: 10px 0; border-bottom: 1px solid rgba(0,0,0,.08); }
+      .savings-example td, .savings-example td.num, .savings-example td:nth-child(4) { display: flex; justify-content: space-between; gap: 12px; padding: 3px 0; border: 0; text-align: right; }
+      .savings-example td::before { content: attr(data-label); text-align: left; color: var(--text-secondary); }
+      .savings-example td.blank { display: none; }
+      .savings-example tr.total td:first-child::before { content: none; }
     }
   </style>
   <script src="/assets/nav.js" defer></script>
@@ -213,11 +233,12 @@
     <section class="card">
       <div class="eyebrow">Free tool · Spend and pricing</div>
       <h1 class="product-title">SaaS Spend and Pricing <span>Calculator</span></h1>
-      <p class="lead">Add up what your team pays for SaaS tools, see the cost per employee, and find the savings hiding in unused seats and monthly plans. If you are on the other side of the bill, the pricing calculator further down backs into what to charge for your own SaaS. Everything runs in your browser. Nothing you type is sent anywhere or saved.</p>
+      <p class="lead">Add up what your team pays for SaaS tools, see the cost per employee, and find the savings hiding in unused seats and monthly plans. If you are on the other side of the bill, the pricing calculator further down backs into what to charge for your own SaaS. Both calculators work in your browser. If you copy a share link, your answers become part of that link, so only share it with people who should see them.</p>
       <div class="jump-links">
         <a class="button" href="#spend">SaaS spend and savings calculator</a>
         <a class="button-ghost" href="#pricing">SaaS pricing calculator</a>
       </div>
+      <p class="jump-more"><a class="tool-link" href="#how-to-find-saas-savings">How to find SaaS savings</a></p>
     </section>
 
     <section class="tool-card" id="spend" style="padding:26px">
@@ -313,12 +334,24 @@
     <section class="panel" id="how-to-find-saas-savings">
       <h2 class="card-title">How to find SaaS savings</h2>
       <div class="copy">
-        <p>The calculator looks at two savings levers that you can check yourself, without guessing:</p>
-        <ul class="list" style="margin-top:14px">
-          <li><strong>Unused seats.</strong> Seats paid minus seats actually used, times the price per seat. Admin panels usually show last login or last active dates, which is the honest way to count used seats.</li>
-          <li><strong>Monthly to annual billing.</strong> If a vendor offers a lower price for paying yearly, the saving is the used seats times the monthly price times 12 times that discount. The calculator applies this only to tools you marked as billed monthly, and only after unused seats are removed, so the same dollar is never counted twice.</li>
-        </ul>
-        <p>Annual billing is a commitment. It only saves money on tools you are sure you will keep for the year. If you are deciding which overlapping tools to cut, the <a class="tool-link" href="/tools/decision-matrix/">Weighted Decision Matrix</a> helps you compare them on the criteria that matter to you.</p>
+        <p>Short answer: look for SaaS savings in two places. The first is seats you pay for that nobody uses. The second is paying yearly for tools you will keep all year, when the vendor charges less for yearly billing. The calculator above works out both from the rows you enter.</p>
+        <p><strong>Step 1. List every tool and the seats you pay for.</strong> Use invoices or card statements, because different people add tools. The steps are in <a class="tool-link" href="#how-to-calculate-saas-spend">how to calculate SaaS spend</a>.</p>
+        <p><strong>Step 2. Count the seats people actually use.</strong> Check the last login or last active date in each tool's admin panel. A seat nobody has used in a long time is a seat you can probably remove. If you leave "seats used" blank, the calculator counts every paid seat as used, so it will show no unused seat savings for that tool.</p>
+        <p><strong>Step 3. Work out the unused seat savings.</strong> Unused seats = seats paid minus seats used. Yearly savings = unused seats x monthly price per seat x 12. For a yearly plan, the monthly price per seat is the yearly price divided by 12.</p>
+        <p><strong>Step 4. Check yearly billing for tools you will keep.</strong> Look up the discount each vendor gives for paying yearly, then enter one percentage. The calculator applies that same discount to every tool billed monthly, and only to the seats people use, after unused seats are removed. That way the same dollar is never counted twice. Tools already billed yearly get no yearly billing savings.</p>
+        <p><strong>Step 5. Look at the result, tool by tool.</strong> The result shows "Unused seat savings per year", "Annual billing savings per year" and a "Possible savings per year" column for each tool. Start with the tool that has the biggest possible savings.</p>
+        <h3 style="margin-top:14px">Example, using the example rows already filled in on this page</h3>
+        <table class="spend-table savings-example">
+          <thead><tr><th>Tool (example)</th><th class="num">Seats used / paid</th><th class="num">Price per seat</th><th>Billed</th><th class="num">Unused seat savings per year</th><th class="num">Yearly billing savings per year</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Tool (example)">Example: team chat</td><td data-label="Seats used / paid" class="num">10 / 12</td><td data-label="Price per seat" class="num">$8</td><td data-label="Billed">Monthly</td><td data-label="Unused seat savings per year" class="num">$192</td><td data-label="Yearly billing savings per year" class="num">$144</td></tr>
+            <tr><td data-label="Tool (example)">Example: design tool</td><td data-label="Seats used / paid" class="num">3 / 5</td><td data-label="Price per seat" class="num">$15</td><td data-label="Billed">Monthly</td><td data-label="Unused seat savings per year" class="num">$360</td><td data-label="Yearly billing savings per year" class="num">$81</td></tr>
+            <tr><td data-label="Tool (example)">Example: CRM</td><td data-label="Seats used / paid" class="num">4 / 4</td><td data-label="Price per seat" class="num">$600</td><td data-label="Billed">Yearly</td><td data-label="Unused seat savings per year" class="num">$0</td><td data-label="Yearly billing savings per year" class="num">$0</td></tr>
+            <tr class="total"><td><strong>Total</strong></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="num" data-label="Unused seat savings per year"><strong>$552</strong></td><td class="num" data-label="Yearly billing savings per year"><strong>$225</strong></td></tr>
+          </tbody>
+        </table>
+        <p>With the 15% yearly billing discount that is filled in as an example, the three example tools cost $4,452 a year. The possible savings are $777 a year, which brings the yearly spend to $3,675. These are example values, not results from a real company. Replace them with your own tools and prices.</p>
+        <p>Yearly billing is a commitment. It only saves money on tools you are sure you will keep for the year. If you are deciding which overlapping tools to cut, the <a class="tool-link" href="/tools/decision-matrix/">Weighted Decision Matrix</a> helps you compare them on the criteria that matter to you.</p>
       </div>
     </section>
 
@@ -377,6 +410,8 @@
         <p>For each subscription, multiply the seats you pay for by the price per seat. If a tool is billed yearly, divide the yearly price per seat by 12 first. Add all tools together for total monthly SaaS spend, and multiply by 12 for annual spend. The spend calculator on this page does this for you.</p>
         <h3 style="margin-top:14px">How do I calculate SaaS cost per employee?</h3>
         <p>Divide total SaaS spend by your headcount. Enter your headcount in the spend calculator and it shows SaaS cost per employee per month and per year.</p>
+        <h3 style="margin-top:14px">What is a SaaS savings calculator?</h3>
+        <p>A SaaS savings calculator shows how much you could save on the software subscriptions you already pay for. This one looks at two savings: seats you pay for but nobody uses, and moving monthly plans to yearly billing when the vendor offers a discount. It uses the seats, prices and billing period you enter.</p>
         <h3 style="margin-top:14px">How do I calculate SaaS savings?</h3>
         <p>Check two things. Unused seats: seats paid minus seats actually used, times the price per seat, times 12 for the yearly saving. Annual billing: for tools billed monthly, used seats times the monthly price times 12 times the annual discount the vendor offers. The calculator removes unused seats first, so savings are not counted twice.</p>
         <h3 style="margin-top:14px">Is annual SaaS billing cheaper than monthly?</h3>
@@ -386,7 +421,7 @@
         <h3 style="margin-top:14px">How many paying customers do I need to make $3,000 MRR?</h3>
         <p>Divide the revenue goal by the price. At $30 per month you need 100 paying customers, at $50 per month you need 60, and at $99 per month you need 31. A higher price needs fewer customers but is a harder sale.</p>
         <h3 style="margin-top:14px">Does this calculator save or send my data?</h3>
-        <p>No. Both calculators run entirely in your browser with plain JavaScript. Nothing you type is sent to a server or stored, and the page never asks for passwords or payment details.</p>
+        <p>Both calculators work in your browser, and the page does not save your answers between visits. If you use Copy share link or Copy results, your answers become part of the link or the copied text, so only share either one with people who should see them. The link keeps your answers in the web address, so that address reaches our web host when someone opens it. The page never asks for passwords or payment details.</p>
       </div>
     </section>
   </main>
