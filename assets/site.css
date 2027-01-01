@@ -1794,6 +1794,7 @@ input:focus, select:focus, textarea:focus,
 .newsletter-copy .section-title { margin-bottom: 1rem; }
 .newsletter-copy .lead { margin-bottom: 0.75rem; }
 .newsletter-form { text-align: left; }
+.newsletter-copy .button { text-align: center; }
 
 /* Reserve space so the page does not jump when the Substack form loads. */
 .newsletter-embed { min-height: 80px; max-height: 360px; border-radius: 20px; overflow: hidden; }

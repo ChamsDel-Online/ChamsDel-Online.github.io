@@ -58,6 +58,7 @@
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What should I check before launching an AI-built web app?", "acceptedAnswer": {"@type": "Answer", "text": "Start with what any visitor can see from outside: HTTPS works and the certificate is valid, security headers are set, no secret keys sit in the JavaScript bundle, and your domain's SPF and DMARC records are right. Then check what the outside cannot show you, such as database access rules, webhook signature checks and API routes that need a login."}}, {"@type": "Question", "name": "How do I check if my app is leaking API keys?", "acceptedAnswer": {"@type": "Answer", "text": "Open your live site, open the browser developer tools, and search the downloaded JavaScript files for strings that look like secret keys, such as sk_live, service_role, or provider keys from OpenAI or Anthropic. Public keys meant for the browser are fine. Anything that can act as your server should never be in that bundle."}}, {"@type": "Question", "name": "Which security headers should a web app have?", "acceptedAnswer": {"@type": "Answer", "text": "At minimum, check Strict-Transport-Security so browsers stay on HTTPS, a Content-Security-Policy to limit what the page can load, and X-Frame-Options or a frame-ancestors directive so other sites cannot frame your app. X-Content-Type-Options and Referrer-Policy are worth setting too."}}, {"@type": "Question", "name": "Is a passive URL health check the same as a penetration test?", "acceptedAnswer": {"@type": "Answer", "text": "No. A passive check reads only what a live URL exposes publicly: HTTPS, response headers, client-side JavaScript and public DNS records. A penetration test actively tries to break in, often with login access, and needs explicit authorization. A passive check is a useful first look, not a substitute for a real test."}}]}
   </script>
   <script src="/assets/nav.js" defer></script>
+  <script src="/assets/booking.js" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -71,7 +72,7 @@
         <a href="/#story">Story</a>
         <a href="/first-dollar/">Sprint</a>
         <a href="/advisory/">AI Advisory</a>
-        <a class="button" href="https://x.com/chams_builds" target="_blank" rel="noopener noreferrer">Follow @chams_builds</a>
+        <a class="button" href="https://calendly.com/chaminda-chamsdel/30min" data-booking-link target="_blank" rel="noopener noreferrer">Book a free call</a>
       </nav>
     </div>
   </header>
@@ -195,6 +196,8 @@
     <div class="footer-row">
       <div class="footer-copy">ChamsDel Online LLC. Built by Chaminda.</div>
       <div class="footer-links">
+        <a class="text-link" href="https://calendly.com/chaminda-chamsdel/30min" data-booking-link target="_blank" rel="noopener noreferrer">Book a free call</a>
+        <a class="text-link" href="https://airunbook.substack.com" target="_blank" rel="noopener noreferrer">The Boring AI Runbook</a>
         <a class="text-link" href="/my-offers/">Offers</a>
         <a class="text-link" href="/privacy.html">Privacy</a>
         <a class="text-link" href="/terms.html">Terms</a>
